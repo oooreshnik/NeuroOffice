@@ -2,7 +2,7 @@
 
 # Нейроофис · Студия
 
-**[Сейчас в работе](memory/CURRENT.md) · [Серии](editorial/REELS.md) · [Герои](studio/NEUROOFFICE.md) · [Сборка](HANDOFF.md) · [Навык](.agents/skills/motion-studio/SKILL.md)**
+**[Сейчас в работе](memory/CURRENT.md) · [Серии](editorial/REELS.md) · [Герои](studio/NEUROOFFICE.md) · [Сборка](HANDOFF.md) · [Motion Studio](.agents/skills/motion-studio/SKILL.md) · [Редактор сценариев](.agents/skills/reels-editor/SKILL.md)**
 
 ## 01　Я за!
 
@@ -18,6 +18,7 @@
 
 | Задача | Где искать |
 | --- | --- |
+| Написать сценарий | [reels-editor](.agents/skills/reels-editor/SKILL.md) · Пример запроса — «Используй $reels-editor. Предложи два разных финала для истории с Чатиком и выбери один. Без рендера». |
 | Изменить мимику и жесты | [Рисовка](studio/src/scenes/office-cast.cjs) и [постановка](studio/src/scenes/office.cjs) |
 | Пересобрать звук | [Реплики и голоса](studio/recipes/sound.json) и [микшер](studio/office_mix.py) |
 | Изменить монтаж | [Проект](studio/projects/office.json) |
