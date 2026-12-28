@@ -1,0 +1,65 @@
+import json
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+import unittest
+
+ROOT = Path(__file__).resolve().parent
+
+
+class Workflow(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.folder = Path(tmp.name)
+        self.db = self.folder/"test.json"
+        self.items = json.loads((ROOT/"examples/holiday.json").read_text(encoding="utf8"))["ideas"]
+
+    def cli(self, *args, items=None, fail=False):
+        result = subprocess.run([sys.executable, str(ROOT/"room.py"), "--data", self.db, *args],
+            cwd=self.folder, input=json.dumps({"ideas":items},ensure_ascii=False).encode(),capture_output=True)
+        self.assertEqual(result.returncode, int(fail), result.stdout + result.stderr)
+        return json.loads(result.stdout)
+
+    def test_roundtrip(self):
+        self.assertEqual(len(self.cli("context","планёрка")["cast"]),3)
+        self.assertFalse(self.db.exists())
+        first = self.cli("save","-",items=self.items)[0]["id"]
+        self.cli("critique",first,"self","Сократить паузу")
+        self.cli("feedback",first,"revise","--author","Автор","--note","Убрать отчёт")
+        self.items[0]["beats"].pop()
+        second = self.cli("save","-","--parent",first,items=self.items[:1])[0]
+        self.assertEqual((second["version"],second["parent_id"],second["status"]),(2,first,"proposed"))
+        old = self.cli("show",first)
+        self.assertEqual(old["status"],"revise")
+        self.assertEqual(old["critiques"][0]["role"],"self")
+        self.assertEqual(self.cli("context","Ещё")["recent_feedback"][0]["author"],"Автор")
+        self.cli("export",second["id"],"script.md")
+        self.assertIn(old["punchline"],(self.folder/"script.md").read_text(encoding="utf8"))
+        self.cli("export",first,"script.md",fail=True)
+
+    def test_atomic(self):
+        self.items[1]["characters"] = ["Кира","Факт"]
+        self.cli("save","-",items=self.items,fail=True)
+        self.assertFalse(self.db.exists())
+        self.cli("save","-","--allow-draft","Кира","Факт",items=self.items)
+        before = self.db.read_bytes()
+        self.cli("save","-",items=self.items[:1],fail=True)
+        self.assertEqual(before,self.db.read_bytes())
+
+    def test_transfer(self):
+        first = self.cli("save","-",items=self.items[:1])[0]["id"]
+        self.cli("feedback",first,"approve","--author","Автор")
+        self.cli("handoff",first,"transfer.json")
+        self.db = self.folder/"other.json"
+        received = self.cli("save","transfer.json")[0]
+        self.assertNotEqual(first,received["id"])
+        self.assertEqual(received["status"],"proposed")
+        self.assertEqual(self.cli("show",received["id"])["beats"],self.items[0]["beats"])
+
+    def test_parallel(self):
+        with ThreadPoolExecutor(4) as pool:
+            list(pool.map(lambda i:self.cli("save","-",items=[i]),self.items))
+        self.assertEqual(len(self.cli("list")),len(self.items))
