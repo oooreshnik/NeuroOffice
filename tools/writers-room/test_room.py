@@ -24,7 +24,7 @@ class Workflow(unittest.TestCase):
         return json.loads(result.stdout)
 
     def test_roundtrip(self):
-        self.assertEqual(len(self.cli("context","планёрка")["cast"]),3)
+        self.assertEqual(len(self.cli("context","планёрка")["cast"]),11)
         self.assertFalse(self.db.exists())
         first = self.cli("save","-",items=self.items)[0]["id"]
         self.cli("critique",first,"self","Сократить паузу")
@@ -44,10 +44,28 @@ class Workflow(unittest.TestCase):
         self.items[1]["characters"] = ["Кира","Факт"]
         self.cli("save","-",items=self.items,fail=True)
         self.assertFalse(self.db.exists())
-        self.cli("save","-","--allow-draft","Кира","Факт",items=self.items)
+        self.cli("save","-","--allow-draft","Факт",items=self.items)
         before = self.db.read_bytes()
         self.cli("save","-",items=self.items[:1],fail=True)
         self.assertEqual(before,self.db.read_bytes())
+
+    def test_old_local_state(self):
+        from core import initial_state, generate, save_feedback
+        old = initial_state()
+        for c in old["characters"]:
+            if c["source"] == "PR #5":
+                c.update(status="draft", source="PR #1")
+        item = generate(old,"Праздник",["Кира","Чатик"])[0]
+        save_feedback(old,item["id"],"revise","Пауза")
+        self.db.write_text(json.dumps(old),encoding="utf8")
+        self.assertEqual(len(self.cli("context","Праздник")["cast"]),11)
+        scene = self.cli("show",item["id"])
+        self.assertEqual(scene["draft_characters"],[])
+        self.assertEqual(scene["status"],"revise")
+        self.assertEqual(scene["feedback"][0]["note"],"Пауза")
+        self.items[0]["characters"] = ["Семён","Альбина"]
+        self.cli("save","-",items=self.items[:1])
+        self.assertEqual(len(self.cli("context","Праздник")["cast"]),11)
 
     def test_transfer(self):
         first = self.cli("save","-",items=self.items[:1])[0]["id"]

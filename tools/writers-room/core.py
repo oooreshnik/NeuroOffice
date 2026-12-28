@@ -11,6 +11,7 @@ import uuid
 from datetime import datetime, timezone
 
 SCHEMA_VERSION = 1
+DRAFT_NOTE = "В сцене есть черновые герои; нужно отдельное решение о каноне."
 
 # Source: main studio/NEUROOFFICE.md; PR #1 ideas/cast-expansion/README.md.
 # Draft concept is not equivalent to approved production canon.
@@ -28,6 +29,9 @@ _DRAFTS = [
     ("econom", "Эконом", "ИИ-бюджетник", "Минимизирует расходы на любое действие."),
     ("tick", "Тик", "ИИ-автоматизатор", "Автоматизирует слишком рано или слишком часто."),
     ("zen", "Дзэн", "ИИ-помощник по благополучию", "Спокоен даже во время хаоса."),
+]
+# Board B approved in PR #5, universe/humans/README.md (6f293bf).
+_HUMANS = [
     ("liza", "Лиза", "HR / культура", "Всё превращает в тимбилдинг."),
     ("grisha", "Гриша", "Системный администратор", "Невозмутимо спасает коллег от автоматизации."),
     ("misha", "Миша", "Стажёр", "Восторженный, задаёт очевидный вопрос слишком поздно."),
@@ -140,7 +144,7 @@ _TEMPLATES = [
 
 # Character types for coherent casting. A caller requests a result, B executes;
 # optional C is observer. Selected characters are never silently substituted.
-_BOT_IDS = {row[0] for row in _DRAFTS[:8]} | {"chatik"}
+_BOT_IDS = {row[0] for row in _DRAFTS} | {"chatik"}
 _RATINGS = {
     "approve": "approved", "approved": "approved", "accept": "approved",
     "accepted": "approved", "like": "approved", "ok": "approved", "да": "approved",
@@ -159,12 +163,33 @@ def _normalize(value: str) -> str:
 
 def initial_state() -> dict:
     chars = []
-    for status, rows in (("canon", _CANON), ("draft", _DRAFTS)):
+    for status, rows, source in (("canon", _CANON, "main"), ("canon", _HUMANS, "PR #5"),
+                                 ("draft", _DRAFTS, "PR #1")):
         chars.extend({"id": key, "name": name, "role": role, "traits": traits,
-                      "status": status, "source": "main" if status == "canon" else "PR #1"}
+                      "status": status, "source": source}
                      for key, name, role, traits in rows)
     return {"schema_version": SCHEMA_VERSION, "characters": chars, "ideas": [],
             "feedback": [], "created_at": _stamp()}
+
+def apply_cast_decision(state: dict) -> dict:
+    """Upgrade only the old Board B candidates, preserving story decisions."""
+    approved = {row[0] for row in _HUMANS}
+    names = set()
+    for c in state["characters"]:
+        if c["id"] in approved and c.get("source") == "PR #1" and c["status"] == "draft":
+            c.update(status="canon", source="PR #5")
+            names.add(c["name"])
+    if names:
+        for idea in state["ideas"]:
+            drafts = idea.get("draft_characters", [])
+            if names.intersection(drafts):
+                idea["draft_characters"] = [name for name in drafts if name not in names]
+                if not idea["draft_characters"] and isinstance(idea.get("review"), dict):
+                    notes = idea["review"].get("notes", [])
+                    if DRAFT_NOTE in notes:
+                        notes.remove(DRAFT_NOTE)
+    return state
+
 
 def _resolve(state: dict, selected: list[str] | None) -> list[dict]:
     if not isinstance(state, dict) or not isinstance(state.get("characters"), list):
@@ -260,7 +285,7 @@ def review(idea: dict) -> dict:
              "Ритм и длительность требуют проверки на прочитанных репликах.",
              "Визуальный гэг и реакцию зрителя утверждают авторы."]
     if idea.get("draft_characters"):
-        notes.append("В сцене есть черновые герои; нужно отдельное решение о каноне.")
+        notes.append(DRAFT_NOTE)
     if not hook: notes.append("Добавь понятный визуальный хук в первые секунды.")
     if not punch: notes.append("Нужна финальная реплика или действие.")
     if not visual: notes.append("Добавь конкретный визуальный гэг.")

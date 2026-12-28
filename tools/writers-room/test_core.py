@@ -8,8 +8,10 @@ class TestCore(unittest.TestCase):
 
     def test_canon_source(self):
         self.assertEqual([x["name"] for x in self.state["characters"] if x["status"] == "canon"],
-                         ["Вера", "Чатик", "Паша"])
-        self.assertEqual(sum(x["status"] == "draft" for x in self.state["characters"]), 16)
+                         ["Вера", "Чатик", "Паша", "Лиза", "Гриша", "Миша", "Альбина",
+                          "Артём", "Кира", "Семён", "Нина"])
+        self.assertEqual({x["id"] for x in self.state["characters"] if x["status"] == "draft"},
+                         {"planchik","fact","iskra","bukva","buffer","econom","tick","zen"})
 
     def test_generate_demo_three(self):
         ideas = generate(self.state, "Кофе на кухне", ["Вера", "Чатик", "Паша"])

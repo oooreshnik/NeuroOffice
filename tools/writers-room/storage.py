@@ -54,7 +54,7 @@ class StateStore:
         state = json.loads(self.path.read_text(encoding="utf-8"))
         if not isinstance(state, dict) or state.get("schema_version") != core.SCHEMA_VERSION or any(not isinstance(state.get(k), list) for k in ("characters","ideas","feedback")):
             raise ValueError("Invalid state file; preserved without overwriting")
-        return state
+        return core.apply_cast_decision(state)
 
     def write(self, state):
         self.path.parent.mkdir(parents=True, exist_ok=True)
