@@ -15,3 +15,7 @@ Motion Studio читает projects/office.json. Герои отрисовыва
 Фон media/office.png создан встроенным ImageGen по media/office-prompt.txt. Дорожки novera, nochatik и nopasha созданы в Sound с тремя сохранёнными оригинальными голосами. В сцене голосования два дополнительных бота произносят отдельные дубли Чатика с изменённой высотой голоса. В архиве оставлены фрагменты WAV, которые использованы в монтаже. Описания голосов и реплики находятся в recipes/sound.json. Доступ к библиотеке Sound остаётся у владельца. Подложка nofoley создана в Sound.
 
 Из studio в настроенном окружении запустите `python office_mix.py` для сборки media/office.wav и покадровой огибающей речи media/mouth.json из исходных WAV. Мимика привязана к громкости речи и темпу, без фонемного распознавания. Для изменений монтажа используйте `python build.py office sheet`, `python build.py office proxy` и `python build.py office full`. Проверки Cinetic Studio и Animated Shorts сохраняются в out/office.html. Основной файл README.md описывает среду и локальный интерфейс.
+
+## Люди 09–16
+
+[Портреты, характеры и голоса](../universe/humans/README.md) · [данные для студии](../tools/tembr/src/data/humans.json). Для будущих серий используйте эти рисованные образы. Состав и мастер пилота сохраняются.

@@ -1,3 +1,4 @@
+import { humans, CHARACTER_KEY, loadCharacters, nameKey, validVoice, cleanName } from '../data/cast';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Check, ChevronRight, Download, Headphones, LoaderCircle, Mic, Play, Plus, RefreshCw, Search, Square, X } from 'lucide-react';
 import { STAR_VOICES } from '../data/starimg';
@@ -9,43 +10,7 @@ type Character = { id: string; name: string; voice: VoiceId | null };
 type Catalog = { phrase: string; model: string; voices: Sample[]; providerReady: boolean; generationBlocked: boolean };
 
 export const CASTING_PHRASE = 'Ну что, готов? Отлично! Только обещай, что ничего не сломаешь.';
-const CHARACTER_KEY = 'tembr:casting-characters:v1';
-const initialCharacters: Character[] = [
-  { id: 'vera', name: 'Вера', voice: null },
-  { id: 'chatik', name: 'Чатик', voice: null },
-  { id: 'pixel', name: 'Пиксель', voice: null },
-  { id: 'courier', name: 'Паша (курьер)', voice: null },
-  { id: 'kodych-neurooffice', name: 'Кодыч (Нейроофис)', voice: null },
-];
-
-const validVoice = (v: unknown): v is VoiceId => typeof v === 'string' && (STAR_VOICES as readonly string[]).includes(v);
 const validStatus = (v: unknown): v is SampleStatus => ['ready', 'missing', 'uncertain', 'failed'].includes(String(v));
-const cleanName = (v: string) => v.trim().replace(/\s+/g, ' ').slice(0, 60);
-const nameKey = (name: string) => name.toLocaleLowerCase('ru-RU');
-
-function loadCharacters(): Character[] {
-  try {
-    const saved: unknown = JSON.parse(localStorage.getItem(CHARACTER_KEY) || 'null');
-    if (!Array.isArray(saved)) return initialCharacters;
-    const valid: Character[] = [];
-    const ids = new Set<string>();
-    const names = new Set<string>();
-    for (const raw of saved) {
-      if (!raw || typeof raw !== 'object' || typeof raw.id !== 'string' || typeof raw.name !== 'string') continue;
-      const name = cleanName(raw.name);
-      if (!name || ids.has(raw.id) || names.has(nameKey(name))) continue;
-      ids.add(raw.id); names.add(nameKey(name));
-      valid.push({ id: raw.id, name, voice: validVoice(raw.voice) ? raw.voice : null });
-    }
-    const defaults = initialCharacters.map(c => ({ ...c, voice: valid.find(v => v.id === c.id)?.voice ?? null }));
-    const defaultIds = new Set(defaults.map(c => c.id));
-    const defaultNames = new Set(defaults.map(c => nameKey(c.name)));
-    return [...defaults, ...valid.filter(c => !defaultIds.has(c.id) && !defaultNames.has(nameKey(c.name)))].slice(0, 100);
-  } catch {
-    return initialCharacters;
-  }
-}
-
 function localAudioUrl(voice: VoiceId, supplied: unknown): string {
   const fallback = '/api/casting/audio/' + encodeURIComponent(voice);
   if (typeof supplied !== 'string') return fallback;
@@ -178,6 +143,8 @@ export function CastingView() {
 
   const currentCharacter = characters.find(c => c.id === selectedId);
   const samples = useMemo(() => new Map(catalog?.voices.map(s => [s.id, s]) ?? []), [catalog]);
+  const profile = humans.find(h => h.id === selectedId);
+  const audition = currentCharacter?.voice ? samples.get(currentCharacter.voice) : undefined;
   const readyCount = STAR_VOICES.filter(id => samples.get(id)?.status === 'ready').length;
   const visible = STAR_VOICES.filter(id => {
     const row = samples.get(id);
@@ -302,7 +269,7 @@ export function CastingView() {
         {(fetchError || message) && <div role={fetchError ? 'alert' : 'status'} className={'rounded-md border px-4 py-3 text-xs leading-relaxed ' + (fetchError ? 'border-amber-500/30 bg-amber-500/7 text-amber-200' : 'border-white/15 bg-[#111] text-zinc-200')}>{fetchError || message}</div>}
 
         <div className="grid items-start gap-5 lg:grid-cols-[270px_minmax(0,1fr)]">
-          <aside className="min-w-0 rounded-xl border border-white/12 bg-[#0c0c0c] p-4 lg:sticky lg:top-0" aria-label="Кастинг персонажей">
+          <aside className="min-w-0 rounded-xl border border-white/12 bg-[#0c0c0c] p-4 lg:sticky lg:top-0 lg:max-h-[68vh] lg:overflow-y-auto" aria-label="Кастинг персонажей">
             <div className="flex items-center justify-between gap-2">
               <div><p className="font-mono text-[10px] tracking-[.15em] text-zinc-500">CAST / PROJECT</p><h2 className="mt-1 text-[17px] font-semibold">Персонажи</h2></div>
               <span className="rounded border border-white/10 px-2 py-1 font-mono text-[11px] text-zinc-400">{assignedCount}/{characters.length}</span>
@@ -312,7 +279,8 @@ export function CastingView() {
               {characters.map(c => (
                 <div key={c.id} data-character={c.id} className={'flex min-w-0 items-center gap-1 rounded-lg border transition-colors ' + (selectedId === c.id ? 'border-white/50 bg-white/8' : 'border-white/8 bg-[#101010] hover:border-white/25')}>
                   <button type="button" aria-pressed={selectedId === c.id} onClick={() => {setSelectedId(c.id);setMessage('');}} className="flex min-w-0 flex-1 items-center gap-2 px-2.5 py-2.5 text-left focus-visible:outline-2 focus-visible:outline-white">
-                    <span className="grid h-8 w-8 shrink-0 place-items-center rounded-md border border-white/15 bg-[#161616] text-xs font-semibold text-zinc-300" aria-hidden="true">{Array.from(c.name)[0]}</span>
+                    {humans.some(h => h.id === c.id) ? <img className="h-10 w-10 shrink-0 rounded-lg" src={'/cast/'+c.id+'.png'} alt="" /> :
+                    <span className="grid h-8 w-8 shrink-0 place-items-center rounded-md border border-white/15 bg-[#161616] text-xs font-semibold text-zinc-300" aria-hidden="true">{Array.from(c.name)[0]}</span>}
                     <span className="min-w-0 flex-1"><span className="block break-words text-xs font-semibold text-white">{c.name}</span><span className={'mt-1 block text-[11px] ' + (c.voice ? 'text-emerald-300' : 'text-zinc-500')}>{c.voice ?? 'Не назначен'}</span></span>
                     {selectedId === c.id && <ChevronRight className="h-3.5 w-3.5 shrink-0 text-white" aria-hidden="true" />}
                   </button>
@@ -332,6 +300,17 @@ export function CastingView() {
           </aside>
 
           <section className="min-w-0 space-y-3" aria-label="Каталог голосов ElevenLabs">
+            {profile && <div data-profile={profile.id} className="mb-4 flex flex-wrap items-center gap-4 rounded-xl border border-white/15 bg-[#111] p-4">
+              <a href={profile.portrait} target="_blank" rel="noreferrer"><img src={profile.portrait} className="w-32 rounded-xl" alt={profile.name}/></a>
+              <div className="min-w-[155px] flex-1 text-sm text-zinc-300">
+                <h3 className="text-lg font-semibold text-white">{profile.name} · {profile.role}</h3>
+                <p className="mt-1">{profile.character}</p><p className="mt-1">{profile.direction}</p>
+                <div className="mt-3 flex flex-wrap gap-2">
+                  {audition?.status==='ready' && <button type="button" className={primary} onClick={()=>void playSample(audition)}>{playingId===audition.id?'Остановить':'Послушать'} · {audition.id}</button>}
+                  {currentCharacter?.voice!==profile.voice && <button type="button" className={control} onClick={()=>{if(validVoice(profile.voice))assignVoice(profile.voice)}}>Вернуть {profile.voice}</button>}
+                </div>
+              </div>
+            </div>}
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div><h2 className="text-[17px] font-semibold">Голоса <span className="ml-1 font-mono text-xs font-normal text-zinc-500">{visible.length}/{STAR_VOICES.length}</span></h2>
                 <p className="mt-1 text-xs text-zinc-400">{currentCharacter ? 'Назначение для: ' + currentCharacter.name : 'Выберите персонажа для назначения голоса.'}</p>
