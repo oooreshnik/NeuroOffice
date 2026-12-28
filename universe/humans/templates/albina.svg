@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="920" viewBox="0 0 230 230" stroke-linecap="round" stroke-linejoin="round">
+<g id="blouse">
+<path d="M46 234Q40 197 78 168L109 156H139Q180 160 197 191Q206 202 203 234Z" fill="#fff0d6" stroke="#1c1022" stroke-width="2.65"/>
+<path d="M72 170L91 164L88 211L61 190ZM167 168L196 190L192 231L165 227Z" fill="#efcfaa"/>
+<path d="M95 233L97 219Q80 199 94 163L107 158L126 169L139 157L153 162Q169 187 154 216L157 234Z" fill="#782037" stroke="#1c1022" stroke-width="3"/>
+<path d="M106 159L116 151H135L142 158Q141 179 125 201Q103 175 106 159Z" fill="#fff0d6" stroke="#1c1022" stroke-width="2.65"/>
+<path d="M112 184L124 170L136 183" fill="none" stroke="#1c1022" stroke-width="2.4"/>
+<ellipse cx="125" cy="213" rx="5.4" ry="5.4" fill="#ffbb48" stroke="#1c1022" stroke-width="2.5"/>
+<ellipse cx="124" cy="212" rx="1.7" ry="1.7" fill="#fff2ad"/>
+</g>
+<g id="neck">
+<path d="M115 136L114 156Q116 163 124 169Q131 164 134 157V141Z" fill="#ffca94" stroke="#1c1022" stroke-width="2.65"/>
+<path d="M116 139L133 144V153L115 146Z" fill="#ed976b"/>
+</g>
+<g id="bun">
+<path d="M84 128C37 127 38 87 69 76C37 64 77-11 118 16Q124 20 122 35L103 105Z" fill="#372136" stroke="#1c1022" stroke-width="2.65"/>
+<path d="M72 76C32 65 77 4 109 23Q118 26 122 36Z" fill="#372136" stroke="#1c1022" stroke-width="2.65"/>
+<path d="M59 50Q83 15 113 25Q84 7 59 50M51 110Q48 85 69 79Q53 92 51 110" fill="#563447"/>
+<path d="M69 76L78 73" fill="none" stroke="#1c1022" stroke-width="2.4"/>
+</g>
+<g id="head">
+<path d="M94 108L89 77Q116 35 149 42Q174 45 176 82Q193 148 132 146Q109 144 98 127Q83 133 76 121Q69 101 83 101Q90 101 94 108Z" fill="#ffca94" stroke="#1c1022" stroke-width="2.65"/>
+<path d="M83 111Q88 108 92 116" fill="none" stroke="#d97453" stroke-width="2"/>
+<ellipse cx="91" cy="129" rx="8" ry="8" fill="#fffaf3" stroke="#1c1022" stroke-width="3"/>
+<path d="M129 72Q117 72 108 91L140 90Q135 77 129 72M151 89Q161 66 172 78L176 87Z" fill="#f6ac80"/>
+</g>
+<g id="hair">
+<path d="M75 110C57 54 113 23 151 38Q177 48 177 82Q170 53 150 44Q133 44 96 89L98 107Q83 95 75 110Z" fill="#372136" stroke="#1c1022" stroke-width="3"/>
+<path d="M72 83Q76 53 104 43Q129 31 147 38Q96 33 72 83" fill="#593548"/>
+<path d="M81 96L96 88" fill="none" stroke="#1c1022" stroke-width="2"/>
+</g>
+<g id="brows">
+<path d="M111 73Q121 63 134 78M151 75Q157 59 167 64" fill="none" stroke="#1c1022" stroke-width="2.8"/>
+</g>
+<g id="eyes">
+<path d="M104 92L141 91Q144 112 120 109Q111 106 104 92ZM150 89L180 81Q174 104 155 102Z" fill="#fffaf3" stroke="#1c1022" stroke-width="2.7"/>
+<path d="M103 91Q107 96 109 96Q107 104 117 105Q123 104 121 92ZM150 90Q150 103 157 99Q163 97 158 87ZM174 82L181 79L178 85Z" fill="#1c1022"/>
+</g>
+<g id="glasses">
+<path d="M100 100L148 104Q131 131 100 100ZM157 102L197 87Q179 122 157 103Z" fill="#5b1933" stroke="#1c1022" stroke-width="2.2"/>
+<path d="M108 104L144 106Q130 125 108 104M161 104L191 92Q177 114 161 104" fill="#fffaf3"/>
+<path d="M96 102L103 102M147 105Q151 101 158 103M144 92L140 92" fill="none" stroke="#1c1022" stroke-width="2.6"/>
+<path d="M158 105Q162 109 156 113" fill="none" stroke="#cf7053" stroke-width="1.6"/>
+</g>
+<g id="mouth">
+<path d="M144 128Q149 122 155 123" fill="none" stroke="#6e2928" stroke-width="2"/>
+</g>
+<g id="sleeves">
+<path d="M45 233L43 209Q53 213 59 205L78 233M172 233L182 203L200 196Q207 215 204 233" fill="#fff0d6" stroke="#1c1022" stroke-width="3"/>
+</g>
+<g id="calculator">
+<path d="M39 196L22 150Q20 144 27 142L61 131Q66 130 69 136L90 187L49 200Z" fill="#554456" stroke="#1c1022" stroke-width="3"/>
+<path d="M34 157L67 148L62 139L33 147Z" fill="#ffde58" stroke="#1c1022" stroke-width="1.8"/>
+<path d="M42 166l8-3 3 7-8 3Z" fill="#c6a9bc" stroke="#1c1022" stroke-width="1.6"/>
+<path d="M53 163l8-3 3 7-8 3Z" fill="#c6a9bc" stroke="#1c1022" stroke-width="1.6"/>
+<path d="M64 160l8-3 3 7-8 3Z" fill="#c6a9bc" stroke="#1c1022" stroke-width="1.6"/>
+<path d="M46 176l8-3 3 7-8 3Z" fill="#c6a9bc" stroke="#1c1022" stroke-width="1.6"/>
+<path d="M57 173l8-3 3 7-8 3Z" fill="#c6a9bc" stroke="#1c1022" stroke-width="1.6"/>
+<path d="M50 186l8-3 3 7-8 3Z" fill="#c6a9bc" stroke="#1c1022" stroke-width="1.6"/>
+<path d="M61 183l8-3 3 7-8 3Z" fill="#c6a9bc" stroke="#1c1022" stroke-width="1.6"/>
+<path d="M69 169L76 166L82 180L75 183Z" fill="#90768d" stroke="#1c1022" stroke-width="1.7"/>
+</g>
+<g id="receipt">
+<path d="M149 214C174 188 159 137 189 139L207 141Q219 142 218 159L195 156L179 219Z" fill="#d4bdaf" stroke="#1c1022" stroke-width="3"/>
+<path d="M149 214C174 188 159 137 189 139L208 141C186 144 199 188 179 218Z" fill="#fffaf3" stroke="#1c1022" stroke-width="3"/>
+<path d="M182 148L192 149M177 158L187 159M176 167L184 168M172 177L182 178M169 190L178 191M165 202L177 204" fill="none" stroke="#98878a" stroke-width="2"/>
+</g>
+<g id="hands">
+<path d="M43 209Q18 186 31 174Q40 164 43 176Q50 173 51 183Q61 182 48 195L57 196L59 207Q51 213 43 209ZM188 208L192 198Q178 192 186 187Q180 181 188 178Q186 166 198 172C211 179 205 198 198 209Q192 213 188 208Z" fill="#ffca94" stroke="#1c1022" stroke-width="2.65"/>
+<path d="M43 176Q36 179 34 186M51 183Q44 184 40 191M186 187L196 190M188 178L198 184M192 198L195 199" fill="none" stroke="#1c1022" stroke-width="2"/>
+</g>
+</svg>

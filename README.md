@@ -14,6 +14,8 @@
 
 ## Кто в кадре
 
+[Шаблоны восьми людей для Motion Studio · код, SVG и PNG](universe/humans/templates/README.md)
+
 [Люди 09–16 · портреты, характеры и пробы голосов](universe/humans/README.md) · [Пример сценария озвучки](tools/tembr/examples/humans.json)
 
 ### Пилот
