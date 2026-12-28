@@ -14,6 +14,7 @@ const TABS: { id: TabId; label: string }[] = [
   { id: 'voices', label: 'Голоса' },
   { id: 'dialogue', label: 'Диалог' },
   { id: 'tags', label: 'Теги' },
+  { id: 'casting', label: 'Кастинг голосов' },
   { id: 'history', label: 'История' },
 ];
 
@@ -25,7 +26,7 @@ export const TopBar: React.FC<TopBarProps> = ({
   canSynthesize,
 }) => {
   return (
-    <header className="flex h-14 shrink-0 items-center justify-between gap-4 border-b border-white/10 bg-[#050505] px-4 md:gap-8 md:px-6">
+    <header className="flex min-h-14 shrink-0 flex-wrap items-center justify-between gap-x-4 border-b border-white/10 bg-[#050505] px-4 py-1.5 md:flex-nowrap md:gap-8 md:px-6 md:py-0">
       {/* Zone 1: Wordmark */}
       <button
         type="button"
@@ -35,16 +36,17 @@ export const TopBar: React.FC<TopBarProps> = ({
         Тембр
       </button>
 
-      {/* Zone 2: 5 single-line tabs */}
+      {/* Zone 2: single-line tabs */}
       <nav
         aria-label="Разделы студии"
-        className="flex h-full min-w-0 items-center gap-4 overflow-x-auto sm:gap-7"
+        className="order-last flex h-10 w-full min-w-0 items-center gap-4 overflow-x-auto md:order-none md:h-14 md:w-auto md:gap-5 xl:gap-7"
       >
         {TABS.map((tab) => {
           const active = activeTab === tab.id;
           return (
             <button
               key={tab.id}
+              data-tab={tab.id}
               type="button"
               onClick={() => onSelectTab(tab.id)}
               className={`relative flex h-full items-center text-[13px] font-medium transition-colors whitespace-nowrap shrink-0 cursor-pointer ${

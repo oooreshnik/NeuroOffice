@@ -1,6 +1,6 @@
 # AGENTS.md — Тембр
 
-Версия 0.1.0. Это локальная утилита озвучки. Сначала читать README.md и AGENT-MODE.md. Не менять канон Нейроофиса.
+Версия 0.1.1. Это локальная утилита озвучки. Сначала читать README.md и AGENT-MODE.md. Не менять канон Нейроофиса.
 - По умолчанию работайте через CLI, не UI. Убедитесь, что локальный сервер запущен, /api/health возвращает нужный provider.
 - Для нового эпизода создать JSON с уникальным id, provider, model, characters и lines. Согласовать голоса с авторами: Sarah/Will — тестовые, не канон.
 - Выполнять сначала dry-run: `.venv/Scripts/python.exe scripts/tembr_agent.py examples/neurooffice.json` (в Unix использовать Python среды).

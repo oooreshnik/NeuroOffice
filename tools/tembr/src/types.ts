@@ -1,4 +1,4 @@
-export type TabId = 'studio' | 'voices' | 'dialogue' | 'tags' | 'history';
+export type TabId = 'studio' | 'voices' | 'dialogue' | 'tags' | 'casting' | 'history';
 
 export type InspectorTabId = 'delivery' | 'mastering';
 

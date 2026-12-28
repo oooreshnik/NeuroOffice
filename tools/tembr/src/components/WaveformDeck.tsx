@@ -18,6 +18,7 @@ interface WaveformDeckProps {
   bitrate: ExportBitrate;
   onChangeBitrate: (bitrate: ExportBitrate) => void;
   autoPlaySignal: number;
+  suspended?: boolean;
 }
 
 export const WaveformDeck: React.FC<WaveformDeckProps> = ({
@@ -26,6 +27,7 @@ export const WaveformDeck: React.FC<WaveformDeckProps> = ({
   bitrate,
   onChangeBitrate,
   autoPlaySignal,
+  suspended = false,
 }) => {
   const [isPlaying, setIsPlaying] = useState(false);
   const [currentTime, setCurrentTime] = useState(0);
@@ -53,6 +55,9 @@ export const WaveformDeck: React.FC<WaveformDeckProps> = ({
   const bypassRef = useRef(bypass);
   const trackIdRef = useRef<string | null>(null);
   const isPlayingRef = useRef(false);
+
+  const suspendedRef = useRef(suspended);
+  suspendedRef.current = suspended;
 
   masteringRef.current = mastering;
   bypassRef.current = bypass;
@@ -182,6 +187,10 @@ export const WaveformDeck: React.FC<WaveformDeckProps> = ({
     return () => document.removeEventListener('mousedown', handleOutside);
   }, [exportOpen]);
 
+  useEffect(() => {
+    if (suspended && isPlayingRef.current) pausePlayback();
+  }, [suspended, pausePlayback]);
+
   // Decode newly loaded track
   useEffect(() => {
     if (!track) {
@@ -213,7 +222,7 @@ export const WaveformDeck: React.FC<WaveformDeckProps> = ({
         audioBufferRef.current = decoded;
         setDuration(decoded.duration);
         offsetRef.current = 0;
-        if (autoPlaySignal > 0) {
+        if (autoPlaySignal > 0 && !suspendedRef.current) {
           await startPlayback(0);
         }
       } catch {
