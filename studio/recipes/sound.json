@@ -1,0 +1,119 @@
+{
+  "language": "ru",
+  "actors": [
+    {
+      "key": "vera",
+      "description": "Original fictional character for a polished Russian animated workplace comedy. Native speaker of standard contemporary Russian, a woman around 33. Confident manager, conversational medium-pitched warm, slightly textured expressive voice. Quick agile phrasing, natural vowel reduction, precise yet relaxed, an ironic smile, subtly impatient, realistic human acting, understated, dry clean close microphone.",
+      "sample": "Если кто-нибудь будет меня искать, скажи, что я в соседнем кабинете пытаюсь вспомнить, зачем я туда пришла и куда положила свой телефон.",
+      "lines_local_seconds": [
+        [
+          0.26,
+          3.54,
+          "[brisk, distracted, asking a colleague a quick favour] Чатик, сходи за меня на планёрку. Я на пять минут."
+        ],
+        [
+          4.08,
+          7.52,
+          "[reassuringly, as if it is the easiest thing in the world] Скажи «я за». Там всего-то кофе выбирают."
+        ],
+        [
+          8.24,
+          10.72,
+          "[back from a break, casually curious] Ну что, Чатик, кофе выбрали?"
+        ]
+      ]
+    },
+    {
+      "key": "chatik",
+      "description": "Original comic character for Russian animation. Native contemporary Russian speaker, youthful male adult around 22 with an unusually bright, light, high placed clear tenor, lively and slightly nasal. Instantly enthusiastic helpful tiny office assistant. Comic sincerity, precise articulation and musical pitch changes, spontaneous natural pacing. Human acted without electronic processing, clean close studio microphone.",
+      "sample": "Я уже составил список самых важных дел на сегодня и даже успел выполнить первое из них, потому что первым делом нужно было составить список.",
+      "lines_local_seconds": [
+        [
+          0.22,
+          2.52,
+          "[asking sincerely, a little nervous] А если спросят, что я думаю?"
+        ],
+        [
+          2.98,
+          5.98,
+          "[looking around, puzzled, slight pause after коллеги] Коллеги… А люди сегодня будут?"
+        ],
+        [
+          6.4,
+          9.98,
+          "[excited discovery, inspired, then put it to a vote] Человек! А давайте его директором? Кто за?"
+        ],
+        [
+          10.43,
+          10.99,
+          "[absolutely certain] Я за!"
+        ],
+        [
+          11.51,
+          12.12,
+          "[quick, eager] Я за!"
+        ],
+        [
+          12.64,
+          13.4,
+          "[cheerfully] Я за!"
+        ]
+      ]
+    },
+    {
+      "key": "pasha",
+      "description": "Original character in a modern Russian animated office comedy. Native standard Russian speech. Man in his late thirties. Natural deep velvety bass baritone with a little rough edge, relaxed, laconic, friendly, understated deadpan confidence. Normal informal Moscow conversational diction, subtle wry humour. Dry clear clean studio recording up close.",
+      "sample": "Я уже третий раз поднимаюсь к вам на четвёртый этаж, а на двери каждый раз написано, что вы переехали на второй.",
+      "lines_local_seconds": [
+        [
+          0.27,
+          3.21,
+          "[casual greeting, holding out a delivery box, question to the room] Здрасьте. Кто за пиццу распишется?"
+        ],
+        [
+          4.12,
+          8.94,
+          "[now seated in the executive chair, perfectly straight-faced. pause after the coffee order, then mildly reproachful] Капучино. И, Вера… Вы почему на планёрке не были?"
+        ]
+      ]
+    }
+  ],
+  "direction": "Russian-language animated office comedy dialogue. Speak naturally to a colleague at arm’s length, clean dry isolated spoken dialogue, clear diction and spontaneous connected thoughts with warm understated comic timing. One actor. Stay close to the microphone at a consistent distance. Respect pauses and sentence endings.",
+  "takes_start_seconds": [
+    0,
+    15
+  ],
+  "underscore": "Original bright instrumental underscore with light playful foley for a witty 30-second office comedy cartoon. Breezy modern jazzy pizzicato upright bass, muted marimba plunks, tiny brushed snare taps and cheeky clarinet. No voices or human speech. Crisp close sound, light and minimal. Space for dialogue, little stops for reactions. End clean.",
+  "cue_plan_seconds": [
+    [
+      0,
+      8.7,
+      "computer ping, groove, keyboard"
+    ],
+    [
+      8.7,
+      12.15,
+      "swish, bass, woodblock"
+    ],
+    [
+      12.15,
+      18.6,
+      "two door knocks, clarinet"
+    ],
+    [
+      18.6,
+      21.7,
+      "three stamp thunks, brief comic fanfare"
+    ],
+    [
+      21.7,
+      27.5,
+      "sparse suspense, then stop"
+    ],
+    [
+      27.5,
+      30,
+      "low plunk, bright bell"
+    ]
+  ]
+}

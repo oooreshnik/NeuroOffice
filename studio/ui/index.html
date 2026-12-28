@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="data:,"><title>Motion Studio</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header><div class="brand"><svg width="30" height="28" viewBox="0 0 30 28" fill="none" stroke="#90eed1" stroke-width="4"><path d="M2 23V5l12 13L26 5v18M14 4l4 4"/></svg>Motion Studio <small>1.0</small></div>
+<div class="actions"><span id="status">Локальный проект</span><button id="undo" title="Отменить правку">↶</button><button id="save">Сохранить</button><button id="preview">Черновик</button><select id="size" aria-label="Размер экспорта"><option value="full">1440 × 2560</option><option value="hd">1080 × 1920</option></select><button class="main" id="export">Экспорт MP4 ↗</button></div></header>
+<progress id="progress" max="100" hidden></progress>
+<main><aside><div class="heading">Проекты <button class="tiny" id="clone" title="Создать копию выбранного проекта">＋ Копия</button></div>
+<nav id="list"></nav><div class="note"><b>Рабочая папка</b><br>Motion Studio ⁄ studio<br><br>Пробел　▶ / Ⅱ<br>←　→　По кадрам</div></aside>
+<section class="monitor"><div class="bar"><span id="title"></span><small id="meta"></small></div>
+<div class="stage"><video id="film" playsinline preload="auto"></video><span id="missing" hidden>Создайте черновик для просмотра</span></div>
+<div class="transport"><button id="back" title="Назад на кадр">Ⅰ‹</button><button id="play" aria-label="Воспроизвести">▶</button><button id="next" title="Вперёд на кадр">›Ⅰ</button><output id="tc">00:00.00</output><input id="seek" aria-label="Позиция видео" type="range" min="0" max="15" step=".001" value="0"><button id="mute" aria-label="Включить или отключить звук">Звук</button><button id="expand" title="На весь экран">⛶</button></div></section>
+<aside class="inspector"><div class="heading">Параметры</div><label>Проект<input id="name" maxlength="80"></label><label>План<input id="shot" maxlength="60"></label>
+<div id="fields"></div><div class="heading mix">Микшер</div><div id="audio"></div><div id="links"></div></aside>
+</main>
+<footer><div class="bar"><b>Монтаж　<small id="total"></small></b><div class="actions"><button id="left">← Раньше</button><button id="right">Позже →</button><button id="repeat">Повторить</button><button id="remove">Убрать</button></div></div>
+<div id="scroll"><div id="tracks"><div id="ticks"></div><div id="strip"></div><div id="wave"></div><div id="cursor"></div></div></div></footer>
+<script src="/app.js"></script></body></html>

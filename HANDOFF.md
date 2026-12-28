@@ -1,0 +1,19 @@
+# Запуск пилота
+
+Для просмотра достаточно скачать episodes/pilot/office.mp4. Для монтажа клонируйте репозиторий целиком. Нужны Node.js 24+, Python 3.12, FFmpeg и ffprobe в PATH. В PowerShell из корня проекта выполните
+
+~~~powershell
+cd studio
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+npm install
+.\.venv\Scripts\python.exe build.py office sheet
+~~~
+
+Проверьте out/office-sheet.jpg. Вместо sheet используйте proxy для черновика или full для мастера. Для запуска редактора из studio выполните .\.venv\Scripts\python.exe server.py. В комплекте только проект пилота. Примеры других фильмов и локальные программы запуска из исходной документации не включены.
+
+Исходный микс уже приложен. После правок реплик запустите office_mix.py тем же Python. Личные голоса Sound и авторизация не переносятся.
+
+## Обновление навыка
+
+Вносите изменения в .agents/skills/motion-studio целиком в отдельной ветке. Укажите в Pull Request, что изменилось и как проверили. После слияния в чистой рабочей копии на main выполните git pull --ff-only и откройте новый чат в корне. Проверьте путь к SKILL.md, особенно если есть одноимённая личная копия.

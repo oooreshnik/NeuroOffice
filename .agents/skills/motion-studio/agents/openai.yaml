@@ -1,0 +1,4 @@
+interface:
+  display_name: "Motion Studio"
+  short_description: "Создание и монтаж коротких роликов в Motion Studio"
+  default_prompt: "Используй $motion-studio для создания короткого ролика по моему сценарию."
