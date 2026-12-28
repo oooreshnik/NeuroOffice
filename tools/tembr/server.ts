@@ -7,6 +7,7 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 import { GoogleGenAI } from '@google/genai';
 import { starConfigured, starSpeech } from './starimg';
+import { registerCastingRoutes } from './casting';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -165,6 +166,7 @@ async function startServer() {
   });
 
   app.post('/api/starimg/tts', starSpeech);
+  registerCastingRoutes(app, { root: path.resolve(__dirname, 'exports', 'casting-v2') });
 
   app.use('/api/tts', (_req, res, next) => {
     if (!process.env.GEMINI_API_KEY) {

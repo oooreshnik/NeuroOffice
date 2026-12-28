@@ -134,3 +134,8 @@
     animation: none;
   }
 }
+
+/* GoDOT OS workspace: same moving, fixed microdot field behind the control surfaces. */
+.tembr-field-main{position:relative;isolation:isolate;background-color:#08090b}
+.tembr-field-canvas{position:fixed;top:0;left:0;pointer-events:none;z-index:-1;display:block}
+.tembr-field-main>div{background-color:transparent}

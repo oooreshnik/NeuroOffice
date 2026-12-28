@@ -2,7 +2,7 @@ import type { Request, Response } from 'express';
 
 export const STAR_MODELS = ['elevenlabs-tts-v4-turbo', 'elevenlabs-tts-v4'] as const;
 export const STAR_VOICES = ['Aria','Roger','Sarah','Laura','Charlie','George','Callum','River','Liam','Charlotte','Alice','Matilda','Will','Jessica','Eric','Chris','Brian','Daniel','Lily','Bill'] as const;
-const ENDPOINT = 'https://ai.starimg.ru/v1/audio/speech';
+export const STAR_ENDPOINT = 'https://ai.starimg.ru/v1/audio/speech';
 export function starConfigured() {
   return Boolean(process.env.STARIMG_API_KEY && (process.env.STARIMG_BASE_URL || 'https://ai.starimg.ru/v1').replace(/\/$/, '') === 'https://ai.starimg.ru/v1');
 }
@@ -19,7 +19,7 @@ export async function starSpeech(req: Request, res: Response) {
   const audio: string[] = [];
   try {
     for (const line of lines) {
-      const result = await fetch(ENDPOINT, {method:'POST',redirect:'error',signal:AbortSignal.timeout(90000),headers:{'Authorization':'Bearer '+process.env.STARIMG_API_KEY,'Content-Type':'application/json'},body:JSON.stringify({model,input:line.text.trim(),voice:line.voice,response_format:'mp3'})});
+      const result = await fetch(STAR_ENDPOINT, {method:'POST',redirect:'error',signal:AbortSignal.timeout(90000),headers:{'Authorization':'Bearer '+process.env.STARIMG_API_KEY,'Content-Type':'application/json'},body:JSON.stringify({model,input:line.text.trim(),voice:line.voice,response_format:'mp3'})});
       if (!result.ok) {
         const description = result.status === 401 || result.status === 403 ? 'Проверьте доступ и ключ' : result.status === 402 ? 'Проверьте баланс' : result.status === 429 ? 'Достигнут лимит' : 'Поставщик отклонил запрос';
         return res.status(result.status >= 400 && result.status < 600 ? result.status : 502).json({error:description+'. HTTP '+result.status+'. Готовых реплик: '+audio.length+'. Повтор может списать средства.',completed:audio.length});

@@ -101,7 +101,7 @@ export const StudioView: React.FC<StudioViewProps> = ({
   return (
     <div className="relative flex min-h-0 flex-1 overflow-hidden">
       {/* Main center editor column */}
-      <div className="flex min-w-0 flex-1 flex-col bg-[#050505]">
+      <div className="flex min-w-0 flex-1 flex-col bg-transparent">
         {/* Editor toolbar */}
         <div className="flex min-h-[44px] shrink-0 flex-wrap items-center justify-between gap-2 border-b border-white/10 px-4 py-1.5 md:px-6">
           <div className="flex flex-wrap items-center gap-1.5">

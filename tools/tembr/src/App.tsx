@@ -1,5 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import { StarStudio } from './components/StarStudio';
+import { CastingView } from './components/CastingView';
+import { WorkspaceField } from './components/WorkspaceField';
 import { starVoice, starToWav, plainSpeech, type Provider, type StarModel } from './data/starimg';
 import { DialogueView } from './components/DialogueView';
 import { HistoryView } from './components/HistoryView';
@@ -569,8 +571,10 @@ export default function App() {
       </div>
       <OfflineIndicator />
 
-      <main className="flex min-h-0 flex-1 flex-col overflow-hidden">
-        {provider === 'starimg' && activeTab !== 'history' && <StarStudio tab={activeTab} text={studioText} setText={setStudioText} voice={starSingleVoice} setVoice={setStarSingleVoice} model={starModel} setModel={setStarModel} voices={starSpeakerVoices} setVoices={setStarSpeakerVoices} speakers={dialogueSpeakers} setSpeakers={setDialogueSpeakers} lines={dialogueLines} setLines={setDialogueLines} mastering={mastering} setMastering={handleUpdateMastering} onSynth={()=>void handleStarSynthesize()} busy={isSynthesizing} configured={providerHealth.starimg} error={starError} onStudio={()=>setActiveTab('studio')} onGoogle={()=>selectProvider('google')}/>}
+      <main className="tembr-field-main flex min-h-0 flex-1 flex-col overflow-hidden">
+        <WorkspaceField />
+        {activeTab === 'casting' && <CastingView />}
+        {provider === 'starimg' && activeTab !== 'history' && activeTab !== 'casting' && <StarStudio tab={activeTab} text={studioText} setText={setStudioText} voice={starSingleVoice} setVoice={setStarSingleVoice} model={starModel} setModel={setStarModel} voices={starSpeakerVoices} setVoices={setStarSpeakerVoices} speakers={dialogueSpeakers} setSpeakers={setDialogueSpeakers} lines={dialogueLines} setLines={setDialogueLines} mastering={mastering} setMastering={handleUpdateMastering} onSynth={()=>void handleStarSynthesize()} busy={isSynthesizing} configured={providerHealth.starimg} error={starError} onStudio={()=>setActiveTab('studio')} onGoogle={()=>selectProvider('google')}/>}
         {provider === 'google' && activeTab === 'studio' && (
           <StudioView
             text={studioText}
@@ -643,13 +647,16 @@ export default function App() {
         )}
       </main>
 
+      <div className={activeTab === 'casting' ? 'hidden' : 'contents'}>
       <WaveformDeck
         track={activeTrack}
         mastering={mastering}
         bitrate={bitrate}
         onChangeBitrate={setBitrate}
         autoPlaySignal={autoPlaySignal}
+        suspended={activeTab === 'casting'}
       />
+      </div>
     </div>
   );
 }
