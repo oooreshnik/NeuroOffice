@@ -1,29 +1,17 @@
+# Нейроофис
+
+| [Серия 1 · Я за!](Серия%201/) | [Серия 2 · Тихо уйти](Серия%202/) |
+| :---: | :---: |
+| [<img src="Серия%201/cover-ya-za.png" width="220" alt="Вера, Паша и Чатик">](Серия%201/) | [<img src="Серия%202/cover.png" width="220" alt="Вера и её двойник">](Серия%202/) |
+| **[Скачать MP4 · 30 с](Серия%201/office.mp4?raw=true)** | **[Скачать MP4 · 19 с](Серия%202/Quiet-Exit.mp4?raw=true)** |
+| [Обложка](Серия%201/cover-ya-za.png) · [Субтитры](Серия%201/office.ru.srt) | [Обложка](Серия%202/cover.png) · [Описание для YouTube](Серия%202/YOUTUBE.md) |
+
+Если GitHub не показывает проигрыватель, откройте файл MP4 и нажмите **Download raw file**.
+
+## Студия
+
+[Журнал серий](editorial/REELS.md) · [Передача работы](memory/CURRENT.md) · [Герои пилота](studio/NEUROOFFICE.md) · [Оформление канала](branding/) · [Правила агентов](AGENTS.md)
+
+[Сборка пилота](HANDOFF.md) · [Сборка второй серии](studio/quiet-exit/) · [Motion Studio](.agents/skills/motion-studio/SKILL.md)
+
 ![Нейроофис](branding/banner.jpg)
-
-# Нейроофис · Студия
-
-**[Сейчас в работе](memory/CURRENT.md) · [Серии](editorial/REELS.md) · [Герои](studio/NEUROOFFICE.md) · [Сборка](HANDOFF.md) · [Навык](.agents/skills/motion-studio/SKILL.md)**
-
-## 01　Я за!
-
-Вера отправляет Чатика на планёрку с одной инструкцией. Что может пойти не так, если коллеги всего лишь выбирают кофе?
-
-[![Кадры пилота](episodes/pilot/frames.jpg)](episodes/pilot/office.mp4)
-
-**[Скачать мастер MP4](episodes/pilot/office.mp4?raw=true)**　·　[Обложка](episodes/pilot/cover-ya-za.png)　·　[Субтитры](episodes/pilot/office.ru.srt)　·　[Оставить замечание](episodes/pilot/FEEDBACK.md)
-
-## Кто в кадре
-
-![Вера, Чатик и Паша](universe/office-cast.png)
-
-| Задача | Где искать |
-| --- | --- |
-| Изменить мимику и жесты | [Рисовка](studio/src/scenes/office-cast.cjs) и [постановка](studio/src/scenes/office.cjs) |
-| Пересобрать звук | [Реплики и голоса](studio/recipes/sound.json) и [микшер](studio/office_mix.py) |
-| Изменить монтаж | [Проект](studio/projects/office.json) |
-| Оформить канал | [Аватар и баннер](branding/) |
-| Передать работу | [Правила агентов](AGENTS.md) и [память проекта](memory/CURRENT.md) |
-
-## Первый обмен
-
-Откройте корень NeuroOffice в Codex. Попросите агента прочитать AGENTS.md и memory/CURRENT.md. Для проверки создайте ветку review/pilot, добавьте одно наблюдение с таймкодом и откройте Pull Request. Второй автор сможет обсудить его до изменения мастера.
