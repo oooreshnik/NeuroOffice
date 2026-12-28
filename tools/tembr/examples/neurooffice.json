@@ -1,0 +1,23 @@
+{
+  "id": "neurooffice-new-year-demo",
+  "provider": "starimg",
+  "model": "elevenlabs-tts-v4-turbo",
+  "characters": {
+    "Вера": {
+      "voice": "Sarah"
+    },
+    "Чатик": {
+      "voice": "Will"
+    }
+  },
+  "lines": [
+    {
+      "speaker": "Вера",
+      "text": "Чатик, готов к корпоративу?"
+    },
+    {
+      "speaker": "Чатик",
+      "text": "Я за! Уже оптимизировал бюджет."
+    }
+  ]
+}
