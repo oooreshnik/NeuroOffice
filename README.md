@@ -6,7 +6,13 @@
 
 ## Серии
 
-[01 · Я за!](episodes/pilot/) · [02 · Тихо уйти, PR №7](https://github.com/oooreshnik/NeuroOffice/pull/7) · [03 · Я не робот](Серия%203/)
+[01 · Я за!](episodes/pilot/) · [02 · Тихо уйти, PR №7](https://github.com/oooreshnik/NeuroOffice/pull/7) · [03 · Я не робот](Серия%203/) · [04 · Пять звёзд](Серия%204/)
+
+### 04 · Пять звёзд
+
+[![Кадры четвёртой серии](Серия%204/frames.jpg)](Серия%204/Five-Stars.mp4)
+
+[Мастер MP4](Серия%204/Five-Stars.mp4?raw=true) · [Обложка](Серия%204/cover.png) · [Текст выпуска](Серия%204/YOUTUBE.md) · [Сборка](studio/stars4/)
 
 ### 03 · Я не робот
 

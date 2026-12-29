@@ -1,0 +1,27 @@
+{
+  "id": "neurooffice-five-stars-v1",
+  "provider": "starimg",
+  "model": "elevenlabs-tts-v4-turbo",
+  "characters": {
+    "Вера": {
+      "voice": "Sarah"
+    },
+    "Чатик": {
+      "voice": "Will"
+    }
+  },
+  "lines": [
+    {
+      "text": "Чатик, срочно! У меня пять звёзд!",
+      "speaker": "Вера"
+    },
+    {
+      "text": "Поздравляю! Отзывы клиентов?",
+      "speaker": "Чатик"
+    },
+    {
+      "text": "Какие отзывы?! Меня полиция окружила!",
+      "speaker": "Вера"
+    }
+  ]
+}
