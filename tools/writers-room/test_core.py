@@ -9,9 +9,10 @@ class TestCore(unittest.TestCase):
     def test_canon_source(self):
         self.assertEqual([x["name"] for x in self.state["characters"] if x["status"] == "canon"],
                          ["Вера", "Чатик", "Паша", "Лиза", "Гриша", "Миша", "Альбина",
-                          "Артём", "Кира", "Семён", "Нина"])
+                          "Артём", "Кира", "Семён", "Нина", "Планчик", "Факт", "Искра",
+                          "Буква", "Буфер", "Эконом", "Тик", "Дзэн"])
         self.assertEqual({x["id"] for x in self.state["characters"] if x["status"] == "draft"},
-                         {"planchik","fact","iskra","bukva","buffer","econom","tick","zen"})
+                         set())
 
     def test_generate_demo_three(self):
         ideas = generate(self.state, "Кофе на кухне", ["Вера", "Чатик", "Паша"])
@@ -34,13 +35,14 @@ class TestCore(unittest.TestCase):
         self.assertFalse(set(x["mechanism"] for x in a) & set(x["mechanism"] for x in b))
 
     def test_draft_does_not_change_canon(self):
-        ideas = generate(self.state, "план задач", ["vera","planchik"])
-        self.assertEqual(ideas[0]["draft_characters"], ["Планчик"])
-        self.assertTrue(all(x["characters"] == ["Вера", "Планчик"] for x in ideas))
+        self.state["characters"].append({"id":"future","name":"Будущий","role":"Кандидат","traits":"Новый","status":"draft","source":"test"})
+        ideas = generate(self.state, "план задач", ["vera","future"])
+        self.assertEqual(ideas[0]["draft_characters"], ["Будущий"])
+        self.assertTrue(all(x["characters"] == ["Вера", "Будущий"] for x in ideas))
         save_feedback(self.state, ideas[0]["id"], "approve", "Нравится.")
         self.assertEqual(ideas[0]["status"], "approved")
         self.assertEqual(next(x for x in self.state["characters"]
-                              if x["id"]=="planchik")["status"],"draft")
+                              if x["id"]=="future")["status"],"draft")
         self.assertEqual(len(self.state["feedback"]), 1)
         self.assertEqual(len(ideas[0]["feedback"]), 1)
 

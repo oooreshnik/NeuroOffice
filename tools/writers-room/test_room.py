@@ -40,7 +40,7 @@ class Workflow(unittest.TestCase):
         self.assertFalse(self.db.exists())
 
     def test_roundtrip(self):
-        self.assertEqual(len(self.cli("context","планёрка")["cast"]),11)
+        self.assertEqual(len(self.cli("context","планёрка")["cast"]),19)
         self.assertFalse(self.db.exists())
         first = self.cli("save","-",items=self.items)[0]["id"]
         self.cli("critique",first,"self","Сократить паузу")
@@ -57,10 +57,11 @@ class Workflow(unittest.TestCase):
         self.cli("export",first,"script.md",fail=True)
 
     def test_atomic(self):
-        self.items[1]["characters"] = ["Кира","Факт"]
+        self.items[1]["characters"] = ["Кира","Неизвестный"]
         self.cli("save","-",items=self.items,fail=True)
         self.assertFalse(self.db.exists())
-        self.cli("save","-","--allow-draft","Факт",items=self.items)
+        self.items[1]["characters"] = ["Кира","Факт"]
+        self.cli("save","-",items=self.items)
         before = self.db.read_bytes()
         self.cli("save","-",items=self.items[:1],fail=True)
         self.assertEqual(before,self.db.read_bytes())
@@ -69,19 +70,19 @@ class Workflow(unittest.TestCase):
         from core import initial_state, generate, save_feedback
         old = initial_state()
         for c in old["characters"]:
-            if c["source"] == "PR #5":
+            if c["source"] in ("PR #5", "Cast 2026-12-29"):
                 c.update(status="draft", source="PR #1")
-        item = generate(old,"Праздник",["Кира","Чатик"])[0]
+        item = generate(old,"Праздник",["Кира","Факт"])[0]
         save_feedback(old,item["id"],"revise","Пауза")
         self.db.write_text(json.dumps(old),encoding="utf8")
-        self.assertEqual(len(self.cli("context","Праздник")["cast"]),11)
+        self.assertEqual(len(self.cli("context","Праздник")["cast"]),19)
         scene = self.cli("show",item["id"])
         self.assertEqual(scene["draft_characters"],[])
         self.assertEqual(scene["status"],"revise")
         self.assertEqual(scene["feedback"][0]["note"],"Пауза")
         self.items[0]["characters"] = ["Семён","Альбина"]
         self.cli("save","-",items=self.items[:1])
-        self.assertEqual(len(self.cli("context","Праздник")["cast"]),11)
+        self.assertEqual(len(self.cli("context","Праздник")["cast"]),19)
 
     def test_transfer(self):
         first = self.cli("save","-",items=self.items[:1])[0]["id"]

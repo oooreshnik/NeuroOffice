@@ -13,14 +13,14 @@ from datetime import datetime, timezone
 SCHEMA_VERSION = 1
 DRAFT_NOTE = "В сцене есть черновые герои; нужно отдельное решение о каноне."
 
-# Source: main studio/NEUROOFFICE.md; PR #1 ideas/cast-expansion/README.md.
-# Draft concept is not equivalent to approved production canon.
+# Canon: cast/README.md and cast/manifest.json; Board A approved by owner 2026-12-29.
+# Canon describes characters, not production-ready rigs.
 _CANON = [
     ("vera", "Вера", "Руководитель", "Краткая инструкция, практичный результат, сдержанная реакция."),
     ("chatik", "Чатик", "ИИ-ассистент", "Искреннее желание помочь, даже если недостаточно контекста."),
     ("pasha", "Паша", "Курьер", "Коротко, по существу, невозмутимо."),
 ]
-_DRAFTS = [
+_BOTS = [
     ("planchik", "Планчик", "ИИ-планировщик", "Порядок вместо импровизации."),
     ("fact", "Факт", "ИИ-ревьюер", "Проверяет источники, даже когда это мешает празднику."),
     ("iskra", "Искра", "ИИ-креативщик", "Делает из простого брифа спектакль."),
@@ -144,7 +144,7 @@ _TEMPLATES = [
 
 # Character types for coherent casting. A caller requests a result, B executes;
 # optional C is observer. Selected characters are never silently substituted.
-_BOT_IDS = {row[0] for row in _DRAFTS} | {"chatik"}
+_BOT_IDS = {row[0] for row in _BOTS} | {"chatik"}
 _RATINGS = {
     "approve": "approved", "approved": "approved", "accept": "approved",
     "accepted": "approved", "like": "approved", "ok": "approved", "да": "approved",
@@ -164,7 +164,7 @@ def _normalize(value: str) -> str:
 def initial_state() -> dict:
     chars = []
     for status, rows, source in (("canon", _CANON, "main"), ("canon", _HUMANS, "PR #5"),
-                                 ("draft", _DRAFTS, "PR #1")):
+                                 ("canon", _BOTS, "Cast 2026-12-29")):
         chars.extend({"id": key, "name": name, "role": role, "traits": traits,
                       "status": status, "source": source}
                      for key, name, role, traits in rows)
@@ -172,12 +172,13 @@ def initial_state() -> dict:
             "feedback": [], "created_at": _stamp()}
 
 def apply_cast_decision(state: dict) -> dict:
-    """Upgrade only the old Board B candidates, preserving story decisions."""
-    approved = {row[0] for row in _HUMANS}
+    """Upgrade approved old Board A/B candidates; preserve story decisions."""
+    approved = {row[0]: "PR #5" for row in _HUMANS}
+    approved.update({row[0]: "Cast 2026-12-29" for row in _BOTS})
     names = set()
     for c in state["characters"]:
         if c["id"] in approved and c.get("source") == "PR #1" and c["status"] == "draft":
-            c.update(status="canon", source="PR #5")
+            c.update(status="canon", source=approved[c["id"]])
             names.add(c["name"])
     if names:
         for idea in state["ideas"]:

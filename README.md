@@ -4,7 +4,7 @@
 
 Русскоязычный мультсериал о людях и ИИ-агентах. Единая точка входа для двух авторов и их агентов.
 
-**[Все серии](episodes/README.md) · [Канон](universe/README.md) · [Инструменты](tools/README.md) · [Память проекта](memory/CURRENT.md) · [Правила агентов](AGENTS.md)**
+**[Все серии](episodes/README.md) · [Каст · 19 персонажей](cast/README.md) · [Инструменты](tools/README.md) · [Память проекта](memory/CURRENT.md) · [Правила агентов](AGENTS.md)**
 
 ## Выпуски
 
@@ -23,7 +23,8 @@
 | Раздел | Содержание |
 | --- | --- |
 | [episodes/](episodes/README.md) | Готовые мастера, обложки, описания и материалы выпусков |
-| [universe/](universe/README.md) | Канон, портреты, голоса, анимационные шаблоны |
+| [cast/](cast/README.md) | Единый каст: 19 паспортов, портреты, исходники, голоса, JSON для агента |
+| [universe/](universe/README.md) | Оригиналы портретов и анимационные шаблоны; совместимость со студией |
 | [studio/](studio/README.md) | Motion Studio 1.0, сцены и редактируемые исходники |
 | [tools/](tools/README.md) | Writers Room 0.2.0, Тембр 0.1.2 |
 | [editorial/](editorial/README.md) | Журнал выпусков, сценарный процесс и публикации |
@@ -35,7 +36,7 @@
 
 ## Начать работу
 
-1. Прочитай [AGENTS.md](AGENTS.md), [память](memory/CURRENT.md) и [журнал](editorial/REELS.md).
+1. Прочитай [Каст](cast/README.md), [AGENTS.md](AGENTS.md), [память](memory/CURRENT.md) и [журнал](editorial/REELS.md).
 2. Для сценария используй [Writers Room](tools/writers-room/README.md), для озвучки — [Тембр](tools/tembr/README.md), для постановки — [Motion Studio](studio/README.md).
 3. Создай отдельную ветку от свежего main; после проверки передай результат через PR. [Установка и команды](HANDOFF.md).
 

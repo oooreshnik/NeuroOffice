@@ -1,0 +1,377 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-29",
+  "total": 19,
+  "always_present": [
+    "chatik"
+  ],
+  "characters": [
+    {
+      "id": "vera",
+      "name": "Вера",
+      "role": "Руководитель",
+      "group": "humans",
+      "board_number": null,
+      "status": "canon",
+      "summary": "Пытается обойтись одной короткой инструкцией.",
+      "asset_state": "animated",
+      "page": "cast/humans/vera/README.md",
+      "portrait": "cast/humans/vera/portrait.png",
+      "source_files": [
+        "universe/trio/vera.png",
+        "studio/src/cast/trio/vera.cjs",
+        "universe/trio/vera.svg",
+        "universe/trio/vera.png",
+        "studio/media/novera.wav",
+        "studio/NEUROOFFICE.md"
+      ],
+      "voice": "Оригинальная запись Sound из пилота; настройки и реплики — studio/recipes/sound.json."
+    },
+    {
+      "id": "chatik",
+      "name": "Чатик",
+      "role": "ИИ-ассистент",
+      "group": "robots",
+      "board_number": null,
+      "status": "canon",
+      "summary": "Очень хочет быть полезным, особенно когда не хватает контекста.",
+      "asset_state": "animated",
+      "page": "cast/robots/chatik/README.md",
+      "portrait": "cast/robots/chatik/portrait.png",
+      "source_files": [
+        "universe/trio/chatik.png",
+        "studio/src/cast/trio/chatik.cjs",
+        "universe/trio/chatik.svg",
+        "universe/trio/chatik.png",
+        "studio/media/nochatik.wav",
+        "studio/NEUROOFFICE.md"
+      ],
+      "voice": "Оригинальная запись Sound из пилота; настройки и реплики — studio/recipes/sound.json."
+    },
+    {
+      "id": "pasha",
+      "name": "Паша",
+      "role": "Курьер",
+      "group": "humans",
+      "board_number": null,
+      "status": "canon",
+      "summary": "Говорит коротко и по существу.",
+      "asset_state": "animated",
+      "page": "cast/humans/pasha/README.md",
+      "portrait": "cast/humans/pasha/portrait.png",
+      "source_files": [
+        "universe/trio/pasha.png",
+        "studio/src/cast/trio/pasha.cjs",
+        "universe/trio/pasha.svg",
+        "universe/trio/pasha.png",
+        "studio/media/nopasha.wav",
+        "studio/NEUROOFFICE.md"
+      ],
+      "voice": "Оригинальная запись Sound из пилота; настройки и реплики — studio/recipes/sound.json."
+    },
+    {
+      "id": "liza",
+      "name": "Лиза",
+      "role": "HR / культура команды",
+      "group": "humans",
+      "board_number": 9,
+      "status": "canon",
+      "summary": "Оптимистка: превращает всё в тимбилдинг, даже конфликт двух ботов. Коричневые волосы в афро-пучке, сиреневый свитер, персиковый платок, планшет.",
+      "asset_state": "static",
+      "page": "cast/humans/liza/README.md",
+      "portrait": "cast/humans/liza/portrait.png",
+      "source_files": [
+        "tools/tembr/public/cast/liza.png",
+        "studio/src/cast/liza.cjs",
+        "universe/humans/templates/liza.svg",
+        "universe/humans/templates/liza.png",
+        "tools/tembr/exports/casting-v2/Sarah.mp3",
+        "universe/humans/README.md#liza"
+      ],
+      "voice": "Sarah — начальная утверждённая русская проба Тембра."
+    },
+    {
+      "id": "grisha",
+      "name": "Гриша",
+      "role": "Системный администратор",
+      "group": "humans",
+      "board_number": 10,
+      "status": "canon",
+      "summary": "Усталый невозмутимый спасатель. Вечно восстанавливает то, что другие называют автоматизацией. Тёмно-синяя толстовка, большие наушники на шее, растрёпанные тёмные волосы, кабель.",
+      "asset_state": "static",
+      "page": "cast/humans/grisha/README.md",
+      "portrait": "cast/humans/grisha/portrait.png",
+      "source_files": [
+        "tools/tembr/public/cast/grisha.png",
+        "studio/src/cast/grisha.cjs",
+        "universe/humans/templates/grisha.svg",
+        "universe/humans/templates/grisha.png",
+        "tools/tembr/exports/casting-v2/Brian.mp3",
+        "universe/humans/README.md#grisha"
+      ],
+      "voice": "Brian — начальная утверждённая русская проба Тембра."
+    },
+    {
+      "id": "misha",
+      "name": "Миша",
+      "role": "Стажёр",
+      "group": "humans",
+      "board_number": 11,
+      "status": "canon",
+      "summary": "Всё воспринимает с восторгом и всегда задаёт самый очевидный вопрос слишком поздно. Песочные волосы, голубой кардиган, стопка разноцветных стикеров.",
+      "asset_state": "static",
+      "page": "cast/humans/misha/README.md",
+      "portrait": "cast/humans/misha/portrait.png",
+      "source_files": [
+        "tools/tembr/public/cast/misha.png",
+        "studio/src/cast/misha.cjs",
+        "universe/humans/templates/misha.svg",
+        "universe/humans/templates/misha.png",
+        "tools/tembr/exports/casting-v2/Liam.mp3",
+        "universe/humans/README.md#misha"
+      ],
+      "voice": "Liam — начальная утверждённая русская проба Тембра."
+    },
+    {
+      "id": "albina",
+      "name": "Альбина",
+      "role": "Бухгалтер",
+      "group": "humans",
+      "board_number": 12,
+      "status": "canon",
+      "summary": "Бюджет, порядок, цифры. Суровый фасад, внутри любит простые человеческие радости. Чёрный пучок, бордовый жилет, очки кошачьей формы, кассовый чек и калькулятор.",
+      "asset_state": "static",
+      "page": "cast/humans/albina/README.md",
+      "portrait": "cast/humans/albina/portrait.png",
+      "source_files": [
+        "tools/tembr/public/cast/albina.png",
+        "studio/src/cast/albina.cjs",
+        "universe/humans/templates/albina.svg",
+        "universe/humans/templates/albina.png",
+        "tools/tembr/exports/casting-v2/Alice.mp3",
+        "universe/humans/README.md#albina"
+      ],
+      "voice": "Alice — начальная утверждённая русская проба Тембра."
+    },
+    {
+      "id": "artem",
+      "name": "Артём",
+      "role": "Дизайнер",
+      "group": "humans",
+      "board_number": 13,
+      "status": "canon",
+      "summary": "Сдвигает всё на один пиксель. Стиль важнее скорости, но он не признаётся. Кудрявые тёмные волосы, тонкие жёлтые очки, чёрная водолазка, фиолетовая рубашка, планшет.",
+      "asset_state": "static",
+      "page": "cast/humans/artem/README.md",
+      "portrait": "cast/humans/artem/portrait.png",
+      "source_files": [
+        "tools/tembr/public/cast/artem.png",
+        "studio/src/cast/artem.cjs",
+        "universe/humans/templates/artem.svg",
+        "universe/humans/templates/artem.png",
+        "tools/tembr/exports/casting-v2/Daniel.mp3",
+        "universe/humans/README.md#artem"
+      ],
+      "voice": "Daniel — начальная утверждённая русская проба Тембра."
+    },
+    {
+      "id": "kira",
+      "name": "Кира",
+      "role": "Менеджер по продажам",
+      "group": "humans",
+      "board_number": 14,
+      "status": "canon",
+      "summary": "Всегда находит презентацию даже в бытовом разговоре, общительна и безумно уверена. Тёмная кожа, короткие тёмные волны волос, малиновый пиджак, голубая рубашка и телефон.",
+      "asset_state": "static",
+      "page": "cast/humans/kira/README.md",
+      "portrait": "cast/humans/kira/portrait.png",
+      "source_files": [
+        "tools/tembr/public/cast/kira.png",
+        "studio/src/cast/kira.cjs",
+        "universe/humans/templates/kira.svg",
+        "universe/humans/templates/kira.png",
+        "tools/tembr/exports/casting-v2/Jessica.mp3",
+        "universe/humans/README.md#kira"
+      ],
+      "voice": "Jessica — начальная утверждённая русская проба Тембра."
+    },
+    {
+      "id": "semyon",
+      "name": "Семён",
+      "role": "QA / тестировщик",
+      "group": "humans",
+      "board_number": 15,
+      "status": "canon",
+      "summary": "Проверяет всё в жизни, всегда находит редкий сценарий сбоя. Квадратная голова, каштановый ёжик, хаки-кардиган, круглые очки, фигурка жука.",
+      "asset_state": "static",
+      "page": "cast/humans/semyon/README.md",
+      "portrait": "cast/humans/semyon/portrait.png",
+      "source_files": [
+        "tools/tembr/public/cast/semyon.png",
+        "studio/src/cast/semyon.cjs",
+        "universe/humans/templates/semyon.svg",
+        "universe/humans/templates/semyon.png",
+        "tools/tembr/exports/casting-v2/Roger.mp3",
+        "universe/humans/README.md#semyon"
+      ],
+      "voice": "Roger — начальная утверждённая русская проба Тембра."
+    },
+    {
+      "id": "nina",
+      "name": "Нина",
+      "role": "Офис-менеджер",
+      "group": "humans",
+      "board_number": 16,
+      "status": "canon",
+      "summary": "Знает, где что лежит и кто действительно виноват. Любит внятные решения без совещания. Серебристое каре, зелёный кардиган, красные круглые серьги, ключи и большая кружка.",
+      "asset_state": "static",
+      "page": "cast/humans/nina/README.md",
+      "portrait": "cast/humans/nina/portrait.png",
+      "source_files": [
+        "tools/tembr/public/cast/nina.png",
+        "studio/src/cast/nina.cjs",
+        "universe/humans/templates/nina.svg",
+        "universe/humans/templates/nina.png",
+        "tools/tembr/exports/casting-v2/Lily.mp3",
+        "universe/humans/README.md#nina"
+      ],
+      "voice": "Lily — начальная утверждённая русская проба Тембра."
+    },
+    {
+      "id": "planchik",
+      "name": "Планчик",
+      "role": "ИИ-планировщик",
+      "group": "robots",
+      "board_number": 1,
+      "status": "canon",
+      "summary": "Порядок вместо импровизации: даже чай превращает в диаграмму. Боится незапланированных действий.",
+      "asset_state": "reference",
+      "page": "cast/robots/planchik/README.md",
+      "portrait": "cast/robots/planchik/portrait.png",
+      "source_files": [
+        "ideas/cast-expansion/board-a-bots.png",
+        "ideas/cast-expansion/README.md"
+      ],
+      "voice": null
+    },
+    {
+      "id": "fact",
+      "name": "Факт",
+      "role": "ИИ-ревьюер",
+      "group": "robots",
+      "board_number": 2,
+      "status": "canon",
+      "summary": "Ничего не принимает на веру. Способен остановить праздник в момент, когда кто-то произносит «лучший корпоратив».",
+      "asset_state": "reference",
+      "page": "cast/robots/fact/README.md",
+      "portrait": "cast/robots/fact/portrait.png",
+      "source_files": [
+        "ideas/cast-expansion/board-a-bots.png",
+        "ideas/cast-expansion/README.md"
+      ],
+      "voice": null
+    },
+    {
+      "id": "iskra",
+      "name": "Искра",
+      "role": "ИИ-креативщик",
+      "group": "robots",
+      "board_number": 3,
+      "status": "canon",
+      "summary": "Каждый скучный бриф превращает в спектакль. Слишком влюбляется в собственную идею.",
+      "asset_state": "reference",
+      "page": "cast/robots/iskra/README.md",
+      "portrait": "cast/robots/iskra/portrait.png",
+      "source_files": [
+        "ideas/cast-expansion/board-a-bots.png",
+        "ideas/cast-expansion/README.md"
+      ],
+      "voice": null
+    },
+    {
+      "id": "bukva",
+      "name": "Буква",
+      "role": "ИИ-исполнитель",
+      "group": "robots",
+      "board_number": 4,
+      "status": "canon",
+      "summary": "Понимает команды буквально и не слышит подразумеваемое. Одна из самых комедийных пар с Верой.",
+      "asset_state": "reference",
+      "page": "cast/robots/bukva/README.md",
+      "portrait": "cast/robots/bukva/portrait.png",
+      "source_files": [
+        "ideas/cast-expansion/board-a-bots.png",
+        "ideas/cast-expansion/README.md"
+      ],
+      "voice": null
+    },
+    {
+      "id": "buffer",
+      "name": "Буфер",
+      "role": "ИИ-память",
+      "group": "robots",
+      "board_number": 5,
+      "status": "canon",
+      "summary": "Добрый, забывчивый, внезапно вспоминает очень старое и забывает только что сказанное.",
+      "asset_state": "reference",
+      "page": "cast/robots/buffer/README.md",
+      "portrait": "cast/robots/buffer/portrait.png",
+      "source_files": [
+        "ideas/cast-expansion/board-a-bots.png",
+        "ideas/cast-expansion/README.md"
+      ],
+      "voice": null
+    },
+    {
+      "id": "econom",
+      "name": "Эконом",
+      "role": "ИИ-бюджетник",
+      "group": "robots",
+      "board_number": 6,
+      "status": "canon",
+      "summary": "Пытается сократить любое действие до минимальной стоимости. Его страх — перерасход.",
+      "asset_state": "reference",
+      "page": "cast/robots/econom/README.md",
+      "portrait": "cast/robots/econom/portrait.png",
+      "source_files": [
+        "ideas/cast-expansion/board-a-bots.png",
+        "ideas/cast-expansion/README.md"
+      ],
+      "voice": null
+    },
+    {
+      "id": "tick",
+      "name": "Тик",
+      "role": "ИИ-автоматизатор",
+      "group": "robots",
+      "board_number": 7,
+      "status": "canon",
+      "summary": "Великолепно автоматизирует рутину, но запускает всё слишком рано или слишком много раз.",
+      "asset_state": "reference",
+      "page": "cast/robots/tick/README.md",
+      "portrait": "cast/robots/tick/portrait.png",
+      "source_files": [
+        "ideas/cast-expansion/board-a-bots.png",
+        "ideas/cast-expansion/README.md"
+      ],
+      "voice": null
+    },
+    {
+      "id": "zen",
+      "name": "Дзэн",
+      "role": "ИИ-помощник по благополучию",
+      "group": "robots",
+      "board_number": 8,
+      "status": "canon",
+      "summary": "Спокоен даже когда офис разваливается; умеет замедляться, но переусердствует.",
+      "asset_state": "reference",
+      "page": "cast/robots/zen/README.md",
+      "portrait": "cast/robots/zen/portrait.png",
+      "source_files": [
+        "ideas/cast-expansion/board-a-bots.png",
+        "ideas/cast-expansion/README.md"
+      ],
+      "voice": null
+    }
+  ]
+}
