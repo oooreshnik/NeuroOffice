@@ -1,0 +1,31 @@
+{
+  "id": "neurooffice-santa-pizza-v3",
+  "provider": "starimg",
+  "model": "elevenlabs-tts-v4-turbo",
+  "characters": {
+    "Чатик": {
+      "voice": "Will"
+    },
+    "Гриша": {
+      "voice": "Brian"
+    }
+  },
+  "lines": [
+    {
+      "speaker": "Чатик",
+      "text": "Я не робот? Но я же робот!"
+    },
+    {
+      "speaker": "Чатик",
+      "text": "Ух ты! Я сам заказал пиццу!"
+    },
+    {
+      "speaker": "Чатик",
+      "text": "А закажу-ка я каждому по пицце!"
+    },
+    {
+      "speaker": "Гриша",
+      "text": "Надо было подарить кружку."
+    }
+  ]
+}

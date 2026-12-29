@@ -1,0 +1,4 @@
+interface:
+  display_name: "Редактор сценариев Reels"
+  short_description: "Сюжеты, диалоги и раскадровки для «Нейроофиса»"
+  default_prompt: "Используй $reels-editor для разбора идеи и напиши сценарий с двумя разными финалами."

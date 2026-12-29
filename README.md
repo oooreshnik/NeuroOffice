@@ -2,28 +2,41 @@
 
 # Нейроофис · Студия
 
-**[Сейчас в работе](memory/CURRENT.md) · [Серии](editorial/REELS.md) · [Герои](studio/NEUROOFFICE.md) · [Сборка](HANDOFF.md) · [Навык](.agents/skills/motion-studio/SKILL.md)**
+Русскоязычный мультсериал о людях и ИИ-агентах. Единая точка входа для двух авторов и их агентов.
 
-## 01　Я за!
+**[Все серии](episodes/README.md) · [Канон](universe/README.md) · [Инструменты](tools/README.md) · [Память проекта](memory/CURRENT.md) · [Правила агентов](AGENTS.md)**
 
-Вера отправляет Чатика на планёрку с одной инструкцией. Что может пойти не так, если коллеги всего лишь выбирают кофе?
+## Выпуски
 
-[![Кадры пилота](episodes/pilot/frames.jpg)](episodes/pilot/office.mp4)
+| Серия | Обложка | Материалы |
+| :--- | :---: | :--- |
+| [01 · Я за!](episodes/01-ya-za/) | [<img src="episodes/01-ya-za/cover-ya-za.png" width="100" alt="Я за!">](episodes/01-ya-za/) | [MP4 · 30 с](episodes/01-ya-za/office.mp4?raw=true) |
+| [02 · Тихо уйти](episodes/02-quiet-exit/) | [<img src="episodes/02-quiet-exit/cover.png" width="100" alt="Тихо уйти">](episodes/02-quiet-exit/) | [MP4 · 19 с](episodes/02-quiet-exit/Quiet-Exit.mp4?raw=true) · [Описание](episodes/02-quiet-exit/YOUTUBE.md) |
+| [03 · Я не робот!](episodes/03-not-a-robot/) | [<img src="episodes/03-not-a-robot/cover.png" width="100" alt="Я не робот!">](episodes/03-not-a-robot/) | [MP4 · 20 с](episodes/03-not-a-robot/Not-a-robot.mp4?raw=true) · [Описание](episodes/03-not-a-robot/YOUTUBE.md) |
+| [04 · Пять звёзд](episodes/04-five-stars/) | [<img src="episodes/04-five-stars/cover.png" width="100" alt="Пять звёзд">](episodes/04-five-stars/) | [MP4 · 16 с](episodes/04-five-stars/Five-Stars.mp4?raw=true) · [Описание](episodes/04-five-stars/YOUTUBE.md) |
+| [05 · Откат на полвека](episodes/05-rollback/) | [<img src="episodes/05-rollback/rollback-cover.png" width="100" alt="Откат на полвека">](episodes/05-rollback/) | [MP4 · 18 с](episodes/05-rollback/rollback.mp4?raw=true) · [Описание](episodes/05-rollback/YOUTUBE.md) |
 
-**[Скачать мастер MP4](episodes/pilot/office.mp4?raw=true)**　·　[Обложка](episodes/pilot/cover-ya-za.png)　·　[Субтитры](episodes/pilot/office.ru.srt)　·　[Оставить замечание](episodes/pilot/FEEDBACK.md)
+Актуальные подтверждённые статусы и прямые ссылки: [журнал выпусков](editorial/REELS.md).
 
-## Кто в кадре
+## Карта проекта
 
-![Вера, Чатик и Паша](universe/office-cast.png)
-
-| Задача | Где искать |
+| Раздел | Содержание |
 | --- | --- |
-| Изменить мимику и жесты | [Рисовка](studio/src/scenes/office-cast.cjs) и [постановка](studio/src/scenes/office.cjs) |
-| Пересобрать звук | [Реплики и голоса](studio/recipes/sound.json) и [микшер](studio/office_mix.py) |
-| Изменить монтаж | [Проект](studio/projects/office.json) |
-| Оформить канал | [Аватар и баннер](branding/) |
-| Передать работу | [Правила агентов](AGENTS.md) и [память проекта](memory/CURRENT.md) |
+| [episodes/](episodes/README.md) | Готовые мастера, обложки, описания и материалы выпусков |
+| [universe/](universe/README.md) | Канон, портреты, голоса, анимационные шаблоны |
+| [studio/](studio/README.md) | Motion Studio 1.0, сцены и редактируемые исходники |
+| [tools/](tools/README.md) | Writers Room 0.2.0, Тембр 0.1.2 |
+| [editorial/](editorial/README.md) | Журнал выпусков, сценарный процесс и публикации |
+| [ideas/](ideas/README.md) | Черновики, кандидаты персонажей, исследования |
+| [branding/](branding/) | Баннер и айдентика |
+| [memory/](memory/CURRENT.md) | Передача работы, решения авторов, история |
+| [.agents/skills/](.agents/skills/) | Навыки для агентов |
+| [upstream/](upstream/) | Сведения об исходных инструментах |
 
-## Первый обмен
+## Начать работу
 
-Откройте корень NeuroOffice в Codex. Попросите агента прочитать AGENTS.md и memory/CURRENT.md. Для проверки создайте ветку review/pilot, добавьте одно наблюдение с таймкодом и откройте Pull Request. Второй автор сможет обсудить его до изменения мастера.
+1. Прочитай [AGENTS.md](AGENTS.md), [память](memory/CURRENT.md) и [журнал](editorial/REELS.md).
+2. Для сценария используй [Writers Room](tools/writers-room/README.md), для озвучки — [Тембр](tools/tembr/README.md), для постановки — [Motion Studio](studio/README.md).
+3. Создай отдельную ветку от свежего main; после проверки передай результат через PR. [Установка и команды](HANDOFF.md).
+
+Не работай с чужой незавершённой веткой без согласования. Не добавляй ключи и локальные базы.

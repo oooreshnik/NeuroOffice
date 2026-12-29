@@ -1,0 +1,6 @@
+{
+  "name": "Тембр",
+  "description": "Русскоязычная веб-студия синтеза речи с режиссурой голоса, диалогами, библиотекой живых тегов, мастерингом в реальном времени и экспортом в WAV/MP3.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

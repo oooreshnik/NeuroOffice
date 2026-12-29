@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "phrase": "Ну что, готов? Отлично! Только обещай, что ничего не сломаешь.",
+  "model": "elevenlabs-tts-v4-turbo",
+  "lastAttemptAt": 0,
+  "entries": {
+    "Roger": {
+      "status": "ready",
+      "startedAt": 0,
+      "finishedAt": 0,
+      "size": 85724,
+      "sha256": "c32ac2c6a5fd255f19613d67c3cdfb265d823e97794b29020e9bb96cb8dae53c"
+    },
+    "Sarah": {
+      "status": "ready",
+      "startedAt": 0,
+      "finishedAt": 0,
+      "size": 82798,
+      "sha256": "2f31f0eb754bfddfda4992dc7cf4dbf12984a072f2f9b1cb81a7746e5e5e1c73"
+    },
+    "Laura": {
+      "status": "ready",
+      "startedAt": 0,
+      "finishedAt": 0,
+      "size": 85724,
+      "sha256": "3c8b8e49c5a331a2d1a5fb062074791781adcde74c595591ffb676569a182507"
+    },
+    "Charlie": {
+      "status": "ready",
+      "startedAt": 0,
+      "finishedAt": 0,
+      "size": 82798,
+      "sha256": "878290399a0e589cbea440c84eb28e798ae5021ef3effa8414e74a89ca6fd381"
+    },
+    "George": {
+      "status": "ready",
+      "startedAt": 0,
+      "finishedAt": 0,
+      "size": 84470,
+      "sha256": "c5cbf92ddfa2c6760305a7e7d0cc5b1174672af113d653abe1f1a39d25a4d1e3"
+    },
+    "Callum": {
+      "status": "ready",
+      "startedAt": 0,
+      "finishedAt": 0,
+      "size": 90740,
+      "sha256": "01776250ce959bebba070312ee3656c216b4d410a905990d43c4192cf5459b00"
+    },
+    "River": {
+      "status": "ready",
+      "startedAt": 0,
+      "finishedAt": 0,
+      "size": 82798,
+      "sha256": "2ac2bde905537222363b6723a93f47a4cb8a4b2839da7261a1c5749737dcd5eb"
+    },
+    "Liam": {
+      "status": "ready",
+      "startedAt": 0,
+      "finishedAt": 0,
+      "size": 81545,
+      "sha256": "f6d858bd82cb8bb51a87f37217d5a29d0d04dea991090d35fbc69c43155dca62"
+    },
+    "Charlotte": {
+      "status": "failed",
+      "startedAt": 0,
+      "finishedAt": 0,
+      "reason": "provider_http",
+      "providerStatus": 400
+    },
+    "Alice": {
+      "status": "ready",
+      "startedAt": 0,
+      "finishedAt": 0,
+      "size": 82798,
+      "sha256": "a577dc80899a0f75ce4fea9ca678897f7d54834b2b55d3fdf21fcad459a8b77e"
+    },
+    "Matilda": {
+      "status": "ready",
+      "startedAt": 0,
+      "finishedAt": 0,
+      "size": 84470,
+      "sha256": "d00d98a802a63584e25045fdac08462c9b87f5b78760a0fbc59aed7681228071"
+    },
+    "Will": {
+      "status": "ready",
+      "startedAt": 0,
+      "finishedAt": 0,
+      "size": 85724,
+      "sha256": "81fe20c2865f894d2a239f213dff805ff0b847fbb753ef67498e0df2e8c99bb1"
+    },
+    "Jessica": {
+      "status": "ready",
+      "startedAt": 0,
+      "finishedAt": 0,
+      "size": 86978,
+      "sha256": "e8c1f7a70de92748b35f9e576968ad181cb31ebe0f3184b88dc68b3d3e555889"
+    },
+    "Eric": {
+      "status": "ready",
+      "startedAt": 0,
+      "finishedAt": 0,
+      "size": 81545,
+      "sha256": "05a06bda6f9e10444ba4393c47a11a9f9f1c50978b4810d60ac7743f23ddc4a3"
+    },
+    "Chris": {
+      "status": "ready",
+      "startedAt": 0,
+      "finishedAt": 0,
+      "size": 84470,
+      "sha256": "586cead79400d72a5dbed1d927b10b40d74b3da581a8979ecfc9cdb4a4cdb871"
+    },
+    "Brian": {
+      "status": "ready",
+      "startedAt": 0,
+      "finishedAt": 0,
+      "size": 84470,
+      "sha256": "126f2098f3488a9e9dfc761ea86dbd0a7f207a8d3dd63b0fc22a6cabadf0bd0b"
+    },
+    "Daniel": {
+      "status": "ready",
+      "startedAt": 0,
+      "finishedAt": 0,
+      "size": 85724,
+      "sha256": "14cb7966bbea272338dcc7460c89892f77fedbf1d1bf8d636509e8f1493e6dc6"
+    },
+    "Lily": {
+      "status": "ready",
+      "startedAt": 0,
+      "finishedAt": 0,
+      "size": 86978,
+      "sha256": "5c54fc60f9ef1e9ebf0fa9789011a394f389bba9494046d3fa33b3abf5977023"
+    },
+    "Bill": {
+      "status": "ready",
+      "startedAt": 0,
+      "finishedAt": 0,
+      "size": 86978,
+      "sha256": "bf8b540303c9d987395d1fd5e7f09ca612dc1bc32fb22cdc686e1d6b9c60dc2f"
+    },
+    "Aria": {
+      "status": "failed",
+      "startedAt": 0,
+      "finishedAt": 0,
+      "reason": "provider_http",
+      "providerStatus": 400
+    }
+  }
+}
