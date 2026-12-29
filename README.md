@@ -4,6 +4,16 @@
 
 **[Сейчас в работе](memory/CURRENT.md) · [Серии](editorial/REELS.md) · [Герои](studio/NEUROOFFICE.md) · [Сборка](HANDOFF.md) · [Навык](.agents/skills/motion-studio/SKILL.md)**
 
+## Серии
+
+[01 · Я за!](episodes/pilot/) · [02 · Тихо уйти, PR №7](https://github.com/oooreshnik/NeuroOffice/pull/7) · [03 · Я не робот](Серия%203/)
+
+### 03 · Я не робот
+
+[![Кадры третьей серии](Серия%203/frames.jpg)](Серия%203/Not-a-robot.mp4)
+
+[Мастер MP4](Серия%203/Not-a-robot.mp4?raw=true) · [Обложка](Серия%203/cover.png) · [Текст выпуска](Серия%203/YOUTUBE.md) · [Сборка](studio/santa3/)
+
 ## 01　Я за!
 
 Вера отправляет Чатика на планёрку с одной инструкцией. Что может пойти не так, если коллеги всего лишь выбирают кофе?

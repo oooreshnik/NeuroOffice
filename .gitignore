@@ -10,3 +10,4 @@ __pycache__/
 studio/work/
 studio/out/
 *.log
+!/Серия 3/Not-a-robot.mp4
