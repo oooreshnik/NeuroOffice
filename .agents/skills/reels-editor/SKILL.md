@@ -5,7 +5,7 @@ description: "Редактура и разработка идей, первых 
 
 # Редактор сценариев Reels
 
-Работай из корня NeuroOffice. Прочитай AGENTS.md, memory/CURRENT.md и editorial/REELS.md. Если есть editorial/BRIEF.md, сверь его с задачей. При отсутствии брифа опирайся на указания авторов и доступные материалы. Для героев пилота открой studio/NEUROOFFICE.md. Для разбора пилота используй episodes/pilot/office.ru.srt и episodes/pilot/frames.jpg. Различай то, что видно на экране, то, что сказано, и свою оценку.
+Работай из корня NeuroOffice. Прочитай AGENTS.md, memory/CURRENT.md и editorial/REELS.md. Если есть editorial/BRIEF.md, сверь его с задачей. При отсутствии брифа опирайся на указания авторов и доступные материалы. Для героев пилота открой studio/NEUROOFFICE.md. Для разбора пилота используй episodes/01-ya-za/office.ru.srt и episodes/01-ya-za/frames.jpg. Различай то, что видно на экране, то, что сказано, и свою оценку.
 
 ## Выбор идеи
 

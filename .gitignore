@@ -4,8 +4,8 @@
 node_modules/
 .cache/
 *.mp4
-!/Серия 1/office.mp4
-!/Серия 2/Quiet-Exit.mp4
+!/episodes/01-ya-za/office.mp4
+!/episodes/02-quiet-exit/Quiet-Exit.mp4
 studio/quiet-exit/checks/
 studio/quiet-exit/*.wav
 studio/quiet-exit/parts.txt
@@ -15,5 +15,7 @@ __pycache__/
 studio/work/
 studio/out/
 *.log
-!/Серия 3/Not-a-robot.mp4
-!/Серия 4/Five-Stars.mp4
+!/episodes/03-not-a-robot/Not-a-robot.mp4
+!/episodes/04-five-stars/Five-Stars.mp4
+
+!/episodes/05-rollback/rollback.mp4
