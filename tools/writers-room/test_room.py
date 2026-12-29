@@ -31,10 +31,12 @@ class Workflow(unittest.TestCase):
         self.assertIn("панчлайн", guidance[1])
         self.assertIn("петлю", guidance[2])
         ideas = context["shorts_optional_ideas"]
-        self.assertEqual(len(ideas), 3)
+        self.assertEqual(len(ideas), 5)
         self.assertIn("любопытства", ideas[0])
         self.assertIn("Скрытый гэг", ideas[1])
         self.assertIn("Shorts Series", ideas[2])
+        self.assertIn("реакция", ideas[3])
+        self.assertIn("тишину", ideas[4])
         self.assertFalse(self.db.exists())
 
     def test_roundtrip(self):
