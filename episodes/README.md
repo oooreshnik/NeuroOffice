@@ -10,6 +10,8 @@
 | [04 · Пять звёзд](04-five-stars/) | [16 с](04-five-stars/Five-Stars.mp4?raw=true) | [PNG](04-five-stars/cover.png) | [YOUTUBE.md](04-five-stars/YOUTUBE.md) | [Сборка](../studio/stars4/) |
 | [05 · Откат на полвека](05-rollback/) | [18 с](05-rollback/rollback.mp4?raw=true) | [PNG](05-rollback/rollback-cover.png) | [YOUTUBE.md](05-rollback/YOUTUBE.md) | Не переданы |
 
+**В работе · НЕ ДОДЕЛАНО** · [«Кто это смотрит?» / Огурец V2](watch-v2/) · 24 с · Без номера, к публикации не готово. [Код и передача агенту](../studio/watch-v2/).
+
 [Журнал публикаций](../editorial/REELS.md) · [На главную](../README.md)
 
 Новые выпуски: `NN-id/` с README, MP4, обложкой и текстом публикации; SRT, кадры и исходники только если доступны.

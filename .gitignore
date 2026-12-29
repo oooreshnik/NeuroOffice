@@ -19,3 +19,8 @@ studio/out/
 !/episodes/04-five-stars/Five-Stars.mp4
 
 !/episodes/05-rollback/rollback.mp4
+!/episodes/watch-v2/watch-v2.mp4
+studio/watch-v2/work/
+studio/watch-v2/out/
+studio/watch-v2/media/watch.wav
+studio/watch-v2/media/watch-bed.wav
