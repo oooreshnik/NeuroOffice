@@ -23,6 +23,15 @@ class Workflow(unittest.TestCase):
         self.assertEqual(result.returncode, int(fail), result.stdout + result.stderr)
         return json.loads(result.stdout)
 
+    def test_shorts_production_guidance(self):
+        context = self.cli("context", "Shorts")
+        guidance = context["shorts_production_guidance"]
+        self.assertEqual(len(guidance), 5)
+        self.assertIn("первый кадр", guidance[0])
+        self.assertIn("панчлайн", guidance[1])
+        self.assertIn("петлю", guidance[2])
+        self.assertFalse(self.db.exists())
+
     def test_roundtrip(self):
         self.assertEqual(len(self.cli("context","планёрка")["cast"]),11)
         self.assertFalse(self.db.exists())
