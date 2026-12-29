@@ -12,7 +12,7 @@ const rgba=canvas=>canvas.getContext('2d').getImageData(0,0,canvas.width,canvas.
 async function render(){
  fs.mkdirSync(base,{recursive:true})
  const sheet=make(1840,920), ctx=sheet.getContext('2d')
- for(const [index,id] of cast.ids.entries()){
+ for(const [index,id] of cast.staticIds.entries()){
    const info=people.find(c=>c.id===id)
    assert(info&&info.num===String(index+9).padStart(2,'0'))
    const layers=cast.parts(id)

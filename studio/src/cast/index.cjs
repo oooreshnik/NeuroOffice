@@ -1,10 +1,12 @@
-// Static cel templates. One drawing program per portrait. No raster dependencies.
+// Shared entry point. Keep the 09–16 sheet order independent of the animated cast.
+const trio = require('./trio/index.cjs')
 const actors = {liza:require('./liza.cjs'), grisha:require('./grisha.cjs'),
   misha:require('./misha.cjs'), albina:require('./albina.cjs'),
   artem:require('./artem.cjs'), kira:require('./kira.cjs'),
   semyon:require('./semyon.cjs'), nina:require('./nina.cjs')}
 const ink='#1c1022'
-const ids=Object.keys(actors)
+const staticIds=Object.keys(actors)
+const ids=[...staticIds,...trio.ids]
 const cache=new Map()
 function compile(id){
   if(!Object.hasOwn(actors,id))throw Error('Unknown character '+id)
@@ -25,8 +27,10 @@ function compile(id){
   cache.set(id,groups)
   return groups
 }
-function parts(id){return compile(id).map(v=>v.name)}
-function draw(g,id,{x=0,y=0,size=230,flip=false,hide=[],only=null,palette={}}={}){
+function parts(id){if(trio.ids.includes(id))return trio.parts(id);return compile(id).map(v=>v.name)}
+function draw(g,id,options={}){
+  if(trio.ids.includes(id))return trio.draw(g,id,{size:230,...options})
+  const {x=0,y=0,size=230,flip=false,hide=[],only=null,palette={}}=options
   const {Path2D}=require('@napi-rs/canvas')
   const s=size/230
   const col=c=>palette[c]||c
@@ -54,7 +58,8 @@ function draw(g,id,{x=0,y=0,size=230,flip=false,hide=[],only=null,palette={}}={}
     }
   }finally{g.restore()}
 }
-function svg(id){
+function svg(id,options){
+  if(trio.ids.includes(id))return trio.svg(id,options)
   const node=({tag,attr:a,fill,stroke,width,angle})=>{
     const transform=angle?' transform="rotate('+angle+' '+(a.cx??a.x+a.width/2)+' '+(a.cy??a.y+a.height/2)+')"':''
     const attrs=Object.entries(a).map(([k,v])=>k+'="'+v+'"').join(' ')
@@ -63,4 +68,4 @@ function svg(id){
   return '<svg xmlns="http://www.w3.org/2000/svg" width="920" height="920" viewBox="0 0 230 230" stroke-linecap="round" stroke-linejoin="round">\n'+
     compile(id).map(g=>'<g id="'+g.name+'">\n'+g.items.map(node).join('\n')+'\n</g>').join('\n')+'\n</svg>\n'
 }
-module.exports={draw,parts,svg,ids}
+module.exports={draw,parts,svg,ids,staticIds,animatedIds:trio.ids}

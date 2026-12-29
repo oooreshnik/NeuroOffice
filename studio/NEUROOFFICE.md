@@ -16,6 +16,10 @@ Motion Studio читает projects/office.json. Герои отрисовыва
 
 Из studio в настроенном окружении запустите `python office_mix.py` для сборки media/office.wav и покадровой огибающей речи media/mouth.json из исходных WAV. Мимика привязана к громкости речи и темпу, без фонемного распознавания. Для изменений монтажа используйте `python build.py office sheet`, `python build.py office proxy` и `python build.py office full`. Проверки Cinetic Studio и Animated Shorts сохраняются в out/office.html. Основной файл README.md описывает среду и локальный интерфейс.
 
+## Вера, Чатик и Паша в новых сценах
+
+[Портреты, видео и пример подключения](../universe/trio/README.md) · [Код](src/cast/trio/). Для поясных планов с мимикой и жестами используйте `cast.draw` из `src/cast/index.cjs`. Сцена пилота по-прежнему подключает `src/scenes/office-cast.cjs`.
+
 ## Люди 09–16
 
 [Портреты, характеры и голоса](../universe/humans/README.md) · [данные для студии](../tools/tembr/src/data/humans.json). Для будущих серий используйте эти рисованные образы. Состав и мастер пилота сохраняются.
