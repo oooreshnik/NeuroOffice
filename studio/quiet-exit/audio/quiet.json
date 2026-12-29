@@ -1,0 +1,1 @@
+{"id":"quiet-ny-v1","provider":"starimg","model":"elevenlabs-tts-v4-turbo","characters":{"Вера":{"voice":"Sarah"},"Чатик":{"voice":"Will"}},"lines":[{"speaker":"Вера","text":"Чатик, сделай так, чтобы никто не заметил, что я ушла с корпоратива."},{"speaker":"Чатик","text":"Копирую!"},{"speaker":"Вера","text":"Гениально!"}]}
