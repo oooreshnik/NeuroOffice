@@ -9,6 +9,7 @@
 | [03 · Я не робот!](03-not-a-robot/) | [20 с](03-not-a-robot/Not-a-robot.mp4?raw=true) | [PNG](03-not-a-robot/cover.png) | [YOUTUBE.md](03-not-a-robot/YOUTUBE.md) | [Сборка](../studio/santa3/) |
 | [04 · Пять звёзд](04-five-stars/) | [16 с](04-five-stars/Five-Stars.mp4?raw=true) | [PNG](04-five-stars/cover.png) | [YOUTUBE.md](04-five-stars/YOUTUBE.md) | [Сборка](../studio/stars4/) |
 | [05 · Откат на полвека](05-rollback/) | [18 с](05-rollback/rollback.mp4?raw=true) | [PNG](05-rollback/rollback-cover.png) | [YOUTUBE.md](05-rollback/YOUTUBE.md) | Не переданы |
+| [06 · Праздничный стол.zip](06-feast-zip/) | [15 с](06-feast-zip/Feast-Zip.mp4?raw=true) | [PNG](06-feast-zip/cover.png) | [YOUTUBE.md](06-feast-zip/YOUTUBE.md) | [Сборка](../studio/feast6/) |
 
 [Журнал публикаций](../editorial/REELS.md) · [На главную](../README.md)
 

@@ -15,6 +15,7 @@
 | [03 · Я не робот!](episodes/03-not-a-robot/) | [<img src="episodes/03-not-a-robot/cover.png" width="100" alt="Я не робот!">](episodes/03-not-a-robot/) | [MP4 · 20 с](episodes/03-not-a-robot/Not-a-robot.mp4?raw=true) · [Описание](episodes/03-not-a-robot/YOUTUBE.md) |
 | [04 · Пять звёзд](episodes/04-five-stars/) | [<img src="episodes/04-five-stars/cover.png" width="100" alt="Пять звёзд">](episodes/04-five-stars/) | [MP4 · 16 с](episodes/04-five-stars/Five-Stars.mp4?raw=true) · [Описание](episodes/04-five-stars/YOUTUBE.md) |
 | [05 · Откат на полвека](episodes/05-rollback/) | [<img src="episodes/05-rollback/rollback-cover.png" width="100" alt="Откат на полвека">](episodes/05-rollback/) | [MP4 · 18 с](episodes/05-rollback/rollback.mp4?raw=true) · [Описание](episodes/05-rollback/YOUTUBE.md) |
+| [06 · Праздничный стол.zip](episodes/06-feast-zip/) | [<img src="episodes/06-feast-zip/cover.png" width="100" alt="Праздничный стол.zip">](episodes/06-feast-zip/) | [MP4 · 15 с](episodes/06-feast-zip/Feast-Zip.mp4?raw=true) · [Описание](episodes/06-feast-zip/YOUTUBE.md) |
 
 Актуальные подтверждённые статусы и прямые ссылки: [журнал выпусков](editorial/REELS.md).
 
