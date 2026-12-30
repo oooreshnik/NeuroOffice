@@ -1,0 +1,52 @@
+{
+  "samples": [
+    {
+      "id": "thinking",
+      "name": "Чатик думает",
+      "description": "Наклон головы, взгляд вверх, рука у подбородка и живые точки мысли.",
+      "file": "/library/thinking.json",
+      "kind": "thinking",
+      "preview": "/library/thinking-preview.png"
+    },
+    {
+      "id": "ready",
+      "name": "Чатик готов",
+      "description": "Приветственный взмах, моргание и мягкое дыхание.",
+      "file": "/library/ready.json",
+      "kind": "ready",
+      "preview": "/library/ready-preview.png"
+    },
+    {
+      "id": "success",
+      "name": "Задача выполнена",
+      "description": "Подготовительный присед, радостный прыжок, знак готовности и конфетти.",
+      "file": "/library/success.json",
+      "kind": "success",
+      "preview": "/library/success-preview.png"
+    },
+    {
+      "id": "loading",
+      "name": "Чатик в работе",
+      "description": "Мягкая орбита со световыми точками, взгляд следует за движением.",
+      "file": "/library/loading.json",
+      "kind": "loading",
+      "preview": "/library/loading-preview.png"
+    },
+    {
+      "id": "superhero",
+      "name": "Чатик-супергерой",
+      "description": "Короткий полёт с красным плащом, акцентами скорости и звёздами.",
+      "file": "/library/superhero.json",
+      "kind": "superhero",
+      "preview": "/library/superhero-preview.png"
+    },
+    {
+      "id": "speaking",
+      "name": "Чатик говорит",
+      "description": "Ритмическая речь с артикуляцией, руками и векторной звуковой волной.",
+      "file": "/library/speaking.json",
+      "kind": "speaking",
+      "preview": "/library/speaking-preview.png"
+    }
+  ]
+}
