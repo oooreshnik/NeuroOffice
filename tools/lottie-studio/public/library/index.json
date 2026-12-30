@@ -1,6 +1,20 @@
 {
   "samples": [
     {
+      "id": "office-vera",
+      "name": "Вера · Нейроофис",
+      "description": "Руководитель. Жест, кивок, удивление и речь из записи.",
+      "file": "/library/office-vera.json",
+      "preview": "/library/office-vera-preview.png"
+    },
+    {
+      "id": "office-chatik",
+      "name": "Чатик · Нейроофис",
+      "description": "Мятный ассистент. Взмах, кивок, удивление и речь из записи.",
+      "file": "/library/office-chatik.json",
+      "preview": "/library/office-chatik-preview.png"
+    },
+    {
       "id": "thinking",
       "name": "Чатик думает",
       "description": "Наклон головы, взгляд вверх, рука у подбородка и живые точки мысли.",

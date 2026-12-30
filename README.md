@@ -43,3 +43,5 @@
 Не работай с чужой незавершённой веткой без согласования. Не добавляй ключи и локальные базы.
 
 [Эксперимент · Виброрежим](episodes/exp-vibro/) · [Тест Lottie](TEST-REPORT.md) · 10 с, 60 fps, вне нумерации.
+
+[**Lottie Engine**](tools/lottie-studio/docs/ENGINE.md) · [Запуск Центра и Studio](Start-Lottie.cmd) · [Эталоны героев](tools/lottie-studio/public/library/office-cast.json). Оба варианта анимации доступны на выбор.

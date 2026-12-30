@@ -104,8 +104,15 @@ class Handler(BaseHTTPRequestHandler):
             self.send_response(200);self.send_header('Content-Type','application/json; charset=utf-8');self.send_header('Content-Length',str(len(data)));self.send_header('Cache-Control','no-store');self.end_headers()
             if not head:self.wfile.write(data)
             return
-        if route in ('/','/index.html','/app.js','/style.css'):
+        if route in ('/','/index.html','/app.js','/style.css','/lottie.js','/lottie.css'):
             p=BASE/('index.html' if route=='/' else route.lstrip('/'))
+        elif route=='/lottie/Vibro.json':
+            p=safe_file(REPO,'studio/vibro/Vibro.json',('studio/vibro/Vibro.json',))
+        elif route.startswith('/lottie/'):
+            allowed=('perform.mjs','vendor/lottie_light.min.js','library/office-cast.json',
+                     'library/office-vera.json','library/office-chatik.json')
+            key=route[len('/lottie/'):]
+            p=safe_file(CENTER.parent/'lottie-studio'/'public',key,allowed) if key in allowed else None
         elif route.startswith('/repo/'):
             p=safe_file(REPO,route[6:],REPO_ROOTS)
             if p and p.suffix.lower() in ('.wav','.mp3','.ogg'):p=None
@@ -130,6 +137,7 @@ class Handler(BaseHTTPRequestHandler):
                 self.send_response(416);self.send_header('Content-Range',f'bytes */{size}');self.end_headers();return
             first=int(ma[1]);last=min(int(ma[2]),last) if ma[2] else last;partial=True
         mime=mimetypes.guess_type(str(p))[0] or 'application/octet-stream'
+        if p.suffix.lower() in ('.js','.mjs'):mime='text/javascript; charset=utf-8'
         if p.suffix.lower() in ('.md','.cjs'):mime='text/plain; charset=utf-8'
         self.send_response(206 if partial else 200)
         self.send_header('Content-Type',mime);self.send_header('X-Content-Type-Options','nosniff')

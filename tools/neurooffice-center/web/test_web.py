@@ -25,6 +25,16 @@ class Test(unittest.TestCase):
  def test_traversal(self):
   for p in ['/repo/tools/tembr/.env.local','/repo/cast/../../.git/config','/repo/cast/%2e%2e/%2e%2e/.git/config','/center/../web/server.py','/audio/../../foo','/repo/studio/media/nofoley.wav','/repo/cast/manifest.json:stream','/repo/cast/..%5c..%5c.env']:
    self.blocked(p)
+ def test_lottie(self):
+  with self.open('/lottie/library/office-cast.json') as r: actors=json.load(r)['characters']
+  self.assertTrue({'vera','chatik'}.issubset({c['id'] for c in actors}))
+  for c in actors:
+   with self.open('/lottie/library/office-'+c['id']+'.json') as r: a=json.load(r)
+   self.assertEqual(a['layers'][0]['mn'],'neurooffice.'+c['id'])
+   self.assertEqual(a['fr'],60)
+  for path in ['/lottie/perform.mjs','/lottie/vendor/lottie_light.min.js','/lottie.js']:
+   with self.open(path) as r:self.assertIn('javascript',r.headers['Content-Type'])
+  for path in ['/lottie/../server.py','/lottie/library/../app.mjs','/lottie/data/projects','/lottie/server.mjs']:self.blocked(path)
  def test_audio(self):
   with self.open('/audio/sfx.printer') as r:self.assertEqual(r.status,200)
   self.blocked('/audio/invalid-cue')
