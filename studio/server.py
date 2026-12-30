@@ -23,6 +23,7 @@ def inventory():
     result=[]
     for path in sorted(Path('projects').glob('*.json')):
         p=read(path);name=p['id']
+        if (ROOT / p['scene'] / 'scene.mjs').is_file():continue
         files={}
         for prefix in ['','-preview']:
             target=Path('out')/(name+prefix+'.mp4')

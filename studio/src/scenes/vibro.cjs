@@ -1,4 +1,4 @@
-// Entry for direct.py / build.validate. Only the experimental driver calls compile().
+// Entry for direct.py / build.validate. The Lottie driver calls compile().
 exports.compile=async (project,frames,mouth)=>{
  const {compile}=await import('../../lottie/adapter.mjs')
  const {stage}=await import('../../vibro/scene.mjs')

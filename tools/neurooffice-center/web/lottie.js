@@ -71,6 +71,17 @@ async function lottiePage(){
      show(Object.keys(c.actions)[0])
    }
    toggle()
+   const packages=(await get('library/index.json')).samples.filter(s=>s.character)
+   if(packages.length){
+     const pack=el('div','lt-note')
+     pack.append(el('h2','','Клипы'))
+     for(const clip of packages){
+       const item=el('a','lt-doc',clip.name+' · '+clip.duration+' с ↗')
+       item.href='http://127.0.0.1:8809/#clip='+encodeURIComponent(clip.id)
+       item.target='_blank';item.rel='noopener';pack.append(item)
+     }
+     pack.style.flexWrap='wrap';container.append(pack)
+   }
    const note=el('div','lt-note')
    const sample=el('video','lt-demo')
    sample.controls=true;sample.playsInline=true;sample.preload='none'

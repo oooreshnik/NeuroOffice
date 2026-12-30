@@ -109,7 +109,7 @@ class Handler(BaseHTTPRequestHandler):
         elif route=='/lottie/Vibro.json':
             p=safe_file(REPO,'studio/vibro/Vibro.json',('studio/vibro/Vibro.json',))
         elif route.startswith('/lottie/'):
-            allowed=('perform.mjs','vendor/lottie_light.min.js','library/office-cast.json',
+            allowed=('library/index.json','perform.mjs','vendor/lottie_light.min.js','library/office-cast.json',
                      'library/office-vera.json','library/office-chatik.json')
             key=route[len('/lottie/'):]
             p=safe_file(CENTER.parent/'lottie-studio'/'public',key,allowed) if key in allowed else None

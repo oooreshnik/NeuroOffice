@@ -1,5 +1,5 @@
 """Offline export of arbitrary Studio vector JSON, without a NeuroOffice checkout."""
-import argparse,json,math,subprocess as sp
+import argparse,json,subprocess as sp
 from pathlib import Path
 import imageio_ffmpeg as ff
 

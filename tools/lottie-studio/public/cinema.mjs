@@ -136,7 +136,6 @@ export function openCinema(scene,title,frame,download){
    }catch(e){status(e.name==='AbortError'?'Экспорт отменён':e.message)}
    finally{disabled.forEach(e=>e.disabled=false);controller=null;$('Export').textContent='Экспорт MP4';seek(frame)}
  }
- $('Close')?.removeAttribute('disabled')
  document.getElementById('closeFilm').onclick=()=>controller?controller.abort():dialog.close()
  dialog.oncancel=e=>{if(controller){e.preventDefault();controller.abort()}}
  dialog.onclose=()=>{
