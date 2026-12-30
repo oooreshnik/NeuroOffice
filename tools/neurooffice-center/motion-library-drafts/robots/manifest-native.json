@@ -1,0 +1,3340 @@
+{
+  "schemaVersion": 1,
+  "group": "robots",
+  "fps": 30,
+  "characters": [
+    {
+      "id": "chatik",
+      "name": "Чатик",
+      "canonStatus": "canon",
+      "assetState": "animated",
+      "rig": {
+        "id": "chatik-trio",
+        "version": "trio-v1-00a1c5670c75",
+        "source": [
+          "studio/src/cast/trio/chatik.cjs",
+          "studio/src/cast/trio/index.cjs",
+          "studio/src/cast/index.cjs"
+        ],
+        "compatibility": "Motion Studio cast.draw/cast.svg; waist-up frontal vector; no feet, independent fingers or true head pitch"
+      },
+      "portrait": "cast/robots/chatik/portrait.png",
+      "clips": [
+        {
+          "id": "chatik.idle",
+          "action": "idle",
+          "label": "Ожидание · парение",
+          "status": "ready",
+          "frames": 120,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "chatik-trio@trio-v1-00a1c5670c75",
+          "module": "chatik-motion.cjs",
+          "export": "sample/draw/svg",
+          "preview": "preview.html#chatik.idle",
+          "qa": {
+            "status": "tested",
+            "kind": "deterministic native Canvas/SVG representative frames"
+          },
+          "notes": null
+        },
+        {
+          "id": "chatik.greeting",
+          "action": "greeting",
+          "label": "Приветствие · взмах",
+          "status": "ready",
+          "frames": 72,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 8
+          },
+          "compatibility": "chatik-trio@trio-v1-00a1c5670c75",
+          "module": "chatik-motion.cjs",
+          "export": "sample/draw/svg",
+          "preview": "preview.html#chatik.greeting",
+          "qa": {
+            "status": "tested",
+            "kind": "deterministic native Canvas/SVG representative frames"
+          },
+          "notes": null
+        },
+        {
+          "id": "chatik.think",
+          "action": "think",
+          "label": "Размышление · поиск решения",
+          "status": "ready",
+          "frames": 96,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "chatik-trio@trio-v1-00a1c5670c75",
+          "module": "chatik-motion.cjs",
+          "export": "sample/draw/svg",
+          "preview": "preview.html#chatik.think",
+          "qa": {
+            "status": "tested",
+            "kind": "deterministic native Canvas/SVG representative frames"
+          },
+          "notes": null
+        },
+        {
+          "id": "chatik.talk",
+          "action": "talk",
+          "label": "Реплика · артикуляция от огибающей",
+          "status": "ready",
+          "frames": 90,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 5,
+            "outFrames": 5
+          },
+          "compatibility": "chatik-trio@trio-v1-00a1c5670c75",
+          "module": "chatik-motion.cjs",
+          "export": "sample/draw/svg",
+          "preview": "preview.html#chatik.talk",
+          "qa": {
+            "status": "tested",
+            "kind": "deterministic native Canvas/SVG representative frames"
+          },
+          "notes": "Передать speech [0..1] из покадровой огибающей."
+        },
+        {
+          "id": "chatik.nod",
+          "action": "nod",
+          "label": "Согласие · кивок-парение",
+          "status": "ready",
+          "frames": 42,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 5,
+            "outFrames": 6
+          },
+          "compatibility": "chatik-trio@trio-v1-00a1c5670c75",
+          "module": "chatik-motion.cjs",
+          "export": "sample/draw/svg",
+          "preview": "preview.html#chatik.nod",
+          "qa": {
+            "status": "tested",
+            "kind": "deterministic native Canvas/SVG representative frames"
+          },
+          "notes": "Кивок имитируется корпусом и экраном, риг без отдельного head-pitch."
+        },
+        {
+          "id": "chatik.react",
+          "action": "react",
+          "label": "Реакция · удивление",
+          "status": "ready",
+          "frames": 48,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 8
+          },
+          "compatibility": "chatik-trio@trio-v1-00a1c5670c75",
+          "module": "chatik-motion.cjs",
+          "export": "sample/draw/svg",
+          "preview": "preview.html#chatik.react",
+          "qa": {
+            "status": "tested",
+            "kind": "deterministic native Canvas/SVG representative frames"
+          },
+          "notes": null
+        },
+        {
+          "id": "chatik.enter",
+          "action": "enter",
+          "label": "Вход · пролет слева (без ног)",
+          "status": "ready",
+          "frames": 60,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "offscreen-left",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 0,
+            "outFrames": 8
+          },
+          "compatibility": "chatik-trio@trio-v1-00a1c5670c75",
+          "module": "chatik-motion.cjs",
+          "export": "sample/draw/svg",
+          "preview": "preview.html#chatik.enter",
+          "qa": {
+            "status": "tested",
+            "kind": "deterministic native Canvas/SVG representative frames"
+          },
+          "notes": "Парение корпуса, ноги отсутствуют."
+        },
+        {
+          "id": "chatik.walk",
+          "action": "walk",
+          "label": "Перемещение · цикл парения (не ходьба ногами)",
+          "status": "ready",
+          "frames": 48,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 6
+          },
+          "compatibility": "chatik-trio@trio-v1-00a1c5670c75",
+          "module": "chatik-motion.cjs",
+          "export": "sample/draw/svg",
+          "preview": "preview.html#chatik.walk",
+          "qa": {
+            "status": "tested",
+            "kind": "deterministic native Canvas/SVG representative frames"
+          },
+          "notes": "Парение корпуса, ноги отсутствуют."
+        },
+        {
+          "id": "chatik.work",
+          "action": "work",
+          "label": "Рабочий режим · взгляд на задачу",
+          "status": "ready",
+          "frames": 96,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 8
+          },
+          "compatibility": "chatik-trio@trio-v1-00a1c5670c75",
+          "module": "chatik-motion.cjs",
+          "export": "sample/draw/svg",
+          "preview": "preview.html#chatik.work",
+          "qa": {
+            "status": "tested",
+            "kind": "deterministic native Canvas/SVG representative frames"
+          },
+          "notes": null
+        },
+        {
+          "id": "chatik.celebrate",
+          "action": "celebrate",
+          "label": "Победа · поднятый большой палец",
+          "status": "ready",
+          "frames": 66,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 5,
+            "outFrames": 10
+          },
+          "compatibility": "chatik-trio@trio-v1-00a1c5670c75",
+          "module": "chatik-motion.cjs",
+          "export": "sample/draw/svg",
+          "preview": "preview.html#chatik.celebrate",
+          "qa": {
+            "status": "tested",
+            "kind": "deterministic native Canvas/SVG representative frames"
+          },
+          "notes": null
+        },
+        {
+          "id": "chatik.listen",
+          "action": "listen",
+          "label": "Слушает · внимательный наклон",
+          "status": "ready",
+          "frames": 90,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 6
+          },
+          "compatibility": "chatik-trio@trio-v1-00a1c5670c75",
+          "module": "chatik-motion.cjs",
+          "export": "sample/draw/svg",
+          "preview": "preview.html#chatik.listen",
+          "qa": {
+            "status": "tested",
+            "kind": "deterministic native Canvas/SVG representative frames"
+          },
+          "notes": null
+        },
+        {
+          "id": "chatik.unsure",
+          "action": "unsure",
+          "label": "Не уверен · качание головой",
+          "status": "ready",
+          "frames": 66,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 7,
+            "outFrames": 9
+          },
+          "compatibility": "chatik-trio@trio-v1-00a1c5670c75",
+          "module": "chatik-motion.cjs",
+          "export": "sample/draw/svg",
+          "preview": "preview.html#chatik.unsure",
+          "qa": {
+            "status": "tested",
+            "kind": "deterministic native Canvas/SVG representative frames"
+          },
+          "notes": null
+        },
+        {
+          "id": "chatik.exit",
+          "action": "exit",
+          "label": "Выход · пролет вправо (без ног)",
+          "status": "ready",
+          "frames": 54,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "offscreen-right",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 0
+          },
+          "compatibility": "chatik-trio@trio-v1-00a1c5670c75",
+          "module": "chatik-motion.cjs",
+          "export": "sample/draw/svg",
+          "preview": "preview.html#chatik.exit",
+          "qa": {
+            "status": "tested",
+            "kind": "deterministic native Canvas/SVG representative frames"
+          },
+          "notes": "Парение корпуса, ноги отсутствуют."
+        },
+        {
+          "id": "chatik.settle",
+          "action": "settle",
+          "label": "Переход · мягкий возврат в нейтраль",
+          "status": "ready",
+          "frames": 24,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "previous-pose",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 0,
+            "outFrames": 3
+          },
+          "compatibility": "chatik-trio@trio-v1-00a1c5670c75",
+          "module": "chatik-motion.cjs",
+          "export": "sample/draw/svg",
+          "preview": "preview.html#chatik.settle",
+          "qa": {
+            "status": "tested",
+            "kind": "deterministic native Canvas/SVG representative frames"
+          },
+          "notes": "Передать fromPose предыдущего кадра."
+        }
+      ]
+    },
+    {
+      "id": "planchik",
+      "name": "Планчик",
+      "canonStatus": "canon",
+      "assetState": "reference",
+      "rig": {
+        "id": "planchik-future",
+        "version": null,
+        "source": [
+          "ideas/cast-expansion/board-a-bots.png",
+          "ideas/cast-expansion/README.md"
+        ],
+        "compatibility": "Reference only; no Motion Studio actor. Do not call cast.draw for this ID."
+      },
+      "portrait": "cast/robots/planchik/portrait.png",
+      "designDrafts": [
+        {
+          "id": "planchik.board-c",
+          "status": "draft",
+          "source": "ideas/cast-expansion/board-c-chatik-family.png",
+          "note": "Alternative visual concept, not a separate actor"
+        }
+      ],
+      "clips": [
+        {
+          "id": "planchik.idle",
+          "action": "idle",
+          "label": "Ожидание · парение",
+          "status": "proposed",
+          "frames": 120,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "planchik.greeting",
+          "action": "greeting",
+          "label": "Приветствие · взмах",
+          "status": "proposed",
+          "frames": 72,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "planchik.think",
+          "action": "think",
+          "label": "Размышление · поиск решения",
+          "status": "proposed",
+          "frames": 96,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "planchik.talk",
+          "action": "talk",
+          "label": "Реплика · артикуляция от огибающей",
+          "status": "proposed",
+          "frames": 90,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 5,
+            "outFrames": 5
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "planchik.nod",
+          "action": "nod",
+          "label": "Согласие · кивок-парение",
+          "status": "proposed",
+          "frames": 42,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 5,
+            "outFrames": 6
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "planchik.react",
+          "action": "react",
+          "label": "Реакция · удивление",
+          "status": "proposed",
+          "frames": 48,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "planchik.enter",
+          "action": "enter",
+          "label": "Вход · пролет слева (без ног)",
+          "status": "proposed",
+          "frames": 60,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "offscreen-left",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 0,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "planchik.walk",
+          "action": "walk",
+          "label": "Перемещение · цикл парения (не ходьба ногами)",
+          "status": "proposed",
+          "frames": 48,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 6
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "planchik.work",
+          "action": "work",
+          "label": "Рабочий режим · взгляд на задачу",
+          "status": "proposed",
+          "frames": 96,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "planchik.celebrate",
+          "action": "celebrate",
+          "label": "Победа · поднятый большой палец",
+          "status": "proposed",
+          "frames": 66,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 5,
+            "outFrames": 10
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "planchik.listen",
+          "action": "listen",
+          "label": "Слушает · внимательный наклон",
+          "status": "proposed",
+          "frames": 90,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 6
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "planchik.unsure",
+          "action": "unsure",
+          "label": "Не уверен · качание головой",
+          "status": "proposed",
+          "frames": 66,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 7,
+            "outFrames": 9
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "planchik.exit",
+          "action": "exit",
+          "label": "Выход · пролет вправо (без ног)",
+          "status": "proposed",
+          "frames": 54,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "offscreen-right",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 0
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "planchik.settle",
+          "action": "settle",
+          "label": "Переход · мягкий возврат в нейтраль",
+          "status": "proposed",
+          "frames": 24,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "previous-pose",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 0,
+            "outFrames": 3
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "planchik.checklist",
+          "action": "checklist",
+          "label": "Чек-лист · 3 последовательных отметки",
+          "status": "proposed",
+          "frames": 90,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          },
+          "notes": "Нужны независимые индикаторы, руки и календарь"
+        }
+      ]
+    },
+    {
+      "id": "fact",
+      "name": "Факт",
+      "canonStatus": "canon",
+      "assetState": "reference",
+      "rig": {
+        "id": "fact-future",
+        "version": null,
+        "source": [
+          "ideas/cast-expansion/board-a-bots.png",
+          "ideas/cast-expansion/README.md"
+        ],
+        "compatibility": "Reference only; no Motion Studio actor. Do not call cast.draw for this ID."
+      },
+      "portrait": "cast/robots/fact/portrait.png",
+      "designDrafts": [
+        {
+          "id": "fact.board-c",
+          "status": "draft",
+          "source": "ideas/cast-expansion/board-c-chatik-family.png",
+          "note": "Alternative visual concept, not a separate actor"
+        }
+      ],
+      "clips": [
+        {
+          "id": "fact.idle",
+          "action": "idle",
+          "label": "Ожидание · парение",
+          "status": "proposed",
+          "frames": 120,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "fact.greeting",
+          "action": "greeting",
+          "label": "Приветствие · взмах",
+          "status": "proposed",
+          "frames": 72,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "fact.think",
+          "action": "think",
+          "label": "Размышление · поиск решения",
+          "status": "proposed",
+          "frames": 96,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "fact.talk",
+          "action": "talk",
+          "label": "Реплика · артикуляция от огибающей",
+          "status": "proposed",
+          "frames": 90,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 5,
+            "outFrames": 5
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "fact.nod",
+          "action": "nod",
+          "label": "Согласие · кивок-парение",
+          "status": "proposed",
+          "frames": 42,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 5,
+            "outFrames": 6
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "fact.react",
+          "action": "react",
+          "label": "Реакция · удивление",
+          "status": "proposed",
+          "frames": 48,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "fact.enter",
+          "action": "enter",
+          "label": "Вход · пролет слева (без ног)",
+          "status": "proposed",
+          "frames": 60,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "offscreen-left",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 0,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "fact.walk",
+          "action": "walk",
+          "label": "Перемещение · цикл парения (не ходьба ногами)",
+          "status": "proposed",
+          "frames": 48,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 6
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "fact.work",
+          "action": "work",
+          "label": "Рабочий режим · взгляд на задачу",
+          "status": "proposed",
+          "frames": 96,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "fact.celebrate",
+          "action": "celebrate",
+          "label": "Победа · поднятый большой палец",
+          "status": "proposed",
+          "frames": 66,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 5,
+            "outFrames": 10
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "fact.listen",
+          "action": "listen",
+          "label": "Слушает · внимательный наклон",
+          "status": "proposed",
+          "frames": 90,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 6
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "fact.unsure",
+          "action": "unsure",
+          "label": "Не уверен · качание головой",
+          "status": "proposed",
+          "frames": 66,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 7,
+            "outFrames": 9
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "fact.exit",
+          "action": "exit",
+          "label": "Выход · пролет вправо (без ног)",
+          "status": "proposed",
+          "frames": 54,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "offscreen-right",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 0
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "fact.settle",
+          "action": "settle",
+          "label": "Переход · мягкий возврат в нейтраль",
+          "status": "proposed",
+          "frames": 24,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "previous-pose",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 0,
+            "outFrames": 3
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "fact.inspect",
+          "action": "inspect",
+          "label": "Проверка факта · лупа",
+          "status": "proposed",
+          "frames": 90,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          },
+          "notes": "Нужны сенсор/лупа, рука и веки"
+        }
+      ]
+    },
+    {
+      "id": "iskra",
+      "name": "Искра",
+      "canonStatus": "canon",
+      "assetState": "reference",
+      "rig": {
+        "id": "iskra-future",
+        "version": null,
+        "source": [
+          "ideas/cast-expansion/board-a-bots.png",
+          "ideas/cast-expansion/README.md"
+        ],
+        "compatibility": "Reference only; no Motion Studio actor. Do not call cast.draw for this ID."
+      },
+      "portrait": "cast/robots/iskra/portrait.png",
+      "designDrafts": [
+        {
+          "id": "iskra.board-c",
+          "status": "draft",
+          "source": "ideas/cast-expansion/board-c-chatik-family.png",
+          "note": "Alternative visual concept, not a separate actor"
+        }
+      ],
+      "clips": [
+        {
+          "id": "iskra.idle",
+          "action": "idle",
+          "label": "Ожидание · парение",
+          "status": "proposed",
+          "frames": 120,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "iskra.greeting",
+          "action": "greeting",
+          "label": "Приветствие · взмах",
+          "status": "proposed",
+          "frames": 72,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "iskra.think",
+          "action": "think",
+          "label": "Размышление · поиск решения",
+          "status": "proposed",
+          "frames": 96,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "iskra.talk",
+          "action": "talk",
+          "label": "Реплика · артикуляция от огибающей",
+          "status": "proposed",
+          "frames": 90,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 5,
+            "outFrames": 5
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "iskra.nod",
+          "action": "nod",
+          "label": "Согласие · кивок-парение",
+          "status": "proposed",
+          "frames": 42,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 5,
+            "outFrames": 6
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "iskra.react",
+          "action": "react",
+          "label": "Реакция · удивление",
+          "status": "proposed",
+          "frames": 48,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "iskra.enter",
+          "action": "enter",
+          "label": "Вход · пролет слева (без ног)",
+          "status": "proposed",
+          "frames": 60,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "offscreen-left",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 0,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "iskra.walk",
+          "action": "walk",
+          "label": "Перемещение · цикл парения (не ходьба ногами)",
+          "status": "proposed",
+          "frames": 48,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 6
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "iskra.work",
+          "action": "work",
+          "label": "Рабочий режим · взгляд на задачу",
+          "status": "proposed",
+          "frames": 96,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "iskra.celebrate",
+          "action": "celebrate",
+          "label": "Победа · поднятый большой палец",
+          "status": "proposed",
+          "frames": 66,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 5,
+            "outFrames": 10
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "iskra.listen",
+          "action": "listen",
+          "label": "Слушает · внимательный наклон",
+          "status": "proposed",
+          "frames": 90,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 6
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "iskra.unsure",
+          "action": "unsure",
+          "label": "Не уверен · качание головой",
+          "status": "proposed",
+          "frames": 66,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 7,
+            "outFrames": 9
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "iskra.exit",
+          "action": "exit",
+          "label": "Выход · пролет вправо (без ног)",
+          "status": "proposed",
+          "frames": 54,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "offscreen-right",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 0
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "iskra.settle",
+          "action": "settle",
+          "label": "Переход · мягкий возврат в нейтраль",
+          "status": "proposed",
+          "frames": 24,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "previous-pose",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 0,
+            "outFrames": 3
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "iskra.idea",
+          "action": "idea",
+          "label": "Озарение · кисть и звёзды",
+          "status": "proposed",
+          "frames": 90,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          },
+          "notes": "Нужны глаза-звёзды, антенна-кисть, жест руки"
+        }
+      ]
+    },
+    {
+      "id": "bukva",
+      "name": "Буква",
+      "canonStatus": "canon",
+      "assetState": "reference",
+      "rig": {
+        "id": "bukva-future",
+        "version": null,
+        "source": [
+          "ideas/cast-expansion/board-a-bots.png",
+          "ideas/cast-expansion/README.md"
+        ],
+        "compatibility": "Reference only; no Motion Studio actor. Do not call cast.draw for this ID."
+      },
+      "portrait": "cast/robots/bukva/portrait.png",
+      "designDrafts": [
+        {
+          "id": "bukva.board-c",
+          "status": "draft",
+          "source": "ideas/cast-expansion/board-c-chatik-family.png",
+          "note": "Alternative visual concept, not a separate actor"
+        }
+      ],
+      "clips": [
+        {
+          "id": "bukva.idle",
+          "action": "idle",
+          "label": "Ожидание · парение",
+          "status": "proposed",
+          "frames": 120,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "bukva.greeting",
+          "action": "greeting",
+          "label": "Приветствие · взмах",
+          "status": "proposed",
+          "frames": 72,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "bukva.think",
+          "action": "think",
+          "label": "Размышление · поиск решения",
+          "status": "proposed",
+          "frames": 96,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "bukva.talk",
+          "action": "talk",
+          "label": "Реплика · артикуляция от огибающей",
+          "status": "proposed",
+          "frames": 90,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 5,
+            "outFrames": 5
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "bukva.nod",
+          "action": "nod",
+          "label": "Согласие · кивок-парение",
+          "status": "proposed",
+          "frames": 42,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 5,
+            "outFrames": 6
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "bukva.react",
+          "action": "react",
+          "label": "Реакция · удивление",
+          "status": "proposed",
+          "frames": 48,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "bukva.enter",
+          "action": "enter",
+          "label": "Вход · пролет слева (без ног)",
+          "status": "proposed",
+          "frames": 60,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "offscreen-left",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 0,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "bukva.walk",
+          "action": "walk",
+          "label": "Перемещение · цикл парения (не ходьба ногами)",
+          "status": "proposed",
+          "frames": 48,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 6
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "bukva.work",
+          "action": "work",
+          "label": "Рабочий режим · взгляд на задачу",
+          "status": "proposed",
+          "frames": 96,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "bukva.celebrate",
+          "action": "celebrate",
+          "label": "Победа · поднятый большой палец",
+          "status": "proposed",
+          "frames": 66,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 5,
+            "outFrames": 10
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "bukva.listen",
+          "action": "listen",
+          "label": "Слушает · внимательный наклон",
+          "status": "proposed",
+          "frames": 90,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 6
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "bukva.unsure",
+          "action": "unsure",
+          "label": "Не уверен · качание головой",
+          "status": "proposed",
+          "frames": 66,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 7,
+            "outFrames": 9
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "bukva.exit",
+          "action": "exit",
+          "label": "Выход · пролет вправо (без ног)",
+          "status": "proposed",
+          "frames": 54,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "offscreen-right",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 0
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "bukva.settle",
+          "action": "settle",
+          "label": "Переход · мягкий возврат в нейтраль",
+          "status": "proposed",
+          "frames": 24,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "previous-pose",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 0,
+            "outFrames": 3
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "bukva.literal",
+          "action": "literal",
+          "label": "Буквальная команда · точный указатель",
+          "status": "proposed",
+          "frames": 90,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          },
+          "notes": "Нужны палец и экранная мимика"
+        }
+      ]
+    },
+    {
+      "id": "buffer",
+      "name": "Буфер",
+      "canonStatus": "canon",
+      "assetState": "reference",
+      "rig": {
+        "id": "buffer-future",
+        "version": null,
+        "source": [
+          "ideas/cast-expansion/board-a-bots.png",
+          "ideas/cast-expansion/README.md"
+        ],
+        "compatibility": "Reference only; no Motion Studio actor. Do not call cast.draw for this ID."
+      },
+      "portrait": "cast/robots/buffer/portrait.png",
+      "designDrafts": [
+        {
+          "id": "buffer.board-c",
+          "status": "draft",
+          "source": "ideas/cast-expansion/board-c-chatik-family.png",
+          "note": "Alternative visual concept, not a separate actor"
+        }
+      ],
+      "clips": [
+        {
+          "id": "buffer.idle",
+          "action": "idle",
+          "label": "Ожидание · парение",
+          "status": "proposed",
+          "frames": 120,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "buffer.greeting",
+          "action": "greeting",
+          "label": "Приветствие · взмах",
+          "status": "proposed",
+          "frames": 72,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "buffer.think",
+          "action": "think",
+          "label": "Размышление · поиск решения",
+          "status": "proposed",
+          "frames": 96,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "buffer.talk",
+          "action": "talk",
+          "label": "Реплика · артикуляция от огибающей",
+          "status": "proposed",
+          "frames": 90,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 5,
+            "outFrames": 5
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "buffer.nod",
+          "action": "nod",
+          "label": "Согласие · кивок-парение",
+          "status": "proposed",
+          "frames": 42,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 5,
+            "outFrames": 6
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "buffer.react",
+          "action": "react",
+          "label": "Реакция · удивление",
+          "status": "proposed",
+          "frames": 48,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "buffer.enter",
+          "action": "enter",
+          "label": "Вход · пролет слева (без ног)",
+          "status": "proposed",
+          "frames": 60,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "offscreen-left",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 0,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "buffer.walk",
+          "action": "walk",
+          "label": "Перемещение · цикл парения (не ходьба ногами)",
+          "status": "proposed",
+          "frames": 48,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 6
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "buffer.work",
+          "action": "work",
+          "label": "Рабочий режим · взгляд на задачу",
+          "status": "proposed",
+          "frames": 96,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "buffer.celebrate",
+          "action": "celebrate",
+          "label": "Победа · поднятый большой палец",
+          "status": "proposed",
+          "frames": 66,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 5,
+            "outFrames": 10
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "buffer.listen",
+          "action": "listen",
+          "label": "Слушает · внимательный наклон",
+          "status": "proposed",
+          "frames": 90,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 6
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "buffer.unsure",
+          "action": "unsure",
+          "label": "Не уверен · качание головой",
+          "status": "proposed",
+          "frames": 66,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 7,
+            "outFrames": 9
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "buffer.exit",
+          "action": "exit",
+          "label": "Выход · пролет вправо (без ног)",
+          "status": "proposed",
+          "frames": 54,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "offscreen-right",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 0
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "buffer.settle",
+          "action": "settle",
+          "label": "Переход · мягкий возврат в нейтраль",
+          "status": "proposed",
+          "frames": 24,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "previous-pose",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 0,
+            "outFrames": 3
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "buffer.recall",
+          "action": "recall",
+          "label": "Вспоминает · сортировка карточек",
+          "status": "proposed",
+          "frames": 90,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          },
+          "notes": "Нужны панели памяти, карточки с захватом, взгляд"
+        }
+      ]
+    },
+    {
+      "id": "econom",
+      "name": "Эконом",
+      "canonStatus": "canon",
+      "assetState": "reference",
+      "rig": {
+        "id": "econom-future",
+        "version": null,
+        "source": [
+          "ideas/cast-expansion/board-a-bots.png",
+          "ideas/cast-expansion/README.md"
+        ],
+        "compatibility": "Reference only; no Motion Studio actor. Do not call cast.draw for this ID."
+      },
+      "portrait": "cast/robots/econom/portrait.png",
+      "designDrafts": [
+        {
+          "id": "econom.board-c",
+          "status": "draft",
+          "source": "ideas/cast-expansion/board-c-chatik-family.png",
+          "note": "Alternative visual concept, not a separate actor"
+        }
+      ],
+      "clips": [
+        {
+          "id": "econom.idle",
+          "action": "idle",
+          "label": "Ожидание · парение",
+          "status": "proposed",
+          "frames": 120,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "econom.greeting",
+          "action": "greeting",
+          "label": "Приветствие · взмах",
+          "status": "proposed",
+          "frames": 72,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "econom.think",
+          "action": "think",
+          "label": "Размышление · поиск решения",
+          "status": "proposed",
+          "frames": 96,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "econom.talk",
+          "action": "talk",
+          "label": "Реплика · артикуляция от огибающей",
+          "status": "proposed",
+          "frames": 90,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 5,
+            "outFrames": 5
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "econom.nod",
+          "action": "nod",
+          "label": "Согласие · кивок-парение",
+          "status": "proposed",
+          "frames": 42,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 5,
+            "outFrames": 6
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "econom.react",
+          "action": "react",
+          "label": "Реакция · удивление",
+          "status": "proposed",
+          "frames": 48,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "econom.enter",
+          "action": "enter",
+          "label": "Вход · пролет слева (без ног)",
+          "status": "proposed",
+          "frames": 60,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "offscreen-left",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 0,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "econom.walk",
+          "action": "walk",
+          "label": "Перемещение · цикл парения (не ходьба ногами)",
+          "status": "proposed",
+          "frames": 48,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 6
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "econom.work",
+          "action": "work",
+          "label": "Рабочий режим · взгляд на задачу",
+          "status": "proposed",
+          "frames": 96,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "econom.celebrate",
+          "action": "celebrate",
+          "label": "Победа · поднятый большой палец",
+          "status": "proposed",
+          "frames": 66,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 5,
+            "outFrames": 10
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "econom.listen",
+          "action": "listen",
+          "label": "Слушает · внимательный наклон",
+          "status": "proposed",
+          "frames": 90,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 6
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "econom.unsure",
+          "action": "unsure",
+          "label": "Не уверен · качание головой",
+          "status": "proposed",
+          "frames": 66,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 7,
+            "outFrames": 9
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "econom.exit",
+          "action": "exit",
+          "label": "Выход · пролет вправо (без ног)",
+          "status": "proposed",
+          "frames": 54,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "offscreen-right",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 0
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "econom.settle",
+          "action": "settle",
+          "label": "Переход · мягкий возврат в нейтраль",
+          "status": "proposed",
+          "frames": 24,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "previous-pose",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 0,
+            "outFrames": 3
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "econom.budget",
+          "action": "budget",
+          "label": "Проверяет бюджет · калькулятор",
+          "status": "proposed",
+          "frames": 90,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          },
+          "notes": "Нужны денежный сенсор, калькулятор, пальцы"
+        }
+      ]
+    },
+    {
+      "id": "tick",
+      "name": "Тик",
+      "canonStatus": "canon",
+      "assetState": "reference",
+      "rig": {
+        "id": "tick-future",
+        "version": null,
+        "source": [
+          "ideas/cast-expansion/board-a-bots.png",
+          "ideas/cast-expansion/README.md"
+        ],
+        "compatibility": "Reference only; no Motion Studio actor. Do not call cast.draw for this ID."
+      },
+      "portrait": "cast/robots/tick/portrait.png",
+      "designDrafts": [
+        {
+          "id": "tick.board-c",
+          "status": "draft",
+          "source": "ideas/cast-expansion/board-c-chatik-family.png",
+          "note": "Alternative visual concept, not a separate actor"
+        }
+      ],
+      "clips": [
+        {
+          "id": "tick.idle",
+          "action": "idle",
+          "label": "Ожидание · парение",
+          "status": "proposed",
+          "frames": 120,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "tick.greeting",
+          "action": "greeting",
+          "label": "Приветствие · взмах",
+          "status": "proposed",
+          "frames": 72,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "tick.think",
+          "action": "think",
+          "label": "Размышление · поиск решения",
+          "status": "proposed",
+          "frames": 96,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "tick.talk",
+          "action": "talk",
+          "label": "Реплика · артикуляция от огибающей",
+          "status": "proposed",
+          "frames": 90,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 5,
+            "outFrames": 5
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "tick.nod",
+          "action": "nod",
+          "label": "Согласие · кивок-парение",
+          "status": "proposed",
+          "frames": 42,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 5,
+            "outFrames": 6
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "tick.react",
+          "action": "react",
+          "label": "Реакция · удивление",
+          "status": "proposed",
+          "frames": 48,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "tick.enter",
+          "action": "enter",
+          "label": "Вход · пролет слева (без ног)",
+          "status": "proposed",
+          "frames": 60,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "offscreen-left",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 0,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "tick.walk",
+          "action": "walk",
+          "label": "Перемещение · цикл парения (не ходьба ногами)",
+          "status": "proposed",
+          "frames": 48,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 6
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "tick.work",
+          "action": "work",
+          "label": "Рабочий режим · взгляд на задачу",
+          "status": "proposed",
+          "frames": 96,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "tick.celebrate",
+          "action": "celebrate",
+          "label": "Победа · поднятый большой палец",
+          "status": "proposed",
+          "frames": 66,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 5,
+            "outFrames": 10
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "tick.listen",
+          "action": "listen",
+          "label": "Слушает · внимательный наклон",
+          "status": "proposed",
+          "frames": 90,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 6
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "tick.unsure",
+          "action": "unsure",
+          "label": "Не уверен · качание головой",
+          "status": "proposed",
+          "frames": 66,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 7,
+            "outFrames": 9
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "tick.exit",
+          "action": "exit",
+          "label": "Выход · пролет вправо (без ног)",
+          "status": "proposed",
+          "frames": 54,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "offscreen-right",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 0
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "tick.settle",
+          "action": "settle",
+          "label": "Переход · мягкий возврат в нейтраль",
+          "status": "proposed",
+          "frames": 24,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "previous-pose",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 0,
+            "outFrames": 3
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "tick.automation",
+          "action": "automation",
+          "label": "Автоматизация · повторный запуск",
+          "status": "proposed",
+          "frames": 90,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          },
+          "notes": "Нужны циферблат, секундомер, последовательный жест"
+        }
+      ]
+    },
+    {
+      "id": "zen",
+      "name": "Дзэн",
+      "canonStatus": "canon",
+      "assetState": "reference",
+      "rig": {
+        "id": "zen-future",
+        "version": null,
+        "source": [
+          "ideas/cast-expansion/board-a-bots.png",
+          "ideas/cast-expansion/README.md"
+        ],
+        "compatibility": "Reference only; no Motion Studio actor. Do not call cast.draw for this ID."
+      },
+      "portrait": "cast/robots/zen/portrait.png",
+      "designDrafts": [
+        {
+          "id": "zen.board-c",
+          "status": "draft",
+          "source": "ideas/cast-expansion/board-c-chatik-family.png",
+          "note": "Alternative visual concept, not a separate actor"
+        }
+      ],
+      "clips": [
+        {
+          "id": "zen.idle",
+          "action": "idle",
+          "label": "Ожидание · парение",
+          "status": "proposed",
+          "frames": 120,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "zen.greeting",
+          "action": "greeting",
+          "label": "Приветствие · взмах",
+          "status": "proposed",
+          "frames": 72,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "zen.think",
+          "action": "think",
+          "label": "Размышление · поиск решения",
+          "status": "proposed",
+          "frames": 96,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "zen.talk",
+          "action": "talk",
+          "label": "Реплика · артикуляция от огибающей",
+          "status": "proposed",
+          "frames": 90,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 5,
+            "outFrames": 5
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "zen.nod",
+          "action": "nod",
+          "label": "Согласие · кивок-парение",
+          "status": "proposed",
+          "frames": 42,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 5,
+            "outFrames": 6
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "zen.react",
+          "action": "react",
+          "label": "Реакция · удивление",
+          "status": "proposed",
+          "frames": 48,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "zen.enter",
+          "action": "enter",
+          "label": "Вход · пролет слева (без ног)",
+          "status": "proposed",
+          "frames": 60,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "offscreen-left",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 0,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "zen.walk",
+          "action": "walk",
+          "label": "Перемещение · цикл парения (не ходьба ногами)",
+          "status": "proposed",
+          "frames": 48,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 6
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "zen.work",
+          "action": "work",
+          "label": "Рабочий режим · взгляд на задачу",
+          "status": "proposed",
+          "frames": 96,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "zen.celebrate",
+          "action": "celebrate",
+          "label": "Победа · поднятый большой палец",
+          "status": "proposed",
+          "frames": 66,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 5,
+            "outFrames": 10
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "zen.listen",
+          "action": "listen",
+          "label": "Слушает · внимательный наклон",
+          "status": "proposed",
+          "frames": 90,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 6
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "zen.unsure",
+          "action": "unsure",
+          "label": "Не уверен · качание головой",
+          "status": "proposed",
+          "frames": 66,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 7,
+            "outFrames": 9
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "zen.exit",
+          "action": "exit",
+          "label": "Выход · пролет вправо (без ног)",
+          "status": "proposed",
+          "frames": 54,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "offscreen-right",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 0
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "zen.settle",
+          "action": "settle",
+          "label": "Переход · мягкий возврат в нейтраль",
+          "status": "proposed",
+          "frames": 24,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "previous-pose",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 0,
+            "outFrames": 3
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          }
+        },
+        {
+          "id": "zen.breathe",
+          "action": "breathe",
+          "label": "Вдох-выдох · медленная пауза",
+          "status": "proposed",
+          "frames": 90,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 6,
+            "outFrames": 8
+          },
+          "compatibility": "not-built: reference only; rig required",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": {
+            "status": "not-rendered",
+            "reason": "No executable rig in official cast"
+          },
+          "notes": "Нужны кольцо, мимика век, чашка и захват"
+        }
+      ]
+    }
+  ],
+  "source": "cast/manifest.json",
+  "rigPolicy": "Board C = alternatives, no extra canon actors."
+}

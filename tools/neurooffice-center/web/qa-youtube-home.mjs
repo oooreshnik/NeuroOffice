@@ -1,0 +1,24 @@
+import fs from 'node:fs';
+const p=(await (await fetch('http://127.0.0.1:9231/json')).json()).find(x=>x.url.includes('8799'));
+const ws=new WebSocket(p.webSocketDebuggerUrl);await new Promise(r=>ws.onopen=r);let id=0,pending=new Map(),errors=[];
+ws.onmessage=e=>{let x=JSON.parse(e.data);if(x.id){pending.get(x.id)?.(x);pending.delete(x.id)}else if(x.method==='Runtime.exceptionThrown')errors.push(x.params.exceptionDetails.text)};
+const call=(method,params={})=>new Promise((resolve,reject)=>{const n=++id;pending.set(n,x=>x.error?reject(x.error):resolve(x.result));ws.send(JSON.stringify({id:n,method,params}))});
+const j=async expression=>{let r=await call('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw Error(JSON.stringify(r.exceptionDetails));return r.result.value};
+const wait=()=>j("new Promise(r=>setTimeout(r,700))");
+await call('Runtime.enable');await call('Page.enable');await call('Network.enable');await wait();
+const home=await j("({metrics:[...document.querySelectorAll('.yt-home .metric strong')].map(x=>x.textContent),trend:!!document.querySelector('.yt-home svg'),overflow:document.documentElement.scrollWidth>innerWidth,requests:performance.getEntriesByName(location.origin+'/api/youtube').length})");
+await j("document.querySelector('.yt-home-head button').click()");await wait();
+const details=await j("({hash:location.hash,graphs:document.querySelectorAll('.yt-chart svg').length,requests:performance.getEntriesByName(location.origin+'/api/youtube').length})");
+await j("document.querySelector('[data-page=home]').click()");await wait();
+const back=await j("({metrics:document.querySelectorAll('.yt-home .metric').length,requests:performance.getEntriesByName(location.origin+'/api/youtube').length})");
+await j("document.querySelector('#refresh').click()");await wait();
+const refresh=await j("({metrics:document.querySelectorAll('.yt-home .metric').length,requests:performance.getEntriesByName(location.origin+'/api/youtube').length})");
+fs.writeFileSync('youtube-home-desktop.png',Buffer.from((await call('Page.captureScreenshot',{format:'png'})).data,'base64'));
+await call('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true});await wait();
+const mobile=await j("({width:innerWidth,scroll:document.documentElement.scrollWidth,metrics:document.querySelectorAll('.yt-home .metric').length})");
+fs.writeFileSync('youtube-home-mobile.png',Buffer.from((await call('Page.captureScreenshot',{format:'png'})).data,'base64'));
+await call('Network.setBlockedURLs',{urls:['*://127.0.0.1:8799/api/youtube']});await j("document.querySelector('#refresh').click()");await wait();
+const offline=await j("({text:document.querySelector('.yt-home-content')?.textContent,metrics:document.querySelectorAll('.yt-home .metric').length})");
+await call('Network.setBlockedURLs',{urls:[]});await j("document.querySelector('.yt-home-content button').click()");await wait();
+const recovered=await j("document.querySelectorAll('.yt-home .metric').length");
+console.log(JSON.stringify({home,details,back,refresh,mobile,offline,recovered,errors},null,2));await call('Browser.close').catch(()=>{});process.exit(0)

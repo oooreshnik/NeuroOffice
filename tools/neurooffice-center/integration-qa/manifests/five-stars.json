@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "episode_id": "04-five-stars",
+  "context_episode_id": "episode:04-five-stars",
+  "engine": "motion-studio-v1",
+  "project": "studio/projects/stars4.json",
+  "scene": "studio/src/scenes/stars4.cjs",
+  "cast_manifest": "cast/manifest.json",
+  "characters": [
+    "vera",
+    "chatik",
+    "pasha"
+  ],
+  "fps": 30,
+  "source_frames": 480,
+  "output_frames": 480,
+  "shots": [
+    {
+      "id": "shot-01",
+      "source": [
+        0,
+        60
+      ],
+      "output": [
+        0,
+        60
+      ],
+      "transition": {
+        "type": "cut",
+        "frames": 0
+      }
+    },
+    {
+      "id": "shot-02",
+      "source": [
+        60,
+        150
+      ],
+      "output": [
+        60,
+        150
+      ],
+      "transition": {
+        "type": "cut",
+        "frames": 0
+      }
+    },
+    {
+      "id": "shot-03",
+      "source": [
+        150,
+        234
+      ],
+      "output": [
+        150,
+        234
+      ],
+      "transition": {
+        "type": "cut",
+        "frames": 0
+      }
+    },
+    {
+      "id": "shot-04",
+      "source": [
+        234,
+        288
+      ],
+      "output": [
+        234,
+        288
+      ],
+      "transition": {
+        "type": "cut",
+        "frames": 0
+      }
+    },
+    {
+      "id": "shot-05",
+      "source": [
+        288,
+        378
+      ],
+      "output": [
+        288,
+        378
+      ],
+      "transition": {
+        "type": "cut",
+        "frames": 0
+      }
+    },
+    {
+      "id": "shot-06",
+      "source": [
+        378,
+        444
+      ],
+      "output": [
+        378,
+        444
+      ],
+      "transition": {
+        "type": "cut",
+        "frames": 0
+      }
+    },
+    {
+      "id": "shot-07",
+      "source": [
+        444,
+        480
+      ],
+      "output": [
+        444,
+        480
+      ],
+      "transition": {
+        "type": "cut",
+        "frames": 0
+      }
+    }
+  ],
+  "audio": {
+    "mix": "studio/media/stars4.wav",
+    "source_offset_sec": 0,
+    "hits": [
+      1,
+      15,
+      45,
+      61,
+      105,
+      157,
+      188,
+      244,
+      283,
+      293,
+      320,
+      360,
+      392,
+      416,
+      445,
+      470
+    ],
+    "events": []
+  },
+  "motion_clips": [],
+  "audio_library_refs": [
+    {
+      "id": "mix.stars4",
+      "source_frame": 0,
+      "intent": "metadata-only"
+    }
+  ],
+  "artifact": "episodes/04-five-stars/Five-Stars.mp4",
+  "project_sha256": "353218c1bd2eed5bed5f06c7f3af70cfd553803aec29d4c2e918437498e0c6cd"
+}

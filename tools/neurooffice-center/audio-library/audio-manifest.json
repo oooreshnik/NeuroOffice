@@ -1,0 +1,2618 @@
+{
+  "schema_version": 1,
+  "title": "NeuroOffice Center audio",
+  "roots": {
+    "repo": "NeuroOffice repository root (NEUROOFFICE_ROOT)",
+    "youtube": "optional local media root (NEUROOFFICE_MEDIA_ROOT)"
+  },
+  "entries": [
+    {
+      "id": "mix.office",
+      "type": "mix",
+      "role": "final_mix",
+      "character_id": null,
+      "voice": null,
+      "episode": "01-ya-za",
+      "asset": {
+        "root": "repo",
+        "path": "studio/media/office.wav",
+        "sha256": "6d82c86f7747b926f43ba1d368a480fb916d4cb69ad328e36da5f25ca5b622c0",
+        "bytes": 5760044,
+        "duration_sec": 30.0,
+        "probe": "wav-header-exact",
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "Motion Studio scene-bound rendered audio",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "studio/media/office.wav"
+      },
+      "timing": null
+    },
+    {
+      "id": "mix.santa3",
+      "type": "mix",
+      "role": "final_mix",
+      "character_id": null,
+      "voice": null,
+      "episode": "03-not-a-robot",
+      "asset": {
+        "root": "repo",
+        "path": "studio/media/santa3.wav",
+        "sha256": "e234fc550489947362dfa6b604e3ab3bef12eea12240108e8ef6e8d3c9ec64da",
+        "bytes": 3840044,
+        "duration_sec": 20.0,
+        "probe": "wav-header-exact",
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "Motion Studio scene-bound rendered audio",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "studio/media/santa3.wav"
+      },
+      "timing": null
+    },
+    {
+      "id": "mix.stars4",
+      "type": "mix",
+      "role": "final_mix",
+      "character_id": null,
+      "voice": null,
+      "episode": "04-five-stars",
+      "asset": {
+        "root": "repo",
+        "path": "studio/media/stars4.wav",
+        "sha256": "cae141091fd5a68a31fedf8d26d46a81788455807863ed80a3755835fe2ac415",
+        "bytes": 3072044,
+        "duration_sec": 16.0,
+        "probe": "wav-header-exact",
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "Motion Studio scene-bound rendered audio",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "studio/media/stars4.wav"
+      },
+      "timing": null
+    },
+    {
+      "id": "mix.tembr.two-words-probe-v1.mp3",
+      "type": "mix",
+      "role": "dialogue_mix",
+      "character_id": null,
+      "voice": null,
+      "episode": "two-words-probe-v1",
+      "asset": {
+        "root": "repo",
+        "path": "tools/tembr/exports/agent-jobs/two-words-probe-v1/dialogue.mp3",
+        "sha256": "a83792aecc8b27c3e0c1ed7dae4ca89d703636b0dfd60cc455365da067bbb42f",
+        "bytes": 82799,
+        "duration_sec": 3.37,
+        "probe": "ffmpeg-container-header-estimate",
+        "sample_rate": null,
+        "channels": null
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "tools/tembr/exports/agent-jobs/two-words-probe-v1/manifest.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "tools/tembr/exports/agent-jobs/two-words-probe-v1/dialogue.mp3"
+      },
+      "timing": null
+    },
+    {
+      "id": "mix.tembr.two-words-probe-v1.wav",
+      "type": "mix",
+      "role": "dialogue_mix",
+      "character_id": null,
+      "voice": null,
+      "episode": "two-words-probe-v1",
+      "asset": {
+        "root": "repo",
+        "path": "tools/tembr/exports/agent-jobs/two-words-probe-v1/dialogue.wav",
+        "sha256": "88e306d3d219977479c9b2bf3677d25c519078f03ffdee57acb48e950a275732",
+        "bytes": 297278,
+        "duration_sec": 3.37,
+        "probe": "wav-header-exact",
+        "sample_rate": 44100,
+        "channels": 1
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "tools/tembr/exports/agent-jobs/two-words-probe-v1/manifest.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "tools/tembr/exports/agent-jobs/two-words-probe-v1/dialogue.wav"
+      },
+      "timing": null
+    },
+    {
+      "id": "mix.tembr.you-too-07-ru-v1.mp3",
+      "type": "mix",
+      "role": "dialogue_mix",
+      "character_id": null,
+      "voice": null,
+      "episode": "you-too-07-ru-v1",
+      "asset": {
+        "root": "repo",
+        "path": "tools/tembr/exports/agent-jobs/you-too-07-ru-v1/dialogue.mp3",
+        "sha256": "d88cca83e8a8b7096d342273cfc86a01c4c18c9761c9b2b5dc56395605248b98",
+        "bytes": 314139,
+        "duration_sec": 13.01,
+        "probe": "ffmpeg-container-header-estimate",
+        "sample_rate": null,
+        "channels": null
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "tools/tembr/exports/agent-jobs/you-too-07-ru-v1/manifest.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "tools/tembr/exports/agent-jobs/you-too-07-ru-v1/dialogue.mp3"
+      },
+      "timing": null
+    },
+    {
+      "id": "mix.tembr.you-too-07-ru-v1.wav",
+      "type": "mix",
+      "role": "dialogue_mix",
+      "character_id": null,
+      "voice": null,
+      "episode": "you-too-07-ru-v1",
+      "asset": {
+        "root": "repo",
+        "path": "tools/tembr/exports/agent-jobs/you-too-07-ru-v1/dialogue.wav",
+        "sha256": "d50fbc48b5f1d0fc4fc43868acc001dc67b39cebc323f2012e78f2a3291a6e60",
+        "bytes": 1147526,
+        "duration_sec": 13.01,
+        "probe": "wav-header-exact",
+        "sample_rate": 44100,
+        "channels": 1
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "tools/tembr/exports/agent-jobs/you-too-07-ru-v1/manifest.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "tools/tembr/exports/agent-jobs/you-too-07-ru-v1/dialogue.wav"
+      },
+      "timing": null
+    },
+    {
+      "id": "mix.two-words",
+      "type": "mix",
+      "role": "final_mix",
+      "character_id": null,
+      "voice": null,
+      "episode": "two-words-probe",
+      "asset": {
+        "root": "repo",
+        "path": "studio/media/two-words.wav",
+        "sha256": "096dc845ea2c2d987fb799c831a205ddc4a089a42a7faa6e18d2d89e3e63ffdf",
+        "bytes": 960044,
+        "duration_sec": 5.0,
+        "probe": "wav-header-exact",
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "Motion Studio scene-bound rendered audio",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "studio/media/two-words.wav"
+      },
+      "timing": null
+    },
+    {
+      "id": "music.santa-sound.music-24s-49e4d86538aa",
+      "type": "music",
+      "role": "underscoring",
+      "character_id": null,
+      "voice": null,
+      "episode": null,
+      "asset": {
+        "root": "youtube",
+        "path": "Santa-Sound/music-24s-49e4d86538aa.wav",
+        "sha256": "854b0fa7dab50b1a677333d94e5f3353d0abd61d75462ad7be4fa6e32998dd75",
+        "bytes": 4608044,
+        "duration_sec": 24.0,
+        "probe": "wav-header-exact",
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "Santa-Sound (local Sound export; filename evidence)",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "review_required",
+        "reason": "Existing local music; rights unverified."
+      },
+      "preview": {
+        "allowed": true,
+        "root": "youtube",
+        "path": "Santa-Sound/music-24s-49e4d86538aa.wav"
+      },
+      "timing": null
+    },
+    {
+      "id": "music.stars-sound.music-16s-a7cabefe2d65",
+      "type": "music",
+      "role": "underscoring",
+      "character_id": null,
+      "voice": null,
+      "episode": null,
+      "asset": {
+        "root": "youtube",
+        "path": "Stars-Sound/music-16s-a7cabefe2d65.wav",
+        "sha256": "739d056a256a16637bc782cfeb6c5b769946dc06e76763088be22cf490c54d83",
+        "bytes": 3072044,
+        "duration_sec": 16.0,
+        "probe": "wav-header-exact",
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "Stars-Sound (local Sound export; filename evidence)",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "review_required",
+        "reason": "Existing local music; rights unverified."
+      },
+      "preview": {
+        "allowed": true,
+        "root": "youtube",
+        "path": "Stars-Sound/music-16s-a7cabefe2d65.wav"
+      },
+      "timing": null
+    },
+    {
+      "id": "music.tree6-sound.music-15s-8fa868502946",
+      "type": "music",
+      "role": "underscoring",
+      "character_id": null,
+      "voice": null,
+      "episode": null,
+      "asset": {
+        "root": "youtube",
+        "path": "Tree6-Sound/music-15s-8fa868502946.wav",
+        "sha256": "daebc57f43681ed0ad05be2d7a8986fe2f88e04f6577588cec0b4488c127e88d",
+        "bytes": 2880044,
+        "duration_sec": 15.0,
+        "probe": "wav-header-exact",
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "Tree6-Sound (local Sound export; filename evidence)",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "review_required",
+        "reason": "Existing local music; rights unverified."
+      },
+      "preview": {
+        "allowed": true,
+        "root": "youtube",
+        "path": "Tree6-Sound/music-15s-8fa868502946.wav"
+      },
+      "timing": null
+    },
+    {
+      "id": "sfx.printer",
+      "type": "sfx",
+      "role": "printer",
+      "character_id": null,
+      "voice": null,
+      "episode": "two-words-probe",
+      "asset": {
+        "root": "repo",
+        "path": "studio/two-words/audio/printer.wav",
+        "sha256": "1c675513e05e02fb98493c97e9d52fbf0ba6783ca763f0f11b6df0fee9d39161",
+        "bytes": 614444,
+        "duration_sec": 3.2,
+        "probe": "wav-header-exact",
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "studio/two-words/README.md (Sound original) + score.py",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "review_required",
+        "reason": "Discrete candidate; rights/usage review required."
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "studio/two-words/audio/printer.wav"
+      },
+      "timing": {
+        "fps": 30,
+        "start_frame": 0,
+        "rms_target_db": -23,
+        "source": "studio/two-words/score.py",
+        "derived_effect": {
+          "start_frame": 94,
+          "rms_target_db": -27,
+          "source_range_sec": [
+            0.15,
+            1.14
+          ],
+          "transform": "reverse stride 2"
+        }
+      }
+    },
+    {
+      "id": "sound.feast6.bed-15s",
+      "type": "mix",
+      "role": "scene_mix",
+      "character_id": null,
+      "voice": null,
+      "episode": "06-feast-zip",
+      "asset": {
+        "root": "youtube",
+        "path": "NeuroOffice-E06/studio/feast6/bed-15s.wav",
+        "sha256": "1db0b804ad512329a9e451971bf34a4c391214abfc4b25406debced6b005d172",
+        "bytes": 2880044,
+        "duration_sec": 15.0,
+        "probe": "wav-header-exact",
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "E06 produced asset",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "youtube",
+        "path": "NeuroOffice-E06/studio/feast6/bed-15s.wav"
+      },
+      "timing": null
+    },
+    {
+      "id": "sound.feast6.bed-8s",
+      "type": "mix",
+      "role": "scene_mix",
+      "character_id": null,
+      "voice": null,
+      "episode": "06-feast-zip",
+      "asset": {
+        "root": "youtube",
+        "path": "NeuroOffice-E06/studio/feast6/bed-8s.wav",
+        "sha256": "eaf96f86fb4caf246440570564b0aff5d3d7a6343d1a7ac10ed2e95532327af0",
+        "bytes": 1536044,
+        "duration_sec": 8.0,
+        "probe": "wav-header-exact",
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "E06 produced asset",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "youtube",
+        "path": "NeuroOffice-E06/studio/feast6/bed-8s.wav"
+      },
+      "timing": null
+    },
+    {
+      "id": "sound.feast6.dialogue",
+      "type": "mix",
+      "role": "scene_mix",
+      "character_id": null,
+      "voice": null,
+      "episode": "06-feast-zip",
+      "asset": {
+        "root": "youtube",
+        "path": "NeuroOffice-E06/studio/feast6/audio/dialogue.wav",
+        "sha256": "e431e0bbe6b15e79df538a177946cb75b30d86bcb77d88304f754d89b7d508c6",
+        "bytes": 841472,
+        "duration_sec": 9.54,
+        "probe": "wav-header-exact",
+        "sample_rate": 44100,
+        "channels": 1
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "youtube:NeuroOffice-E06/studio/feast6/audio/ (produced audio)",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "youtube",
+        "path": "NeuroOffice-E06/studio/feast6/audio/dialogue.wav"
+      },
+      "timing": null
+    },
+    {
+      "id": "sound.feast6.dialogue-15s",
+      "type": "mix",
+      "role": "scene_mix",
+      "character_id": null,
+      "voice": null,
+      "episode": "06-feast-zip",
+      "asset": {
+        "root": "youtube",
+        "path": "NeuroOffice-E06/studio/feast6/Dialogue-15s.wav",
+        "sha256": "69f4ed8264d4faa1c99fdecfbe07ff83d5642c1770bf8b790bdbdd718188cb16",
+        "bytes": 1440044,
+        "duration_sec": 15.0,
+        "probe": "wav-header-exact",
+        "sample_rate": 48000,
+        "channels": 1
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "E06 produced asset",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "youtube",
+        "path": "NeuroOffice-E06/studio/feast6/Dialogue-15s.wav"
+      },
+      "timing": null
+    },
+    {
+      "id": "sound.feast6.lines",
+      "type": "mix",
+      "role": "scene_mix",
+      "character_id": null,
+      "voice": null,
+      "episode": "06-feast-zip",
+      "asset": {
+        "root": "youtube",
+        "path": "NeuroOffice-E06/studio/feast6/Lines.wav",
+        "sha256": "10c829cec4a8055db5ec7008793288f7c36655ae49ce6bb21cb8a81e607131b3",
+        "bytes": 790770,
+        "duration_sec": 8.236729,
+        "probe": "wav-header-exact",
+        "sample_rate": 48000,
+        "channels": 1
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "E06 produced asset",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "youtube",
+        "path": "NeuroOffice-E06/studio/feast6/Lines.wav"
+      },
+      "timing": null
+    },
+    {
+      "id": "sound.feast6.music-review",
+      "type": "mix",
+      "role": "scene_mix",
+      "character_id": null,
+      "voice": null,
+      "episode": "06-feast-zip",
+      "asset": {
+        "root": "youtube",
+        "path": "NeuroOffice-E06/studio/feast6/music-review.wav",
+        "sha256": "8d71673248ae48ae49817547a4aafe566659e73d54522575a3fc425b9e144d14",
+        "bytes": 1920044,
+        "duration_sec": 10.0,
+        "probe": "wav-header-exact",
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "E06 produced asset",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "youtube",
+        "path": "NeuroOffice-E06/studio/feast6/music-review.wav"
+      },
+      "timing": null
+    },
+    {
+      "id": "sound.office.foley-bed",
+      "type": "mixed_bed",
+      "role": "underscoring",
+      "character_id": null,
+      "voice": null,
+      "episode": "01-ya-za",
+      "asset": {
+        "root": "repo",
+        "path": "studio/media/nofoley.wav",
+        "sha256": "8b47692261120efd79e3aad684681fe7310931fcb88133b0cc6ece6f4de8a74c",
+        "bytes": 5760044,
+        "duration_sec": 30.0,
+        "probe": "wav-header-exact",
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "studio/recipes/sound.json + office_mix.py",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "review_required",
+        "reason": "Mixed music and foley, not isolated effects."
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "studio/media/nofoley.wav"
+      },
+      "timing": null
+    },
+    {
+      "id": "sound.quiet-exit.music-22s-0a74b2b2daad",
+      "type": "music",
+      "role": "underscoring",
+      "character_id": null,
+      "voice": null,
+      "episode": "02-quiet-exit",
+      "asset": {
+        "root": "repo",
+        "path": "studio/quiet-exit/audio/music-22s-0a74b2b2daad.wav",
+        "sha256": "f80db6c24acd6ad367a8bfcb16a8e2c89c687cda19760e5eb1d373d6009e9a2e",
+        "bytes": 4224044,
+        "duration_sec": 22.0,
+        "probe": "wav-header-exact",
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "repo:studio/quiet-exit/audio/ (produced audio)",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "studio/quiet-exit/audio/music-22s-0a74b2b2daad.wav"
+      },
+      "timing": null
+    },
+    {
+      "id": "sound.santa3.score",
+      "type": "mix",
+      "role": "scene_mix",
+      "character_id": null,
+      "voice": null,
+      "episode": "03-not-a-robot",
+      "asset": {
+        "root": "repo",
+        "path": "studio/santa3/audio/score.wav",
+        "sha256": "854b0fa7dab50b1a677333d94e5f3353d0abd61d75462ad7be4fa6e32998dd75",
+        "bytes": 4608044,
+        "duration_sec": 24.0,
+        "probe": "wav-header-exact",
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "repo:studio/santa3/audio/ (produced audio)",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "studio/santa3/audio/score.wav"
+      },
+      "timing": null
+    },
+    {
+      "id": "sound.stars4.score",
+      "type": "mix",
+      "role": "scene_mix",
+      "character_id": null,
+      "voice": null,
+      "episode": "04-five-stars",
+      "asset": {
+        "root": "repo",
+        "path": "studio/stars4/audio/score.wav",
+        "sha256": "739d056a256a16637bc782cfeb6c5b769946dc06e76763088be22cf490c54d83",
+        "bytes": 3072044,
+        "duration_sec": 16.0,
+        "probe": "wav-header-exact",
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "repo:studio/stars4/audio/ (produced audio)",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "studio/stars4/audio/score.wav"
+      },
+      "timing": null
+    },
+    {
+      "id": "sound.tree6.source",
+      "type": "mix",
+      "role": "scene_mix",
+      "character_id": null,
+      "voice": null,
+      "episode": "tree6",
+      "asset": {
+        "root": "youtube",
+        "path": "NeuroOffice-E06/studio/tree6/audio/source.wav",
+        "sha256": "daebc57f43681ed0ad05be2d7a8986fe2f88e04f6577588cec0b4488c127e88d",
+        "bytes": 2880044,
+        "duration_sec": 15.0,
+        "probe": "wav-header-exact",
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "youtube:NeuroOffice-E06/studio/tree6/audio/ (produced audio)",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "youtube",
+        "path": "NeuroOffice-E06/studio/tree6/audio/source.wav"
+      },
+      "timing": null
+    },
+    {
+      "id": "voice.casting.Alice",
+      "type": "voice_reference",
+      "role": "casting_sample",
+      "character_id": null,
+      "voice": "Alice",
+      "episode": null,
+      "asset": {
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/Alice.mp3",
+        "sha256": "a577dc80899a0f75ce4fea9ca678897f7d54834b2b55d3fdf21fcad459a8b77e",
+        "bytes": 82798,
+        "duration_sec": 5.12,
+        "probe": "ffmpeg-container-header-estimate",
+        "sample_rate": null,
+        "channels": null
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "tools/tembr/exports/casting-v2/manifest.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "preview_only",
+        "reason": "Fixed test phrase; not production dialogue."
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/Alice.mp3"
+      },
+      "timing": null
+    },
+    {
+      "id": "voice.casting.Bill",
+      "type": "voice_reference",
+      "role": "casting_sample",
+      "character_id": null,
+      "voice": "Bill",
+      "episode": null,
+      "asset": {
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/Bill.mp3",
+        "sha256": "bf8b540303c9d987395d1fd5e7f09ca612dc1bc32fb22cdc686e1d6b9c60dc2f",
+        "bytes": 86978,
+        "duration_sec": 5.36,
+        "probe": "ffmpeg-container-header-estimate",
+        "sample_rate": null,
+        "channels": null
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "tools/tembr/exports/casting-v2/manifest.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "preview_only",
+        "reason": "Fixed test phrase; not production dialogue."
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/Bill.mp3"
+      },
+      "timing": null
+    },
+    {
+      "id": "voice.casting.Brian",
+      "type": "voice_reference",
+      "role": "casting_sample",
+      "character_id": null,
+      "voice": "Brian",
+      "episode": null,
+      "asset": {
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/Brian.mp3",
+        "sha256": "126f2098f3488a9e9dfc761ea86dbd0a7f207a8d3dd63b0fc22a6cabadf0bd0b",
+        "bytes": 84470,
+        "duration_sec": 5.2,
+        "probe": "ffmpeg-container-header-estimate",
+        "sample_rate": null,
+        "channels": null
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "tools/tembr/exports/casting-v2/manifest.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "preview_only",
+        "reason": "Fixed test phrase; not production dialogue."
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/Brian.mp3"
+      },
+      "timing": null
+    },
+    {
+      "id": "voice.casting.Callum",
+      "type": "voice_reference",
+      "role": "casting_sample",
+      "character_id": null,
+      "voice": "Callum",
+      "episode": null,
+      "asset": {
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/Callum.mp3",
+        "sha256": "01776250ce959bebba070312ee3656c216b4d410a905990d43c4192cf5459b00",
+        "bytes": 90740,
+        "duration_sec": 5.6,
+        "probe": "ffmpeg-container-header-estimate",
+        "sample_rate": null,
+        "channels": null
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "tools/tembr/exports/casting-v2/manifest.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "preview_only",
+        "reason": "Fixed test phrase; not production dialogue."
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/Callum.mp3"
+      },
+      "timing": null
+    },
+    {
+      "id": "voice.casting.Charlie",
+      "type": "voice_reference",
+      "role": "casting_sample",
+      "character_id": null,
+      "voice": "Charlie",
+      "episode": null,
+      "asset": {
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/Charlie.mp3",
+        "sha256": "878290399a0e589cbea440c84eb28e798ae5021ef3effa8414e74a89ca6fd381",
+        "bytes": 82798,
+        "duration_sec": 5.12,
+        "probe": "ffmpeg-container-header-estimate",
+        "sample_rate": null,
+        "channels": null
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "tools/tembr/exports/casting-v2/manifest.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "preview_only",
+        "reason": "Fixed test phrase; not production dialogue."
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/Charlie.mp3"
+      },
+      "timing": null
+    },
+    {
+      "id": "voice.casting.Chris",
+      "type": "voice_reference",
+      "role": "casting_sample",
+      "character_id": null,
+      "voice": "Chris",
+      "episode": null,
+      "asset": {
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/Chris.mp3",
+        "sha256": "586cead79400d72a5dbed1d927b10b40d74b3da581a8979ecfc9cdb4a4cdb871",
+        "bytes": 84470,
+        "duration_sec": 5.2,
+        "probe": "ffmpeg-container-header-estimate",
+        "sample_rate": null,
+        "channels": null
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "tools/tembr/exports/casting-v2/manifest.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "preview_only",
+        "reason": "Fixed test phrase; not production dialogue."
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/Chris.mp3"
+      },
+      "timing": null
+    },
+    {
+      "id": "voice.casting.Daniel",
+      "type": "voice_reference",
+      "role": "casting_sample",
+      "character_id": null,
+      "voice": "Daniel",
+      "episode": null,
+      "asset": {
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/Daniel.mp3",
+        "sha256": "14cb7966bbea272338dcc7460c89892f77fedbf1d1bf8d636509e8f1493e6dc6",
+        "bytes": 85724,
+        "duration_sec": 5.28,
+        "probe": "ffmpeg-container-header-estimate",
+        "sample_rate": null,
+        "channels": null
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "tools/tembr/exports/casting-v2/manifest.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "preview_only",
+        "reason": "Fixed test phrase; not production dialogue."
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/Daniel.mp3"
+      },
+      "timing": null
+    },
+    {
+      "id": "voice.casting.Eric",
+      "type": "voice_reference",
+      "role": "casting_sample",
+      "character_id": null,
+      "voice": "Eric",
+      "episode": null,
+      "asset": {
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/Eric.mp3",
+        "sha256": "05a06bda6f9e10444ba4393c47a11a9f9f1c50978b4810d60ac7743f23ddc4a3",
+        "bytes": 81545,
+        "duration_sec": 5.04,
+        "probe": "ffmpeg-container-header-estimate",
+        "sample_rate": null,
+        "channels": null
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "tools/tembr/exports/casting-v2/manifest.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "preview_only",
+        "reason": "Fixed test phrase; not production dialogue."
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/Eric.mp3"
+      },
+      "timing": null
+    },
+    {
+      "id": "voice.casting.George",
+      "type": "voice_reference",
+      "role": "casting_sample",
+      "character_id": null,
+      "voice": "George",
+      "episode": null,
+      "asset": {
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/George.mp3",
+        "sha256": "c5cbf92ddfa2c6760305a7e7d0cc5b1174672af113d653abe1f1a39d25a4d1e3",
+        "bytes": 84470,
+        "duration_sec": 5.2,
+        "probe": "ffmpeg-container-header-estimate",
+        "sample_rate": null,
+        "channels": null
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "tools/tembr/exports/casting-v2/manifest.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "preview_only",
+        "reason": "Fixed test phrase; not production dialogue."
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/George.mp3"
+      },
+      "timing": null
+    },
+    {
+      "id": "voice.casting.Jessica",
+      "type": "voice_reference",
+      "role": "casting_sample",
+      "character_id": null,
+      "voice": "Jessica",
+      "episode": null,
+      "asset": {
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/Jessica.mp3",
+        "sha256": "e8c1f7a70de92748b35f9e576968ad181cb31ebe0f3184b88dc68b3d3e555889",
+        "bytes": 86978,
+        "duration_sec": 5.36,
+        "probe": "ffmpeg-container-header-estimate",
+        "sample_rate": null,
+        "channels": null
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "tools/tembr/exports/casting-v2/manifest.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "preview_only",
+        "reason": "Fixed test phrase; not production dialogue."
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/Jessica.mp3"
+      },
+      "timing": null
+    },
+    {
+      "id": "voice.casting.Laura",
+      "type": "voice_reference",
+      "role": "casting_sample",
+      "character_id": null,
+      "voice": "Laura",
+      "episode": null,
+      "asset": {
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/Laura.mp3",
+        "sha256": "3c8b8e49c5a331a2d1a5fb062074791781adcde74c595591ffb676569a182507",
+        "bytes": 85724,
+        "duration_sec": 5.28,
+        "probe": "ffmpeg-container-header-estimate",
+        "sample_rate": null,
+        "channels": null
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "tools/tembr/exports/casting-v2/manifest.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "preview_only",
+        "reason": "Fixed test phrase; not production dialogue."
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/Laura.mp3"
+      },
+      "timing": null
+    },
+    {
+      "id": "voice.casting.Liam",
+      "type": "voice_reference",
+      "role": "casting_sample",
+      "character_id": null,
+      "voice": "Liam",
+      "episode": null,
+      "asset": {
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/Liam.mp3",
+        "sha256": "f6d858bd82cb8bb51a87f37217d5a29d0d04dea991090d35fbc69c43155dca62",
+        "bytes": 81545,
+        "duration_sec": 5.04,
+        "probe": "ffmpeg-container-header-estimate",
+        "sample_rate": null,
+        "channels": null
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "tools/tembr/exports/casting-v2/manifest.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "preview_only",
+        "reason": "Fixed test phrase; not production dialogue."
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/Liam.mp3"
+      },
+      "timing": null
+    },
+    {
+      "id": "voice.casting.Lily",
+      "type": "voice_reference",
+      "role": "casting_sample",
+      "character_id": null,
+      "voice": "Lily",
+      "episode": null,
+      "asset": {
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/Lily.mp3",
+        "sha256": "5c54fc60f9ef1e9ebf0fa9789011a394f389bba9494046d3fa33b3abf5977023",
+        "bytes": 86978,
+        "duration_sec": 5.36,
+        "probe": "ffmpeg-container-header-estimate",
+        "sample_rate": null,
+        "channels": null
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "tools/tembr/exports/casting-v2/manifest.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "preview_only",
+        "reason": "Fixed test phrase; not production dialogue."
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/Lily.mp3"
+      },
+      "timing": null
+    },
+    {
+      "id": "voice.casting.Matilda",
+      "type": "voice_reference",
+      "role": "casting_sample",
+      "character_id": null,
+      "voice": "Matilda",
+      "episode": null,
+      "asset": {
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/Matilda.mp3",
+        "sha256": "d00d98a802a63584e25045fdac08462c9b87f5b78760a0fbc59aed7681228071",
+        "bytes": 84470,
+        "duration_sec": 5.2,
+        "probe": "ffmpeg-container-header-estimate",
+        "sample_rate": null,
+        "channels": null
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "tools/tembr/exports/casting-v2/manifest.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "preview_only",
+        "reason": "Fixed test phrase; not production dialogue."
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/Matilda.mp3"
+      },
+      "timing": null
+    },
+    {
+      "id": "voice.casting.River",
+      "type": "voice_reference",
+      "role": "casting_sample",
+      "character_id": null,
+      "voice": "River",
+      "episode": null,
+      "asset": {
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/River.mp3",
+        "sha256": "2ac2bde905537222363b6723a93f47a4cb8a4b2839da7261a1c5749737dcd5eb",
+        "bytes": 82798,
+        "duration_sec": 5.12,
+        "probe": "ffmpeg-container-header-estimate",
+        "sample_rate": null,
+        "channels": null
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "tools/tembr/exports/casting-v2/manifest.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "preview_only",
+        "reason": "Fixed test phrase; not production dialogue."
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/River.mp3"
+      },
+      "timing": null
+    },
+    {
+      "id": "voice.casting.Roger",
+      "type": "voice_reference",
+      "role": "casting_sample",
+      "character_id": null,
+      "voice": "Roger",
+      "episode": null,
+      "asset": {
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/Roger.mp3",
+        "sha256": "c32ac2c6a5fd255f19613d67c3cdfb265d823e97794b29020e9bb96cb8dae53c",
+        "bytes": 85724,
+        "duration_sec": 5.28,
+        "probe": "ffmpeg-container-header-estimate",
+        "sample_rate": null,
+        "channels": null
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "tools/tembr/exports/casting-v2/manifest.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "preview_only",
+        "reason": "Fixed test phrase; not production dialogue."
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/Roger.mp3"
+      },
+      "timing": null
+    },
+    {
+      "id": "voice.casting.Sarah",
+      "type": "voice_reference",
+      "role": "casting_sample",
+      "character_id": null,
+      "voice": "Sarah",
+      "episode": null,
+      "asset": {
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/Sarah.mp3",
+        "sha256": "2f31f0eb754bfddfda4992dc7cf4dbf12984a072f2f9b1cb81a7746e5e5e1c73",
+        "bytes": 82798,
+        "duration_sec": 5.12,
+        "probe": "ffmpeg-container-header-estimate",
+        "sample_rate": null,
+        "channels": null
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "tools/tembr/exports/casting-v2/manifest.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "preview_only",
+        "reason": "Fixed test phrase; not production dialogue."
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/Sarah.mp3"
+      },
+      "timing": null
+    },
+    {
+      "id": "voice.casting.Will",
+      "type": "voice_reference",
+      "role": "casting_sample",
+      "character_id": null,
+      "voice": "Will",
+      "episode": null,
+      "asset": {
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/Will.mp3",
+        "sha256": "81fe20c2865f894d2a239f213dff805ff0b847fbb753ef67498e0df2e8c99bb1",
+        "bytes": 85724,
+        "duration_sec": 5.28,
+        "probe": "ffmpeg-container-header-estimate",
+        "sample_rate": null,
+        "channels": null
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "tools/tembr/exports/casting-v2/manifest.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "preview_only",
+        "reason": "Fixed test phrase; not production dialogue."
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "tools/tembr/exports/casting-v2/Will.mp3"
+      },
+      "timing": null
+    },
+    {
+      "id": "voice.feast6.001",
+      "type": "voice",
+      "role": "dialogue_line",
+      "character_id": "vera",
+      "voice": "Sarah",
+      "episode": "06-feast-zip",
+      "asset": {
+        "root": "youtube",
+        "path": "NeuroOffice-E06/studio/feast6/audio/001-stem.wav",
+        "sha256": "f4304ed4d5b55aa60c5c0a8aedc3f0feab12a575eb08f0800753ed437a3d82ab",
+        "bytes": 381102,
+        "duration_sec": 4.32,
+        "probe": "wav-header-exact",
+        "sample_rate": 44100,
+        "channels": 1
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "youtube:NeuroOffice-E06/studio/feast6/audio/job.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "youtube",
+        "path": "NeuroOffice-E06/studio/feast6/audio/001-stem.wav"
+      },
+      "timing": null
+    },
+    {
+      "id": "voice.feast6.002",
+      "type": "voice",
+      "role": "dialogue_line",
+      "character_id": "vera",
+      "voice": "Sarah",
+      "episode": "06-feast-zip",
+      "asset": {
+        "root": "youtube",
+        "path": "NeuroOffice-E06/studio/feast6/audio/002-stem.wav",
+        "sha256": "7fe70d50faa08838c2ac70b6429c84c0bce191352880c2b919ae528256d75509",
+        "bytes": 197646,
+        "duration_sec": 2.24,
+        "probe": "wav-header-exact",
+        "sample_rate": 44100,
+        "channels": 1
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "youtube:NeuroOffice-E06/studio/feast6/audio/job.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "youtube",
+        "path": "NeuroOffice-E06/studio/feast6/audio/002-stem.wav"
+      },
+      "timing": null
+    },
+    {
+      "id": "voice.feast6.003",
+      "type": "voice",
+      "role": "dialogue_line",
+      "character_id": "chatik",
+      "voice": "Will",
+      "episode": "06-feast-zip",
+      "asset": {
+        "root": "youtube",
+        "path": "NeuroOffice-E06/studio/feast6/audio/003-stem.wav",
+        "sha256": "24f664c02865c29c2d688b717be1643287e2fa6f1e63f17de14214d3e2f4b964",
+        "bytes": 218814,
+        "duration_sec": 2.48,
+        "probe": "wav-header-exact",
+        "sample_rate": 44100,
+        "channels": 1
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "youtube:NeuroOffice-E06/studio/feast6/audio/job.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "youtube",
+        "path": "NeuroOffice-E06/studio/feast6/audio/003-stem.wav"
+      },
+      "timing": null
+    },
+    {
+      "id": "voice.office.chatik",
+      "type": "voice",
+      "role": "dialogue_stem",
+      "character_id": "chatik",
+      "voice": null,
+      "episode": "01-ya-za",
+      "asset": {
+        "root": "repo",
+        "path": "studio/media/nochatik.wav",
+        "sha256": "16424eaa62803f7fe77b4e92360f699445f0511e2f8d40474bc3b5da1b0493ed",
+        "bytes": 5760044,
+        "duration_sec": 30.0,
+        "probe": "wav-header-exact",
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "studio/recipes/sound.json + studio/office_mix.py",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "studio/media/nochatik.wav"
+      },
+      "timing": null
+    },
+    {
+      "id": "voice.office.pasha",
+      "type": "voice",
+      "role": "dialogue_stem",
+      "character_id": "pasha",
+      "voice": null,
+      "episode": "01-ya-za",
+      "asset": {
+        "root": "repo",
+        "path": "studio/media/nopasha.wav",
+        "sha256": "3ba3d5bd78b1f185ba533095866ef7b5b0606e3f48de96d20932d66b6fdc9105",
+        "bytes": 5760044,
+        "duration_sec": 30.0,
+        "probe": "wav-header-exact",
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "studio/recipes/sound.json + studio/office_mix.py",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "studio/media/nopasha.wav"
+      },
+      "timing": null
+    },
+    {
+      "id": "voice.office.vera",
+      "type": "voice",
+      "role": "dialogue_stem",
+      "character_id": "vera",
+      "voice": null,
+      "episode": "01-ya-za",
+      "asset": {
+        "root": "repo",
+        "path": "studio/media/novera.wav",
+        "sha256": "f6adab18d15e803403d18e7a78938ea97a9897e542f2006a6a7ccb41098520e1",
+        "bytes": 5760044,
+        "duration_sec": 30.0,
+        "probe": "wav-header-exact",
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "studio/recipes/sound.json + studio/office_mix.py",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "studio/media/novera.wav"
+      },
+      "timing": null
+    },
+    {
+      "id": "voice.quiet-exit.001",
+      "type": "voice",
+      "role": "dialogue_line",
+      "character_id": "vera",
+      "voice": "Sarah",
+      "episode": "02-quiet-exit",
+      "asset": {
+        "root": "repo",
+        "path": "studio/quiet-exit/audio/001-stem.wav",
+        "sha256": "31b681065554470ed64cc1e8dbb3988043d4a961e281556374c5578ce6fb0db2",
+        "bytes": 395214,
+        "duration_sec": 4.48,
+        "probe": "wav-header-exact",
+        "sample_rate": 44100,
+        "channels": 1
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "repo:studio/quiet-exit/audio/quiet.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "studio/quiet-exit/audio/001-stem.wav"
+      },
+      "timing": null
+    },
+    {
+      "id": "voice.quiet-exit.002",
+      "type": "voice",
+      "role": "dialogue_line",
+      "character_id": "chatik",
+      "voice": "Will",
+      "episode": "02-quiet-exit",
+      "asset": {
+        "root": "repo",
+        "path": "studio/quiet-exit/audio/002-stem.wav",
+        "sha256": "609a39a13a5fc4d7230c1b1babb04a77cc8db1f7ea4e78bbd371d7f6422ec6fb",
+        "bytes": 77694,
+        "duration_sec": 0.88,
+        "probe": "wav-header-exact",
+        "sample_rate": 44100,
+        "channels": 1
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "repo:studio/quiet-exit/audio/quiet.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "studio/quiet-exit/audio/002-stem.wav"
+      },
+      "timing": null
+    },
+    {
+      "id": "voice.quiet-exit.003",
+      "type": "voice",
+      "role": "dialogue_line",
+      "character_id": "vera",
+      "voice": "Sarah",
+      "episode": "02-quiet-exit",
+      "asset": {
+        "root": "repo",
+        "path": "studio/quiet-exit/audio/003-stem.wav",
+        "sha256": "09f7a43e95475ff0d21fe6957073f46320dfcc5dadabee9c06dfe26942d559c1",
+        "bytes": 120030,
+        "duration_sec": 1.36,
+        "probe": "wav-header-exact",
+        "sample_rate": 44100,
+        "channels": 1
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "repo:studio/quiet-exit/audio/quiet.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "studio/quiet-exit/audio/003-stem.wav"
+      },
+      "timing": null
+    },
+    {
+      "id": "voice.santa3.001",
+      "type": "voice",
+      "role": "dialogue_line",
+      "character_id": "chatik",
+      "voice": "Will",
+      "episode": "03-not-a-robot",
+      "asset": {
+        "root": "repo",
+        "path": "studio/santa3/audio/001-stem.wav",
+        "sha256": "0a2f80255f3094854de15f0d759104a03b7f4503b088cb5fe3effcd98203ff17",
+        "bytes": 225870,
+        "duration_sec": 2.56,
+        "probe": "wav-header-exact",
+        "sample_rate": 44100,
+        "channels": 1
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "repo:studio/santa3/audio/job.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "studio/santa3/audio/001-stem.wav"
+      },
+      "timing": {
+        "start_sec": 1.11,
+        "source": "studio/santa3/score.py"
+      }
+    },
+    {
+      "id": "voice.santa3.002",
+      "type": "voice",
+      "role": "dialogue_line",
+      "character_id": "chatik",
+      "voice": "Will",
+      "episode": "03-not-a-robot",
+      "asset": {
+        "root": "repo",
+        "path": "studio/santa3/audio/002-stem.wav",
+        "sha256": "ac0daf8a6f37dc93f5b5e15673ea606a380209f72fcaba109aef4b4959209771",
+        "bytes": 218814,
+        "duration_sec": 2.48,
+        "probe": "wav-header-exact",
+        "sample_rate": 44100,
+        "channels": 1
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "repo:studio/santa3/audio/job.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "studio/santa3/audio/002-stem.wav"
+      },
+      "timing": {
+        "start_sec": 5.48,
+        "source": "studio/santa3/score.py"
+      }
+    },
+    {
+      "id": "voice.santa3.003",
+      "type": "voice",
+      "role": "dialogue_line",
+      "character_id": "chatik",
+      "voice": "Will",
+      "episode": "03-not-a-robot",
+      "asset": {
+        "root": "repo",
+        "path": "studio/santa3/audio/003-stem.wav",
+        "sha256": "d1923b38cd55e9b3a07d28feebdde68b462582e63e5dccaac45c4e1df2a41435",
+        "bytes": 225870,
+        "duration_sec": 2.56,
+        "probe": "wav-header-exact",
+        "sample_rate": 44100,
+        "channels": 1
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "repo:studio/santa3/audio/job.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "studio/santa3/audio/003-stem.wav"
+      },
+      "timing": {
+        "start_sec": 8.52,
+        "source": "studio/santa3/score.py"
+      }
+    },
+    {
+      "id": "voice.santa3.004",
+      "type": "voice",
+      "role": "dialogue_line",
+      "character_id": "grisha",
+      "voice": "Brian",
+      "episode": "03-not-a-robot",
+      "asset": {
+        "root": "repo",
+        "path": "studio/santa3/audio/004-stem.wav",
+        "sha256": "1dccd2cd2b0a7a5e207bcfa3d57ddbc4b356efeb8e2ef4fd804c6bd3624b0a65",
+        "bytes": 169422,
+        "duration_sec": 1.92,
+        "probe": "wav-header-exact",
+        "sample_rate": 44100,
+        "channels": 1
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "repo:studio/santa3/audio/job.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "studio/santa3/audio/004-stem.wav"
+      },
+      "timing": {
+        "start_sec": 17.29,
+        "source": "studio/santa3/score.py"
+      }
+    },
+    {
+      "id": "voice.stars4.001",
+      "type": "voice",
+      "role": "dialogue_line",
+      "character_id": "vera",
+      "voice": "Sarah",
+      "episode": "04-five-stars",
+      "asset": {
+        "root": "repo",
+        "path": "studio/stars4/audio/001-stem.wav",
+        "sha256": "87c1f6fd9fe8c55c9841657624f889a9668df5510fe3eeab86e776ede8725205",
+        "bytes": 268206,
+        "duration_sec": 3.04,
+        "probe": "wav-header-exact",
+        "sample_rate": 44100,
+        "channels": 1
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "repo:studio/stars4/audio/job.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "studio/stars4/audio/001-stem.wav"
+      },
+      "timing": {
+        "start_sec": 1.86,
+        "source": "studio/stars4/score.py"
+      }
+    },
+    {
+      "id": "voice.stars4.002",
+      "type": "voice",
+      "role": "dialogue_line",
+      "character_id": "chatik",
+      "voice": "Will",
+      "episode": "04-five-stars",
+      "asset": {
+        "root": "repo",
+        "path": "studio/stars4/audio/002-stem.wav",
+        "sha256": "b013d6b9b26619f3ce6806b8660bc7ac5772e9e734d59333bde6394183004301",
+        "bytes": 204702,
+        "duration_sec": 2.32,
+        "probe": "wav-header-exact",
+        "sample_rate": 44100,
+        "channels": 1
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "repo:studio/stars4/audio/job.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "studio/stars4/audio/002-stem.wav"
+      },
+      "timing": {
+        "start_sec": 5.18,
+        "source": "studio/stars4/score.py"
+      }
+    },
+    {
+      "id": "voice.stars4.003",
+      "type": "voice",
+      "role": "dialogue_line",
+      "character_id": "vera",
+      "voice": "Sarah",
+      "episode": "04-five-stars",
+      "asset": {
+        "root": "repo",
+        "path": "studio/stars4/audio/003-stem.wav",
+        "sha256": "2f8881783171c20fddb4106ad587614e67dcf90d5194d149387e45ae27e3d6e1",
+        "bytes": 296430,
+        "duration_sec": 3.36,
+        "probe": "wav-header-exact",
+        "sample_rate": 44100,
+        "channels": 1
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "repo:studio/stars4/audio/job.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "studio/stars4/audio/003-stem.wav"
+      },
+      "timing": {
+        "start_sec": 8.14,
+        "source": "studio/stars4/score.py"
+      }
+    },
+    {
+      "id": "voice.tembr.two-words-probe-v1.001",
+      "type": "voice",
+      "role": "dialogue_line",
+      "character_id": "pasha",
+      "voice": "George",
+      "episode": "two-words-probe-v1",
+      "asset": {
+        "root": "repo",
+        "path": "tools/tembr/exports/agent-jobs/two-words-probe-v1/001-stem.wav",
+        "sha256": "c84d01e72e146e38b1908976057a346024ee8ca625ffebd66b1dbadab80fb9b5",
+        "bytes": 169422,
+        "duration_sec": 1.92,
+        "probe": "wav-header-exact",
+        "sample_rate": 44100,
+        "channels": 1
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "tools/tembr/exports/agent-jobs/two-words-probe-v1/manifest.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "tools/tembr/exports/agent-jobs/two-words-probe-v1/001-stem.wav"
+      },
+      "timing": {
+        "start_sec": 0,
+        "end_sec": 1.92,
+        "duration_sec": 1.92,
+        "source": "tools/tembr/exports/agent-jobs/two-words-probe-v1/manifest.json"
+      }
+    },
+    {
+      "id": "voice.tembr.two-words-probe-v1.002",
+      "type": "voice",
+      "role": "dialogue_line",
+      "character_id": "chatik",
+      "voice": "Will",
+      "episode": "two-words-probe-v1",
+      "asset": {
+        "root": "repo",
+        "path": "tools/tembr/exports/agent-jobs/two-words-probe-v1/002-stem.wav",
+        "sha256": "d07acd662d794ca81f152b0a407126e60589b7173dc9df7f580cc80f5ea19e39",
+        "bytes": 105918,
+        "duration_sec": 1.2,
+        "probe": "wav-header-exact",
+        "sample_rate": 44100,
+        "channels": 1
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "tools/tembr/exports/agent-jobs/two-words-probe-v1/manifest.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "tools/tembr/exports/agent-jobs/two-words-probe-v1/002-stem.wav"
+      },
+      "timing": {
+        "start_sec": 2.17,
+        "end_sec": 3.37,
+        "duration_sec": 1.2,
+        "source": "tools/tembr/exports/agent-jobs/two-words-probe-v1/manifest.json"
+      }
+    },
+    {
+      "id": "voice.tembr.you-too-07-ru-v1.001",
+      "type": "voice",
+      "role": "dialogue_line",
+      "character_id": "kira",
+      "voice": "Jessica",
+      "episode": "you-too-07-ru-v1",
+      "asset": {
+        "root": "repo",
+        "path": "tools/tembr/exports/agent-jobs/you-too-07-ru-v1/001-stem.wav",
+        "sha256": "277d41df9e7e60973b8c386ca63380cb7876e70d3460aa2997f1b911a1709604",
+        "bytes": 324654,
+        "duration_sec": 3.68,
+        "probe": "wav-header-exact",
+        "sample_rate": 44100,
+        "channels": 1
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "tools/tembr/exports/agent-jobs/you-too-07-ru-v1/manifest.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "tools/tembr/exports/agent-jobs/you-too-07-ru-v1/001-stem.wav"
+      },
+      "timing": {
+        "start_sec": 0,
+        "end_sec": 3.68,
+        "duration_sec": 3.68,
+        "source": "tools/tembr/exports/agent-jobs/you-too-07-ru-v1/manifest.json"
+      }
+    },
+    {
+      "id": "voice.tembr.you-too-07-ru-v1.002",
+      "type": "voice",
+      "role": "dialogue_line",
+      "character_id": "chatik",
+      "voice": "Will",
+      "episode": "you-too-07-ru-v1",
+      "asset": {
+        "root": "repo",
+        "path": "tools/tembr/exports/agent-jobs/you-too-07-ru-v1/002-stem.wav",
+        "sha256": "61860244809170614d9c455ea5887f234da0b6ddca4f735c825aec6116c1f3f4",
+        "bytes": 120030,
+        "duration_sec": 1.36,
+        "probe": "wav-header-exact",
+        "sample_rate": 44100,
+        "channels": 1
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "tools/tembr/exports/agent-jobs/you-too-07-ru-v1/manifest.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "tools/tembr/exports/agent-jobs/you-too-07-ru-v1/002-stem.wav"
+      },
+      "timing": {
+        "start_sec": 3.93,
+        "end_sec": 5.29,
+        "duration_sec": 1.36,
+        "source": "tools/tembr/exports/agent-jobs/you-too-07-ru-v1/manifest.json"
+      }
+    },
+    {
+      "id": "voice.tembr.you-too-07-ru-v1.003",
+      "type": "voice",
+      "role": "dialogue_line",
+      "character_id": null,
+      "voice": "Matilda",
+      "episode": "you-too-07-ru-v1",
+      "asset": {
+        "root": "repo",
+        "path": "tools/tembr/exports/agent-jobs/you-too-07-ru-v1/003-stem.wav",
+        "sha256": "3340fe00cc2e8e81e96b5452e64ec36a5c2bf67715ae603cb32b3b5857183e27",
+        "bytes": 169422,
+        "duration_sec": 1.92,
+        "probe": "wav-header-exact",
+        "sample_rate": 44100,
+        "channels": 1
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "tools/tembr/exports/agent-jobs/you-too-07-ru-v1/manifest.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "tools/tembr/exports/agent-jobs/you-too-07-ru-v1/003-stem.wav"
+      },
+      "timing": {
+        "start_sec": 5.54,
+        "end_sec": 7.46,
+        "duration_sec": 1.92,
+        "source": "tools/tembr/exports/agent-jobs/you-too-07-ru-v1/manifest.json"
+      }
+    },
+    {
+      "id": "voice.tembr.you-too-07-ru-v1.004",
+      "type": "voice",
+      "role": "dialogue_line",
+      "character_id": "chatik",
+      "voice": "Will",
+      "episode": "you-too-07-ru-v1",
+      "asset": {
+        "root": "repo",
+        "path": "tools/tembr/exports/agent-jobs/you-too-07-ru-v1/004-stem.wav",
+        "sha256": "5226172dd81d3d0bd01dabfa20fb88b80edcea12dd3fcff408918476e5aa53b0",
+        "bytes": 98862,
+        "duration_sec": 1.12,
+        "probe": "wav-header-exact",
+        "sample_rate": 44100,
+        "channels": 1
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "tools/tembr/exports/agent-jobs/you-too-07-ru-v1/manifest.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "tools/tembr/exports/agent-jobs/you-too-07-ru-v1/004-stem.wav"
+      },
+      "timing": {
+        "start_sec": 7.71,
+        "end_sec": 8.83,
+        "duration_sec": 1.12,
+        "source": "tools/tembr/exports/agent-jobs/you-too-07-ru-v1/manifest.json"
+      }
+    },
+    {
+      "id": "voice.tembr.you-too-07-ru-v1.005",
+      "type": "voice",
+      "role": "dialogue_line",
+      "character_id": "kira",
+      "voice": "Jessica",
+      "episode": "you-too-07-ru-v1",
+      "asset": {
+        "root": "repo",
+        "path": "tools/tembr/exports/agent-jobs/you-too-07-ru-v1/005-stem.wav",
+        "sha256": "26b2d4730510cce3129d9a8c015516fc9927d379509f3691efc3f05494d6a322",
+        "bytes": 141198,
+        "duration_sec": 1.6,
+        "probe": "wav-header-exact",
+        "sample_rate": 44100,
+        "channels": 1
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "tools/tembr/exports/agent-jobs/you-too-07-ru-v1/manifest.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "tools/tembr/exports/agent-jobs/you-too-07-ru-v1/005-stem.wav"
+      },
+      "timing": {
+        "start_sec": 9.08,
+        "end_sec": 10.68,
+        "duration_sec": 1.6,
+        "source": "tools/tembr/exports/agent-jobs/you-too-07-ru-v1/manifest.json"
+      }
+    },
+    {
+      "id": "voice.tembr.you-too-07-ru-v1.006",
+      "type": "voice",
+      "role": "dialogue_line",
+      "character_id": "chatik",
+      "voice": "Will",
+      "episode": "you-too-07-ru-v1",
+      "asset": {
+        "root": "repo",
+        "path": "tools/tembr/exports/agent-jobs/you-too-07-ru-v1/006-stem.wav",
+        "sha256": "7f8bf17a7d4613d6a92983d453bb38c0ab2d70a17d9891be3fbcc1a75416553e",
+        "bytes": 183534,
+        "duration_sec": 2.08,
+        "probe": "wav-header-exact",
+        "sample_rate": 44100,
+        "channels": 1
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "tools/tembr/exports/agent-jobs/you-too-07-ru-v1/manifest.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "tools/tembr/exports/agent-jobs/you-too-07-ru-v1/006-stem.wav"
+      },
+      "timing": {
+        "start_sec": 10.93,
+        "end_sec": 13.01,
+        "duration_sec": 2.08,
+        "source": "tools/tembr/exports/agent-jobs/you-too-07-ru-v1/manifest.json"
+      }
+    },
+    {
+      "id": "voice.tree6.001",
+      "type": "voice",
+      "role": "dialogue_line",
+      "character_id": "vera",
+      "voice": "Sarah",
+      "episode": "tree6",
+      "asset": {
+        "root": "youtube",
+        "path": "NeuroOffice-E06/studio/tree6/audio/001-stem.wav",
+        "sha256": "7631fd5bdf99761a5125154c72996b5be1149d20edbe748245b26d369f51d4c2",
+        "bytes": 225870,
+        "duration_sec": 2.56,
+        "probe": "wav-header-exact",
+        "sample_rate": 44100,
+        "channels": 1
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "youtube:NeuroOffice-E06/studio/tree6/audio/job.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "youtube",
+        "path": "NeuroOffice-E06/studio/tree6/audio/001-stem.wav"
+      },
+      "timing": null
+    },
+    {
+      "id": "voice.two-words.001",
+      "type": "voice",
+      "role": "dialogue_line",
+      "character_id": "pasha",
+      "voice": "George",
+      "episode": "two-words-probe",
+      "asset": {
+        "root": "repo",
+        "path": "studio/two-words/audio/001-stem.wav",
+        "sha256": "c84d01e72e146e38b1908976057a346024ee8ca625ffebd66b1dbadab80fb9b5",
+        "bytes": 169422,
+        "duration_sec": 1.92,
+        "probe": "wav-header-exact",
+        "sample_rate": 44100,
+        "channels": 1
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "repo:studio/two-words/audio/job.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "studio/two-words/audio/001-stem.wav"
+      },
+      "timing": {
+        "fps": 30,
+        "start_frame": 40,
+        "rms_target_db": -19,
+        "pan": -0.08,
+        "source": "studio/two-words/score.py"
+      }
+    },
+    {
+      "id": "voice.two-words.002",
+      "type": "voice",
+      "role": "dialogue_line",
+      "character_id": "chatik",
+      "voice": "Will",
+      "episode": "two-words-probe",
+      "asset": {
+        "root": "repo",
+        "path": "studio/two-words/audio/002-stem.wav",
+        "sha256": "d07acd662d794ca81f152b0a407126e60589b7173dc9df7f580cc80f5ea19e39",
+        "bytes": 105918,
+        "duration_sec": 1.2,
+        "probe": "wav-header-exact",
+        "sample_rate": 44100,
+        "channels": 1
+      },
+      "rights": {
+        "status": "unknown",
+        "provenance": "repo:studio/two-words/audio/job.json",
+        "note": "Local project asset; prior project usage observed; license unverified."
+      },
+      "reuse": {
+        "status": "scene_specific",
+        "reason": "Scene-specific; no assumption of reuse"
+      },
+      "preview": {
+        "allowed": true,
+        "root": "repo",
+        "path": "studio/two-words/audio/002-stem.wav"
+      },
+      "timing": {
+        "fps": 30,
+        "start_frame": 112,
+        "rms_target_db": -19,
+        "pan": 0.08,
+        "source": "studio/two-words/score.py"
+      }
+    }
+  ],
+  "casting": [
+    {
+      "voice": "Aria",
+      "status": "failed",
+      "entry_id": null,
+      "model": "elevenlabs-tts-v4-turbo",
+      "note": "Audition, not canonical assignment."
+    },
+    {
+      "voice": "Roger",
+      "status": "ready",
+      "entry_id": "voice.casting.Roger",
+      "model": "elevenlabs-tts-v4-turbo",
+      "note": "Audition, not canonical assignment."
+    },
+    {
+      "voice": "Sarah",
+      "status": "ready",
+      "entry_id": "voice.casting.Sarah",
+      "model": "elevenlabs-tts-v4-turbo",
+      "note": "Audition, not canonical assignment."
+    },
+    {
+      "voice": "Laura",
+      "status": "ready",
+      "entry_id": "voice.casting.Laura",
+      "model": "elevenlabs-tts-v4-turbo",
+      "note": "Audition, not canonical assignment."
+    },
+    {
+      "voice": "Charlie",
+      "status": "ready",
+      "entry_id": "voice.casting.Charlie",
+      "model": "elevenlabs-tts-v4-turbo",
+      "note": "Audition, not canonical assignment."
+    },
+    {
+      "voice": "George",
+      "status": "ready",
+      "entry_id": "voice.casting.George",
+      "model": "elevenlabs-tts-v4-turbo",
+      "note": "Audition, not canonical assignment."
+    },
+    {
+      "voice": "Callum",
+      "status": "ready",
+      "entry_id": "voice.casting.Callum",
+      "model": "elevenlabs-tts-v4-turbo",
+      "note": "Audition, not canonical assignment."
+    },
+    {
+      "voice": "River",
+      "status": "ready",
+      "entry_id": "voice.casting.River",
+      "model": "elevenlabs-tts-v4-turbo",
+      "note": "Audition, not canonical assignment."
+    },
+    {
+      "voice": "Liam",
+      "status": "ready",
+      "entry_id": "voice.casting.Liam",
+      "model": "elevenlabs-tts-v4-turbo",
+      "note": "Audition, not canonical assignment."
+    },
+    {
+      "voice": "Charlotte",
+      "status": "failed",
+      "entry_id": null,
+      "model": "elevenlabs-tts-v4-turbo",
+      "note": "Audition, not canonical assignment."
+    },
+    {
+      "voice": "Alice",
+      "status": "ready",
+      "entry_id": "voice.casting.Alice",
+      "model": "elevenlabs-tts-v4-turbo",
+      "note": "Audition, not canonical assignment."
+    },
+    {
+      "voice": "Matilda",
+      "status": "ready",
+      "entry_id": "voice.casting.Matilda",
+      "model": "elevenlabs-tts-v4-turbo",
+      "note": "Audition, not canonical assignment."
+    },
+    {
+      "voice": "Will",
+      "status": "ready",
+      "entry_id": "voice.casting.Will",
+      "model": "elevenlabs-tts-v4-turbo",
+      "note": "Audition, not canonical assignment."
+    },
+    {
+      "voice": "Jessica",
+      "status": "ready",
+      "entry_id": "voice.casting.Jessica",
+      "model": "elevenlabs-tts-v4-turbo",
+      "note": "Audition, not canonical assignment."
+    },
+    {
+      "voice": "Eric",
+      "status": "ready",
+      "entry_id": "voice.casting.Eric",
+      "model": "elevenlabs-tts-v4-turbo",
+      "note": "Audition, not canonical assignment."
+    },
+    {
+      "voice": "Chris",
+      "status": "ready",
+      "entry_id": "voice.casting.Chris",
+      "model": "elevenlabs-tts-v4-turbo",
+      "note": "Audition, not canonical assignment."
+    },
+    {
+      "voice": "Brian",
+      "status": "ready",
+      "entry_id": "voice.casting.Brian",
+      "model": "elevenlabs-tts-v4-turbo",
+      "note": "Audition, not canonical assignment."
+    },
+    {
+      "voice": "Daniel",
+      "status": "ready",
+      "entry_id": "voice.casting.Daniel",
+      "model": "elevenlabs-tts-v4-turbo",
+      "note": "Audition, not canonical assignment."
+    },
+    {
+      "voice": "Lily",
+      "status": "ready",
+      "entry_id": "voice.casting.Lily",
+      "model": "elevenlabs-tts-v4-turbo",
+      "note": "Audition, not canonical assignment."
+    },
+    {
+      "voice": "Bill",
+      "status": "ready",
+      "entry_id": "voice.casting.Bill",
+      "model": "elevenlabs-tts-v4-turbo",
+      "note": "Audition, not canonical assignment."
+    }
+  ],
+  "voice_observations": [
+    {
+      "character_id": "vera",
+      "voice": "Sarah",
+      "source": "repo:studio/quiet-exit/audio/quiet.json",
+      "model": "elevenlabs-tts-v4-turbo",
+      "status": "observed_not_canonical"
+    },
+    {
+      "character_id": "chatik",
+      "voice": "Will",
+      "source": "repo:studio/quiet-exit/audio/quiet.json",
+      "model": "elevenlabs-tts-v4-turbo",
+      "status": "observed_not_canonical"
+    },
+    {
+      "character_id": "chatik",
+      "voice": "Will",
+      "source": "repo:studio/santa3/audio/job.json",
+      "model": "elevenlabs-tts-v4-turbo",
+      "status": "observed_not_canonical"
+    },
+    {
+      "character_id": "grisha",
+      "voice": "Brian",
+      "source": "repo:studio/santa3/audio/job.json",
+      "model": "elevenlabs-tts-v4-turbo",
+      "status": "observed_not_canonical"
+    },
+    {
+      "character_id": "vera",
+      "voice": "Sarah",
+      "source": "repo:studio/stars4/audio/job.json",
+      "model": "elevenlabs-tts-v4-turbo",
+      "status": "observed_not_canonical"
+    },
+    {
+      "character_id": "chatik",
+      "voice": "Will",
+      "source": "repo:studio/stars4/audio/job.json",
+      "model": "elevenlabs-tts-v4-turbo",
+      "status": "observed_not_canonical"
+    },
+    {
+      "character_id": "pasha",
+      "voice": "George",
+      "source": "repo:studio/two-words/audio/job.json",
+      "model": "elevenlabs-tts-v4-turbo",
+      "status": "observed_not_canonical"
+    },
+    {
+      "character_id": "chatik",
+      "voice": "Will",
+      "source": "repo:studio/two-words/audio/job.json",
+      "model": "elevenlabs-tts-v4-turbo",
+      "status": "observed_not_canonical"
+    },
+    {
+      "character_id": "vera",
+      "voice": "Sarah",
+      "source": "youtube:NeuroOffice-E06/studio/feast6/audio/job.json",
+      "model": "elevenlabs-tts-v4-turbo",
+      "status": "observed_not_canonical"
+    },
+    {
+      "character_id": "chatik",
+      "voice": "Will",
+      "source": "youtube:NeuroOffice-E06/studio/feast6/audio/job.json",
+      "model": "elevenlabs-tts-v4-turbo",
+      "status": "observed_not_canonical"
+    },
+    {
+      "character_id": "vera",
+      "voice": "Sarah",
+      "source": "youtube:NeuroOffice-E06/studio/tree6/audio/job.json",
+      "model": "elevenlabs-tts-v4-turbo",
+      "status": "observed_not_canonical"
+    },
+    {
+      "character_id": "pasha",
+      "voice": "George",
+      "source": "tools/tembr/exports/agent-jobs/two-words-probe-v1/manifest.json",
+      "model": "elevenlabs-tts-v4-turbo",
+      "status": "observed_not_canonical"
+    },
+    {
+      "character_id": "chatik",
+      "voice": "Will",
+      "source": "tools/tembr/exports/agent-jobs/two-words-probe-v1/manifest.json",
+      "model": "elevenlabs-tts-v4-turbo",
+      "status": "observed_not_canonical"
+    },
+    {
+      "character_id": "kira",
+      "voice": "Jessica",
+      "source": "tools/tembr/exports/agent-jobs/you-too-07-ru-v1/manifest.json",
+      "model": "elevenlabs-tts-v4-turbo",
+      "status": "observed_not_canonical"
+    },
+    {
+      "character_id": "chatik",
+      "voice": "Will",
+      "source": "tools/tembr/exports/agent-jobs/you-too-07-ru-v1/manifest.json",
+      "model": "elevenlabs-tts-v4-turbo",
+      "status": "observed_not_canonical"
+    }
+  ],
+  "duplicate_groups": [
+    [
+      "sound.santa3.score",
+      "music.santa-sound.music-24s-49e4d86538aa"
+    ],
+    [
+      "sound.stars4.score",
+      "music.stars-sound.music-16s-a7cabefe2d65"
+    ],
+    [
+      "voice.two-words.001",
+      "voice.tembr.two-words-probe-v1.001"
+    ],
+    [
+      "voice.two-words.002",
+      "voice.tembr.two-words-probe-v1.002"
+    ],
+    [
+      "sound.tree6.source",
+      "music.tree6-sound.music-15s-8fa868502946"
+    ]
+  ],
+  "warnings": [],
+  "policy": {
+    "generation": "disabled",
+    "preview": "deliberate click only",
+    "reuse": "review required; no automatic reuse of unknown rights"
+  }
+}

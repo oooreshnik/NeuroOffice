@@ -1,0 +1,128 @@
+{
+  "schema": "neurooffice.preflight.v1",
+  "mode": "read-only dry-run",
+  "ok": true,
+  "blockers": [],
+  "inputs": [
+    {
+      "path": "AGENTS.md",
+      "exists": true,
+      "bytes": 18096
+    },
+    {
+      "path": "memory/CURRENT.md",
+      "exists": true,
+      "bytes": 9270
+    },
+    {
+      "path": "cast/manifest.json",
+      "exists": true,
+      "bytes": 16368
+    },
+    {
+      "path": ".agents/skills/motion-studio/SKILL.md",
+      "exists": true,
+      "bytes": 7360
+    },
+    {
+      "path": "studio/src/cast/index.cjs",
+      "exists": true,
+      "bytes": 3665
+    },
+    {
+      "path": "episodes/04-five-stars/README.md",
+      "exists": true,
+      "bytes": 905
+    },
+    {
+      "path": "episodes/04-five-stars/Five-Stars.mp4",
+      "exists": true,
+      "bytes": 22758023
+    },
+    {
+      "path": "episodes/04-five-stars/cover.png",
+      "exists": true,
+      "bytes": 2127333
+    },
+    {
+      "path": "episodes/04-five-stars/YOUTUBE.md",
+      "exists": true,
+      "bytes": 1001
+    },
+    {
+      "path": "studio/projects/stars4.json",
+      "exists": true,
+      "bytes": 2744
+    },
+    {
+      "path": "studio/src/scenes/stars4.cjs",
+      "exists": true,
+      "bytes": 50
+    },
+    {
+      "path": "studio/stars4/README.md",
+      "exists": true,
+      "bytes": 2773
+    },
+    {
+      "path": "studio/stars4/BRIEF.md",
+      "exists": true,
+      "bytes": 1383
+    },
+    {
+      "path": "studio/stars4/script.md",
+      "exists": true,
+      "bytes": 3247
+    },
+    {
+      "path": "studio/stars4/brief.json",
+      "exists": true,
+      "bytes": 2535
+    },
+    {
+      "path": "cast/humans/vera/README.md",
+      "exists": true,
+      "bytes": 1864
+    },
+    {
+      "path": "cast/humans/vera/portrait.png",
+      "exists": true,
+      "bytes": 394778
+    },
+    {
+      "path": "studio/src/cast/trio/vera.cjs",
+      "exists": true,
+      "bytes": 6884
+    },
+    {
+      "path": "universe/trio/vera.svg",
+      "exists": true,
+      "bytes": 16260
+    }
+  ],
+  "source_revision": {
+    "commit": "feac590837ffa55fce123240d0b6ff64509d153a",
+    "branch": "episodes/two-words-probe",
+    "tracked_changes": true,
+    "worktree": "read-only snapshot of local checkout; not necessarily main"
+  },
+  "reads": {
+    "editorial/REELS.md": {
+      "bytes": 1959,
+      "sha256": "2c803149e7142f1275a0afb1f276ecbd8bf3d5ad0d0b8677debe2ac50e13e360"
+    },
+    "episodes/README.md": {
+      "bytes": 1666,
+      "sha256": "83761cdea1e2f5cdd1f5533f7b5a268e914030a3403dec817ff6c35db837dd56"
+    },
+    "cast/manifest.json": {
+      "bytes": 16368,
+      "sha256": "ee92fb3fcc0a9e3f183b44f24b91e056f1c27f96bf35ccd9c9e9f22176287a52"
+    },
+    "studio/projects/stars4.json": {
+      "bytes": 2744,
+      "sha256": "353218c1bd2eed5bed5f06c7f3af70cfd553803aec29d4c2e918437498e0c6cd"
+    }
+  },
+  "side_effects": "none in canonical checkout; no rendering/provider call"
+}

@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "episode_id": "04-five-stars",
+  "context_episode_id": "episode:04-five-stars",
+  "engine": "motion-studio-v1",
+  "project": "studio/projects/stars4.json",
+  "scene": "studio/src/scenes/stars4.cjs",
+  "cast_manifest": "cast/manifest.json",
+  "characters": [
+    "vera",
+    "chatik",
+    "pasha"
+  ],
+  "fps": 30,
+  "source_frames": 480,
+  "output_frames": 480,
+  "shots": [
+    {
+      "id": "shot-01",
+      "source": [
+        0,
+        60
+      ],
+      "output": [
+        0,
+        60
+      ],
+      "transition": {
+        "type": "cut",
+        "frames": 0
+      }
+    },
+    {
+      "id": "shot-02",
+      "source": [
+        60,
+        150
+      ],
+      "output": [
+        60,
+        150
+      ],
+      "transition": {
+        "type": "cut",
+        "frames": 0
+      }
+    },
+    {
+      "id": "shot-03",
+      "source": [
+        150,
+        234
+      ],
+      "output": [
+        150,
+        234
+      ],
+      "transition": {
+        "type": "cut",
+        "frames": 0
+      }
+    },
+    {
+      "id": "shot-04",
+      "source": [
+        234,
+        288
+      ],
+      "output": [
+        234,
+        288
+      ],
+      "transition": {
+        "type": "cut",
+        "frames": 0
+      }
+    },
+    {
+      "id": "shot-05",
+      "source": [
+        288,
+        378
+      ],
+      "output": [
+        288,
+        378
+      ],
+      "transition": {
+        "type": "cut",
+        "frames": 0
+      }
+    },
+    {
+      "id": "shot-06",
+      "source": [
+        378,
+        444
+      ],
+      "output": [
+        378,
+        444
+      ],
+      "transition": {
+        "type": "cut",
+        "frames": 0
+      }
+    },
+    {
+      "id": "shot-07",
+      "source": [
+        444,
+        480
+      ],
+      "output": [
+        444,
+        480
+      ],
+      "transition": {
+        "type": "cut",
+        "frames": 0
+      }
+    }
+  ],
+  "audio": {
+    "mix": "studio/media/stars4.wav",
+    "source_offset_sec": 0,
+    "hits": [
+      1,
+      15,
+      45,
+      61,
+      105,
+      157,
+      188,
+      244,
+      283,
+      293,
+      320,
+      360,
+      392,
+      416,
+      445,
+      470
+    ],
+    "events": []
+  },
+  "motion_clips": [
+    {
+      "group": "robots",
+      "character_id": "chatik",
+      "clip_id": "chatik.idle",
+      "rig_id": "chatik-trio",
+      "rig_version": "trio-v1-00a1c5670c75",
+      "compatibility": "chatik-trio@trio-v1-00a1c5670c75",
+      "output": [
+        0,
+        30
+      ],
+      "blend_frames": 8
+    },
+    {
+      "group": "humans",
+      "character_id": "vera",
+      "clip_id": "vera.idle",
+      "rig_id": "motion-studio-trio-bust",
+      "rig_version": "sha256:6e95389b95ecec9fb9376aad8f324fd50d55df2e9c0a5229f5c6450b049a75bc",
+      "compatibility": "native bust controls",
+      "output": [
+        0,
+        30
+      ],
+      "blend_frames": 8
+    },
+    {
+      "group": "humans",
+      "character_id": "pasha",
+      "clip_id": "pasha.idle",
+      "rig_id": "motion-studio-trio-bust",
+      "rig_version": "sha256:eb7962faad7aca93617fbece9227aa2aa38521b6fbcdc0fad4467cf29b4fd053",
+      "compatibility": "native bust controls",
+      "output": [
+        0,
+        30
+      ],
+      "blend_frames": 8
+    }
+  ],
+  "audio_library_refs": [
+    {
+      "id": "mix.stars4",
+      "source_frame": 0,
+      "intent": "metadata-only"
+    }
+  ],
+  "artifact": "episodes/04-five-stars/Five-Stars.mp4",
+  "project_sha256": "353218c1bd2eed5bed5f06c7f3af70cfd553803aec29d4c2e918437498e0c6cd",
+  "purpose": "Compatibility-only candidates, not claims about the actual scene or existing master"
+}

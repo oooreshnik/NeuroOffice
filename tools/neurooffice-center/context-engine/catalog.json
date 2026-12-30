@@ -1,0 +1,1381 @@
+{
+  "schema": "neurooffice.context-catalog.v1",
+  "source_revision": {
+    "commit": "feac590837ffa55fce123240d0b6ff64509d153a",
+    "branch": "episodes/two-words-probe",
+    "tracked_changes": true,
+    "worktree": "read-only snapshot of local checkout; not necessarily main"
+  },
+  "source_root": ".",
+  "episodes": [
+    {
+      "id": "episode:01-ya-za",
+      "slug": "01-ya-za",
+      "title": "01 · Я за!",
+      "duration_seconds": 30,
+      "publication_status": "Опубликована на YouTube; прошлые подтверждения см. журнал",
+      "publication_source": "editorial/REELS.md",
+      "source_directory": null,
+      "project": "studio/projects/office.json",
+      "readme": {
+        "path": "episodes/01-ya-za/README.md",
+        "exists": true,
+        "bytes": 735
+      },
+      "materials": [
+        {
+          "path": "episodes/01-ya-za/office.mp4",
+          "exists": true,
+          "bytes": 31886297
+        },
+        {
+          "path": "episodes/01-ya-za/cover-ya-za.png",
+          "exists": true,
+          "bytes": 1883291
+        }
+      ],
+      "sources_state": "project"
+    },
+    {
+      "id": "episode:02-quiet-exit",
+      "slug": "02-quiet-exit",
+      "title": "02 · Тихо уйти",
+      "duration_seconds": 19,
+      "publication_status": "Опубликована на всех четырёх площадках",
+      "publication_source": "editorial/REELS.md",
+      "source_directory": "studio/quiet-exit",
+      "project": null,
+      "readme": {
+        "path": "episodes/02-quiet-exit/README.md",
+        "exists": true,
+        "bytes": 789
+      },
+      "materials": [
+        {
+          "path": "episodes/02-quiet-exit/Quiet-Exit.mp4",
+          "exists": true,
+          "bytes": 28052286
+        },
+        {
+          "path": "episodes/02-quiet-exit/cover.png",
+          "exists": true,
+          "bytes": 2016428
+        },
+        {
+          "path": "episodes/02-quiet-exit/YOUTUBE.md",
+          "exists": true,
+          "bytes": 762
+        }
+      ],
+      "sources_state": "directory"
+    },
+    {
+      "id": "episode:03-not-a-robot",
+      "slug": "03-not-a-robot",
+      "title": "03 · Я не робот!",
+      "duration_seconds": 20,
+      "publication_status": "YouTube 29.12 12:00 МСК; VK, TG и RUTUBE вышли",
+      "publication_source": "editorial/REELS.md",
+      "source_directory": "studio/santa3",
+      "project": "studio/projects/santa3.json",
+      "readme": {
+        "path": "episodes/03-not-a-robot/README.md",
+        "exists": true,
+        "bytes": 967
+      },
+      "materials": [
+        {
+          "path": "episodes/03-not-a-robot/Not-a-robot.mp4",
+          "exists": true,
+          "bytes": 14588197
+        },
+        {
+          "path": "episodes/03-not-a-robot/cover.png",
+          "exists": true,
+          "bytes": 2048767
+        },
+        {
+          "path": "episodes/03-not-a-robot/YOUTUBE.md",
+          "exists": true,
+          "bytes": 602
+        }
+      ],
+      "sources_state": "project"
+    },
+    {
+      "id": "episode:04-five-stars",
+      "slug": "04-five-stars",
+      "title": "04 · Пять звёзд",
+      "duration_seconds": 16,
+      "publication_status": "YouTube 29.12 19:00 МСК; VK, TG и RUTUBE вышли",
+      "publication_source": "editorial/REELS.md",
+      "source_directory": "studio/stars4",
+      "project": "studio/projects/stars4.json",
+      "readme": {
+        "path": "episodes/04-five-stars/README.md",
+        "exists": true,
+        "bytes": 905
+      },
+      "materials": [
+        {
+          "path": "episodes/04-five-stars/Five-Stars.mp4",
+          "exists": true,
+          "bytes": 22758023
+        },
+        {
+          "path": "episodes/04-five-stars/cover.png",
+          "exists": true,
+          "bytes": 2127333
+        },
+        {
+          "path": "episodes/04-five-stars/YOUTUBE.md",
+          "exists": true,
+          "bytes": 1001
+        }
+      ],
+      "sources_state": "project"
+    },
+    {
+      "id": "episode:05-rollback",
+      "slug": "05-rollback",
+      "title": "05 · Откат на полвека",
+      "duration_seconds": 18,
+      "publication_status": "YouTube 30.12 12:00 МСК; VK и TG вышли, RUTUBE на модерации",
+      "publication_source": "editorial/REELS.md",
+      "source_directory": null,
+      "project": null,
+      "readme": {
+        "path": "episodes/05-rollback/README.md",
+        "exists": true,
+        "bytes": 675
+      },
+      "materials": [
+        {
+          "path": "episodes/05-rollback/rollback.mp4",
+          "exists": true,
+          "bytes": 39518149
+        },
+        {
+          "path": "episodes/05-rollback/rollback-cover.png",
+          "exists": true,
+          "bytes": 2533464
+        },
+        {
+          "path": "episodes/05-rollback/YOUTUBE.md",
+          "exists": true,
+          "bytes": 536
+        }
+      ],
+      "sources_state": "not transferred"
+    }
+  ],
+  "stories": [
+    {
+      "id": "story:d5f3ac62ce3e405386ca4e5ad545656a:v1",
+      "origin_id": "d5f3ac62ce3e405386ca4e5ad545656a",
+      "version": 1,
+      "title": "Задача делегирована",
+      "duration_seconds": 19,
+      "status": "proposed",
+      "characters": [
+        "Вера",
+        "Чатик"
+      ],
+      "source": "tools/writers-room/data/scripts-13/01.json",
+      "markdown": {
+        "path": "tools/writers-room/data/scripts-13/01.md",
+        "exists": true,
+        "bytes": 3040
+      },
+      "feedback_count": 0,
+      "needs_completion": []
+    },
+    {
+      "id": "story:37ea75954aea4f648d17a43154795312:v1",
+      "origin_id": "37ea75954aea4f648d17a43154795312",
+      "version": 1,
+      "title": "Безбумажный офис",
+      "duration_seconds": 18,
+      "status": "proposed",
+      "characters": [
+        "Альбина",
+        "Чатик"
+      ],
+      "source": "tools/writers-room/data/scripts-13/02.json",
+      "markdown": {
+        "path": "tools/writers-room/data/scripts-13/02.md",
+        "exists": true,
+        "bytes": 2589
+      },
+      "feedback_count": 0,
+      "needs_completion": []
+    },
+    {
+      "id": "story:82530cc37a1b43c6b0a18e9d0bd6d73d:v1",
+      "origin_id": "82530cc37a1b43c6b0a18e9d0bd6d73d",
+      "version": 1,
+      "title": "Опыт работы",
+      "duration_seconds": 18,
+      "status": "proposed",
+      "characters": [
+        "Лиза",
+        "Чатик"
+      ],
+      "source": "tools/writers-room/data/scripts-13/03.json",
+      "markdown": {
+        "path": "tools/writers-room/data/scripts-13/03.md",
+        "exists": true,
+        "bytes": 2416
+      },
+      "feedback_count": 0,
+      "needs_completion": []
+    },
+    {
+      "id": "story:78a5d96d2f0540328927fce9ea4ffa6f:v1",
+      "origin_id": "78a5d96d2f0540328927fce9ea4ffa6f",
+      "version": 1,
+      "title": "Присутствие на созвоне",
+      "duration_seconds": 18,
+      "status": "proposed",
+      "characters": [
+        "Вера",
+        "Чатик",
+        "Миша",
+        "Гриша"
+      ],
+      "source": "tools/writers-room/data/scripts-13/04.json",
+      "markdown": {
+        "path": "tools/writers-room/data/scripts-13/04.md",
+        "exists": true,
+        "bytes": 2786
+      },
+      "feedback_count": 0,
+      "needs_completion": []
+    },
+    {
+      "id": "story:5f5172b23b564daa8b7a6d33e3021337:v1",
+      "origin_id": "5f5172b23b564daa8b7a6d33e3021337",
+      "version": 1,
+      "title": "Свободное окно",
+      "duration_seconds": 17,
+      "status": "proposed",
+      "characters": [
+        "Кира",
+        "Вера",
+        "Чатик"
+      ],
+      "source": "tools/writers-room/data/scripts-13/05.json",
+      "markdown": {
+        "path": "tools/writers-room/data/scripts-13/05.md",
+        "exists": true,
+        "bytes": 2482
+      },
+      "feedback_count": 0,
+      "needs_completion": []
+    },
+    {
+      "id": "story:67307eabd304408b9a091aba4d202f42:v1",
+      "origin_id": "67307eabd304408b9a091aba4d202f42",
+      "version": 1,
+      "title": "Каменный век · Ссылочка",
+      "duration_seconds": 18,
+      "status": "proposed",
+      "characters": [
+        "Вера",
+        "Чатик",
+        "Паша"
+      ],
+      "source": "tools/writers-room/data/scripts-13/06.json",
+      "markdown": {
+        "path": "tools/writers-room/data/scripts-13/06.md",
+        "exists": true,
+        "bytes": 2570
+      },
+      "feedback_count": 0,
+      "needs_completion": []
+    },
+    {
+      "id": "story:de068b26775940a3a6a920a4f9ba3e9f:v1",
+      "origin_id": "de068b26775940a3a6a920a4f9ba3e9f",
+      "version": 1,
+      "title": "Древний Египет · Аватарка",
+      "duration_seconds": 18,
+      "status": "proposed",
+      "characters": [
+        "Вера",
+        "Чатик"
+      ],
+      "source": "tools/writers-room/data/scripts-13/07.json",
+      "markdown": {
+        "path": "tools/writers-room/data/scripts-13/07.md",
+        "exists": true,
+        "bytes": 2752
+      },
+      "feedback_count": 0,
+      "needs_completion": []
+    },
+    {
+      "id": "story:2cc7fb2a2fe44375af2715dbd6c7915d:v1",
+      "origin_id": "2cc7fb2a2fe44375af2715dbd6c7915d",
+      "version": 1,
+      "title": "Средневековье · Лимиты",
+      "duration_seconds": 18,
+      "status": "proposed",
+      "characters": [
+        "Вера",
+        "Чатик",
+        "Гриша"
+      ],
+      "source": "tools/writers-room/data/scripts-13/08.json",
+      "markdown": {
+        "path": "tools/writers-room/data/scripts-13/08.md",
+        "exists": true,
+        "bytes": 2538
+      },
+      "feedback_count": 0,
+      "needs_completion": []
+    },
+    {
+      "id": "story:2d4cabab759f400b96ba341992ba5edb:v1",
+      "origin_id": "2d4cabab759f400b96ba341992ba5edb",
+      "version": 1,
+      "title": "1900 год · Отмена отправлена",
+      "duration_seconds": 18,
+      "status": "proposed",
+      "characters": [
+        "Вера",
+        "Чатик",
+        "Паша"
+      ],
+      "source": "tools/writers-room/data/scripts-13/09.json",
+      "markdown": {
+        "path": "tools/writers-room/data/scripts-13/09.md",
+        "exists": true,
+        "bytes": 2622
+      },
+      "feedback_count": 0,
+      "needs_completion": []
+    },
+    {
+      "id": "story:d401b49349624662b953335f98e8336b:v1",
+      "origin_id": "d401b49349624662b953335f98e8336b",
+      "version": 1,
+      "title": "1999 год · Уже нет",
+      "duration_seconds": 17,
+      "status": "proposed",
+      "characters": [
+        "Вера",
+        "Чатик"
+      ],
+      "source": "tools/writers-room/data/scripts-13/10.json",
+      "markdown": {
+        "path": "tools/writers-room/data/scripts-13/10.md",
+        "exists": true,
+        "bytes": 2549
+      },
+      "feedback_count": 0,
+      "needs_completion": []
+    },
+    {
+      "id": "story:692d0db49dbc4a44ad7ef13d74e0bdb2:v1",
+      "origin_id": "692d0db49dbc4a44ad7ef13d74e0bdb2",
+      "version": 1,
+      "title": "Лето не сохраняется",
+      "duration_seconds": 20,
+      "status": "proposed",
+      "characters": [
+        "Миша",
+        "Чатик",
+        "Вера"
+      ],
+      "source": "tools/writers-room/data/scripts-13/11.json",
+      "markdown": {
+        "path": "tools/writers-room/data/scripts-13/11.md",
+        "exists": true,
+        "bytes": 2873
+      },
+      "feedback_count": 0,
+      "needs_completion": []
+    },
+    {
+      "id": "story:c5b4d83b61714487baa38cdc5a922801:v1",
+      "origin_id": "c5b4d83b61714487baa38cdc5a922801",
+      "version": 1,
+      "title": "Вставьте диск 2",
+      "duration_seconds": 19,
+      "status": "proposed",
+      "characters": [
+        "Миша",
+        "Чатик",
+        "Паша"
+      ],
+      "source": "tools/writers-room/data/scripts-13/12.json",
+      "markdown": {
+        "path": "tools/writers-room/data/scripts-13/12.md",
+        "exists": true,
+        "bytes": 2722
+      },
+      "feedback_count": 0,
+      "needs_completion": []
+    },
+    {
+      "id": "story:e7007fb451dd4422b0d0e2ba630c1478:v1",
+      "origin_id": "e7007fb451dd4422b0d0e2ba630c1478",
+      "version": 1,
+      "title": "Умный дом, 2004",
+      "duration_seconds": 19,
+      "status": "proposed",
+      "characters": [
+        "Миша",
+        "Чатик",
+        "Вера"
+      ],
+      "source": "tools/writers-room/data/scripts-13/13.json",
+      "markdown": {
+        "path": "tools/writers-room/data/scripts-13/13.md",
+        "exists": true,
+        "bytes": 2924
+      },
+      "feedback_count": 0,
+      "needs_completion": []
+    }
+  ],
+  "characters": [
+    {
+      "id": "character:vera",
+      "character_id": "vera",
+      "name": "Вера",
+      "role": "Руководитель",
+      "group": "humans",
+      "status": "canon",
+      "asset_state": "animated",
+      "summary": "Пытается обойтись одной короткой инструкцией.",
+      "passport": {
+        "path": "cast/humans/vera/README.md",
+        "exists": true,
+        "bytes": 1864
+      },
+      "portrait": {
+        "path": "cast/humans/vera/portrait.png",
+        "exists": true,
+        "bytes": 394778
+      },
+      "source_files": [
+        {
+          "path": "universe/trio/vera.png",
+          "exists": true,
+          "bytes": 394778
+        },
+        {
+          "path": "studio/src/cast/trio/vera.cjs",
+          "exists": true,
+          "bytes": 6884
+        },
+        {
+          "path": "universe/trio/vera.svg",
+          "exists": true,
+          "bytes": 16260
+        },
+        {
+          "path": "studio/media/novera.wav",
+          "exists": true,
+          "bytes": 5760044
+        },
+        {
+          "path": "studio/NEUROOFFICE.md",
+          "exists": true,
+          "bytes": 5232
+        }
+      ],
+      "voice": "Оригинальная запись Sound из пилота; настройки и реплики — studio/recipes/sound.json."
+    },
+    {
+      "id": "character:chatik",
+      "character_id": "chatik",
+      "name": "Чатик",
+      "role": "ИИ-ассистент",
+      "group": "robots",
+      "status": "canon",
+      "asset_state": "animated",
+      "summary": "Очень хочет быть полезным, особенно когда не хватает контекста.",
+      "passport": {
+        "path": "cast/robots/chatik/README.md",
+        "exists": true,
+        "bytes": 1981
+      },
+      "portrait": {
+        "path": "cast/robots/chatik/portrait.png",
+        "exists": true,
+        "bytes": 290157
+      },
+      "source_files": [
+        {
+          "path": "universe/trio/chatik.png",
+          "exists": true,
+          "bytes": 290157
+        },
+        {
+          "path": "studio/src/cast/trio/chatik.cjs",
+          "exists": true,
+          "bytes": 5037
+        },
+        {
+          "path": "universe/trio/chatik.svg",
+          "exists": true,
+          "bytes": 16263
+        },
+        {
+          "path": "studio/media/nochatik.wav",
+          "exists": true,
+          "bytes": 5760044
+        },
+        {
+          "path": "studio/NEUROOFFICE.md",
+          "exists": true,
+          "bytes": 5232
+        }
+      ],
+      "voice": "Оригинальная запись Sound из пилота; настройки и реплики — studio/recipes/sound.json."
+    },
+    {
+      "id": "character:pasha",
+      "character_id": "pasha",
+      "name": "Паша",
+      "role": "Курьер",
+      "group": "humans",
+      "status": "canon",
+      "asset_state": "animated",
+      "summary": "Говорит коротко и по существу.",
+      "passport": {
+        "path": "cast/humans/pasha/README.md",
+        "exists": true,
+        "bytes": 1817
+      },
+      "portrait": {
+        "path": "cast/humans/pasha/portrait.png",
+        "exists": true,
+        "bytes": 378975
+      },
+      "source_files": [
+        {
+          "path": "universe/trio/pasha.png",
+          "exists": true,
+          "bytes": 378975
+        },
+        {
+          "path": "studio/src/cast/trio/pasha.cjs",
+          "exists": true,
+          "bytes": 6509
+        },
+        {
+          "path": "universe/trio/pasha.svg",
+          "exists": true,
+          "bytes": 18530
+        },
+        {
+          "path": "studio/media/nopasha.wav",
+          "exists": true,
+          "bytes": 5760044
+        },
+        {
+          "path": "studio/NEUROOFFICE.md",
+          "exists": true,
+          "bytes": 5232
+        }
+      ],
+      "voice": "Оригинальная запись Sound из пилота; настройки и реплики — studio/recipes/sound.json."
+    },
+    {
+      "id": "character:liza",
+      "character_id": "liza",
+      "name": "Лиза",
+      "role": "HR / культура команды",
+      "group": "humans",
+      "status": "canon",
+      "asset_state": "static",
+      "summary": "Оптимистка: превращает всё в тимбилдинг, даже конфликт двух ботов. Коричневые волосы в афро-пучке, сиреневый свитер, персиковый платок, планшет.",
+      "passport": {
+        "path": "cast/humans/liza/README.md",
+        "exists": true,
+        "bytes": 2053
+      },
+      "portrait": {
+        "path": "cast/humans/liza/portrait.png",
+        "exists": true,
+        "bytes": 238025
+      },
+      "source_files": [
+        {
+          "path": "tools/tembr/public/cast/liza.png",
+          "exists": true,
+          "bytes": 238025
+        },
+        {
+          "path": "studio/src/cast/liza.cjs",
+          "exists": true,
+          "bytes": 4282
+        },
+        {
+          "path": "universe/humans/templates/liza.svg",
+          "exists": true,
+          "bytes": 6863
+        },
+        {
+          "path": "universe/humans/templates/liza.png",
+          "exists": true,
+          "bytes": 161487
+        },
+        {
+          "path": "tools/tembr/exports/casting-v2/Sarah.mp3",
+          "exists": true,
+          "bytes": 82798
+        },
+        {
+          "path": "universe/humans/README.md",
+          "exists": true,
+          "bytes": 10107
+        }
+      ],
+      "voice": "Sarah — начальная утверждённая русская проба Тембра."
+    },
+    {
+      "id": "character:grisha",
+      "character_id": "grisha",
+      "name": "Гриша",
+      "role": "Системный администратор",
+      "group": "humans",
+      "status": "canon",
+      "asset_state": "static",
+      "summary": "Усталый невозмутимый спасатель. Вечно восстанавливает то, что другие называют автоматизацией. Тёмно-синяя толстовка, большие наушники на шее, растрёпанные тёмные волосы, кабель.",
+      "passport": {
+        "path": "cast/humans/grisha/README.md",
+        "exists": true,
+        "bytes": 2114
+      },
+      "portrait": {
+        "path": "cast/humans/grisha/portrait.png",
+        "exists": true,
+        "bytes": 219294
+      },
+      "source_files": [
+        {
+          "path": "tools/tembr/public/cast/grisha.png",
+          "exists": true,
+          "bytes": 219294
+        },
+        {
+          "path": "studio/src/cast/grisha.cjs",
+          "exists": true,
+          "bytes": 3705
+        },
+        {
+          "path": "universe/humans/templates/grisha.svg",
+          "exists": true,
+          "bytes": 5517
+        },
+        {
+          "path": "universe/humans/templates/grisha.png",
+          "exists": true,
+          "bytes": 137162
+        },
+        {
+          "path": "tools/tembr/exports/casting-v2/Brian.mp3",
+          "exists": true,
+          "bytes": 84470
+        },
+        {
+          "path": "universe/humans/README.md",
+          "exists": true,
+          "bytes": 10107
+        }
+      ],
+      "voice": "Brian — начальная утверждённая русская проба Тембра."
+    },
+    {
+      "id": "character:misha",
+      "character_id": "misha",
+      "name": "Миша",
+      "role": "Стажёр",
+      "group": "humans",
+      "status": "canon",
+      "asset_state": "static",
+      "summary": "Всё воспринимает с восторгом и всегда задаёт самый очевидный вопрос слишком поздно. Песочные волосы, голубой кардиган, стопка разноцветных стикеров.",
+      "passport": {
+        "path": "cast/humans/misha/README.md",
+        "exists": true,
+        "bytes": 2033
+      },
+      "portrait": {
+        "path": "cast/humans/misha/portrait.png",
+        "exists": true,
+        "bytes": 235862
+      },
+      "source_files": [
+        {
+          "path": "tools/tembr/public/cast/misha.png",
+          "exists": true,
+          "bytes": 235862
+        },
+        {
+          "path": "studio/src/cast/misha.cjs",
+          "exists": true,
+          "bytes": 3473
+        },
+        {
+          "path": "universe/humans/templates/misha.svg",
+          "exists": true,
+          "bytes": 5311
+        },
+        {
+          "path": "universe/humans/templates/misha.png",
+          "exists": true,
+          "bytes": 151798
+        },
+        {
+          "path": "tools/tembr/exports/casting-v2/Liam.mp3",
+          "exists": true,
+          "bytes": 81545
+        },
+        {
+          "path": "universe/humans/README.md",
+          "exists": true,
+          "bytes": 10107
+        }
+      ],
+      "voice": "Liam — начальная утверждённая русская проба Тембра."
+    },
+    {
+      "id": "character:albina",
+      "character_id": "albina",
+      "name": "Альбина",
+      "role": "Бухгалтер",
+      "group": "humans",
+      "status": "canon",
+      "asset_state": "static",
+      "summary": "Бюджет, порядок, цифры. Суровый фасад, внутри любит простые человеческие радости. Чёрный пучок, бордовый жилет, очки кошачьей формы, кассовый чек и калькулятор.",
+      "passport": {
+        "path": "cast/humans/albina/README.md",
+        "exists": true,
+        "bytes": 2035
+      },
+      "portrait": {
+        "path": "cast/humans/albina/portrait.png",
+        "exists": true,
+        "bytes": 229573
+      },
+      "source_files": [
+        {
+          "path": "tools/tembr/public/cast/albina.png",
+          "exists": true,
+          "bytes": 229573
+        },
+        {
+          "path": "studio/src/cast/albina.cjs",
+          "exists": true,
+          "bytes": 3320
+        },
+        {
+          "path": "universe/humans/templates/albina.svg",
+          "exists": true,
+          "bytes": 5290
+        },
+        {
+          "path": "universe/humans/templates/albina.png",
+          "exists": true,
+          "bytes": 148992
+        },
+        {
+          "path": "tools/tembr/exports/casting-v2/Alice.mp3",
+          "exists": true,
+          "bytes": 82798
+        },
+        {
+          "path": "universe/humans/README.md",
+          "exists": true,
+          "bytes": 10107
+        }
+      ],
+      "voice": "Alice — начальная утверждённая русская проба Тембра."
+    },
+    {
+      "id": "character:artem",
+      "character_id": "artem",
+      "name": "Артём",
+      "role": "Дизайнер",
+      "group": "humans",
+      "status": "canon",
+      "asset_state": "static",
+      "summary": "Сдвигает всё на один пиксель. Стиль важнее скорости, но он не признаётся. Кудрявые тёмные волосы, тонкие жёлтые очки, чёрная водолазка, фиолетовая рубашка, планшет.",
+      "passport": {
+        "path": "cast/humans/artem/README.md",
+        "exists": true,
+        "bytes": 2054
+      },
+      "portrait": {
+        "path": "cast/humans/artem/portrait.png",
+        "exists": true,
+        "bytes": 234011
+      },
+      "source_files": [
+        {
+          "path": "tools/tembr/public/cast/artem.png",
+          "exists": true,
+          "bytes": 234011
+        },
+        {
+          "path": "studio/src/cast/artem.cjs",
+          "exists": true,
+          "bytes": 3780
+        },
+        {
+          "path": "universe/humans/templates/artem.svg",
+          "exists": true,
+          "bytes": 5992
+        },
+        {
+          "path": "universe/humans/templates/artem.png",
+          "exists": true,
+          "bytes": 152905
+        },
+        {
+          "path": "tools/tembr/exports/casting-v2/Daniel.mp3",
+          "exists": true,
+          "bytes": 85724
+        },
+        {
+          "path": "universe/humans/README.md",
+          "exists": true,
+          "bytes": 10107
+        }
+      ],
+      "voice": "Daniel — начальная утверждённая русская проба Тембра."
+    },
+    {
+      "id": "character:kira",
+      "character_id": "kira",
+      "name": "Кира",
+      "role": "Менеджер по продажам",
+      "group": "humans",
+      "status": "canon",
+      "asset_state": "static",
+      "summary": "Всегда находит презентацию даже в бытовом разговоре, общительна и безумно уверена. Тёмная кожа, короткие тёмные волны волос, малиновый пиджак, голубая рубашка и телефон.",
+      "passport": {
+        "path": "cast/humans/kira/README.md",
+        "exists": true,
+        "bytes": 2096
+      },
+      "portrait": {
+        "path": "cast/humans/kira/portrait.png",
+        "exists": true,
+        "bytes": 234712
+      },
+      "source_files": [
+        {
+          "path": "tools/tembr/public/cast/kira.png",
+          "exists": true,
+          "bytes": 234712
+        },
+        {
+          "path": "studio/src/cast/kira.cjs",
+          "exists": true,
+          "bytes": 3670
+        },
+        {
+          "path": "universe/humans/templates/kira.svg",
+          "exists": true,
+          "bytes": 5866
+        },
+        {
+          "path": "universe/humans/templates/kira.png",
+          "exists": true,
+          "bytes": 162107
+        },
+        {
+          "path": "tools/tembr/exports/casting-v2/Jessica.mp3",
+          "exists": true,
+          "bytes": 86978
+        },
+        {
+          "path": "universe/humans/README.md",
+          "exists": true,
+          "bytes": 10107
+        }
+      ],
+      "voice": "Jessica — начальная утверждённая русская проба Тембра."
+    },
+    {
+      "id": "character:semyon",
+      "character_id": "semyon",
+      "name": "Семён",
+      "role": "QA / тестировщик",
+      "group": "humans",
+      "status": "canon",
+      "asset_state": "static",
+      "summary": "Проверяет всё в жизни, всегда находит редкий сценарий сбоя. Квадратная голова, каштановый ёжик, хаки-кардиган, круглые очки, фигурка жука.",
+      "passport": {
+        "path": "cast/humans/semyon/README.md",
+        "exists": true,
+        "bytes": 2022
+      },
+      "portrait": {
+        "path": "cast/humans/semyon/portrait.png",
+        "exists": true,
+        "bytes": 237911
+      },
+      "source_files": [
+        {
+          "path": "tools/tembr/public/cast/semyon.png",
+          "exists": true,
+          "bytes": 237911
+        },
+        {
+          "path": "studio/src/cast/semyon.cjs",
+          "exists": true,
+          "bytes": 3922
+        },
+        {
+          "path": "universe/humans/templates/semyon.svg",
+          "exists": true,
+          "bytes": 6771
+        },
+        {
+          "path": "universe/humans/templates/semyon.png",
+          "exists": true,
+          "bytes": 152058
+        },
+        {
+          "path": "tools/tembr/exports/casting-v2/Roger.mp3",
+          "exists": true,
+          "bytes": 85724
+        },
+        {
+          "path": "universe/humans/README.md",
+          "exists": true,
+          "bytes": 10107
+        }
+      ],
+      "voice": "Roger — начальная утверждённая русская проба Тембра."
+    },
+    {
+      "id": "character:nina",
+      "character_id": "nina",
+      "name": "Нина",
+      "role": "Офис-менеджер",
+      "group": "humans",
+      "status": "canon",
+      "asset_state": "static",
+      "summary": "Знает, где что лежит и кто действительно виноват. Любит внятные решения без совещания. Серебристое каре, зелёный кардиган, красные круглые серьги, ключи и большая кружка.",
+      "passport": {
+        "path": "cast/humans/nina/README.md",
+        "exists": true,
+        "bytes": 2101
+      },
+      "portrait": {
+        "path": "cast/humans/nina/portrait.png",
+        "exists": true,
+        "bytes": 246150
+      },
+      "source_files": [
+        {
+          "path": "tools/tembr/public/cast/nina.png",
+          "exists": true,
+          "bytes": 246150
+        },
+        {
+          "path": "studio/src/cast/nina.cjs",
+          "exists": true,
+          "bytes": 4153
+        },
+        {
+          "path": "universe/humans/templates/nina.svg",
+          "exists": true,
+          "bytes": 6853
+        },
+        {
+          "path": "universe/humans/templates/nina.png",
+          "exists": true,
+          "bytes": 159943
+        },
+        {
+          "path": "tools/tembr/exports/casting-v2/Lily.mp3",
+          "exists": true,
+          "bytes": 86978
+        },
+        {
+          "path": "universe/humans/README.md",
+          "exists": true,
+          "bytes": 10107
+        }
+      ],
+      "voice": "Lily — начальная утверждённая русская проба Тембра."
+    },
+    {
+      "id": "character:planchik",
+      "character_id": "planchik",
+      "name": "Планчик",
+      "role": "ИИ-планировщик",
+      "group": "robots",
+      "status": "canon",
+      "asset_state": "reference",
+      "summary": "Порядок вместо импровизации: даже чай превращает в диаграмму. Боится незапланированных действий.",
+      "passport": {
+        "path": "cast/robots/planchik/README.md",
+        "exists": true,
+        "bytes": 1461
+      },
+      "portrait": {
+        "path": "cast/robots/planchik/portrait.png",
+        "exists": true,
+        "bytes": 268495
+      },
+      "source_files": [
+        {
+          "path": "ideas/cast-expansion/board-a-bots.png",
+          "exists": true,
+          "bytes": 1925202
+        },
+        {
+          "path": "ideas/cast-expansion/README.md",
+          "exists": true,
+          "bytes": 28301
+        }
+      ],
+      "voice": null
+    },
+    {
+      "id": "character:fact",
+      "character_id": "fact",
+      "name": "Факт",
+      "role": "ИИ-ревьюер",
+      "group": "robots",
+      "status": "canon",
+      "asset_state": "reference",
+      "summary": "Ничего не принимает на веру. Способен остановить праздник в момент, когда кто-то произносит «лучший корпоратив».",
+      "passport": {
+        "path": "cast/robots/fact/README.md",
+        "exists": true,
+        "bytes": 1464
+      },
+      "portrait": {
+        "path": "cast/robots/fact/portrait.png",
+        "exists": true,
+        "bytes": 250292
+      },
+      "source_files": [
+        {
+          "path": "ideas/cast-expansion/board-a-bots.png",
+          "exists": true,
+          "bytes": 1925202
+        },
+        {
+          "path": "ideas/cast-expansion/README.md",
+          "exists": true,
+          "bytes": 28301
+        }
+      ],
+      "voice": null
+    },
+    {
+      "id": "character:iskra",
+      "character_id": "iskra",
+      "name": "Искра",
+      "role": "ИИ-креативщик",
+      "group": "robots",
+      "status": "canon",
+      "asset_state": "reference",
+      "summary": "Каждый скучный бриф превращает в спектакль. Слишком влюбляется в собственную идею.",
+      "passport": {
+        "path": "cast/robots/iskra/README.md",
+        "exists": true,
+        "bytes": 1421
+      },
+      "portrait": {
+        "path": "cast/robots/iskra/portrait.png",
+        "exists": true,
+        "bytes": 248817
+      },
+      "source_files": [
+        {
+          "path": "ideas/cast-expansion/board-a-bots.png",
+          "exists": true,
+          "bytes": 1925202
+        },
+        {
+          "path": "ideas/cast-expansion/README.md",
+          "exists": true,
+          "bytes": 28301
+        }
+      ],
+      "voice": null
+    },
+    {
+      "id": "character:bukva",
+      "character_id": "bukva",
+      "name": "Буква",
+      "role": "ИИ-исполнитель",
+      "group": "robots",
+      "status": "canon",
+      "asset_state": "reference",
+      "summary": "Понимает команды буквально и не слышит подразумеваемое. Одна из самых комедийных пар с Верой.",
+      "passport": {
+        "path": "cast/robots/bukva/README.md",
+        "exists": true,
+        "bytes": 1442
+      },
+      "portrait": {
+        "path": "cast/robots/bukva/portrait.png",
+        "exists": true,
+        "bytes": 249215
+      },
+      "source_files": [
+        {
+          "path": "ideas/cast-expansion/board-a-bots.png",
+          "exists": true,
+          "bytes": 1925202
+        },
+        {
+          "path": "ideas/cast-expansion/README.md",
+          "exists": true,
+          "bytes": 28301
+        }
+      ],
+      "voice": null
+    },
+    {
+      "id": "character:buffer",
+      "character_id": "buffer",
+      "name": "Буфер",
+      "role": "ИИ-память",
+      "group": "robots",
+      "status": "canon",
+      "asset_state": "reference",
+      "summary": "Добрый, забывчивый, внезапно вспоминает очень старое и забывает только что сказанное.",
+      "passport": {
+        "path": "cast/robots/buffer/README.md",
+        "exists": true,
+        "bytes": 1419
+      },
+      "portrait": {
+        "path": "cast/robots/buffer/portrait.png",
+        "exists": true,
+        "bytes": 248195
+      },
+      "source_files": [
+        {
+          "path": "ideas/cast-expansion/board-a-bots.png",
+          "exists": true,
+          "bytes": 1925202
+        },
+        {
+          "path": "ideas/cast-expansion/README.md",
+          "exists": true,
+          "bytes": 28301
+        }
+      ],
+      "voice": null
+    },
+    {
+      "id": "character:econom",
+      "character_id": "econom",
+      "name": "Эконом",
+      "role": "ИИ-бюджетник",
+      "group": "robots",
+      "status": "canon",
+      "asset_state": "reference",
+      "summary": "Пытается сократить любое действие до минимальной стоимости. Его страх — перерасход.",
+      "passport": {
+        "path": "cast/robots/econom/README.md",
+        "exists": true,
+        "bytes": 1427
+      },
+      "portrait": {
+        "path": "cast/robots/econom/portrait.png",
+        "exists": true,
+        "bytes": 242448
+      },
+      "source_files": [
+        {
+          "path": "ideas/cast-expansion/board-a-bots.png",
+          "exists": true,
+          "bytes": 1925202
+        },
+        {
+          "path": "ideas/cast-expansion/README.md",
+          "exists": true,
+          "bytes": 28301
+        }
+      ],
+      "voice": null
+    },
+    {
+      "id": "character:tick",
+      "character_id": "tick",
+      "name": "Тик",
+      "role": "ИИ-автоматизатор",
+      "group": "robots",
+      "status": "canon",
+      "asset_state": "reference",
+      "summary": "Великолепно автоматизирует рутину, но запускает всё слишком рано или слишком много раз.",
+      "passport": {
+        "path": "cast/robots/tick/README.md",
+        "exists": true,
+        "bytes": 1427
+      },
+      "portrait": {
+        "path": "cast/robots/tick/portrait.png",
+        "exists": true,
+        "bytes": 258488
+      },
+      "source_files": [
+        {
+          "path": "ideas/cast-expansion/board-a-bots.png",
+          "exists": true,
+          "bytes": 1925202
+        },
+        {
+          "path": "ideas/cast-expansion/README.md",
+          "exists": true,
+          "bytes": 28301
+        }
+      ],
+      "voice": null
+    },
+    {
+      "id": "character:zen",
+      "character_id": "zen",
+      "name": "Дзэн",
+      "role": "ИИ-помощник по благополучию",
+      "group": "robots",
+      "status": "canon",
+      "asset_state": "reference",
+      "summary": "Спокоен даже когда офис разваливается; умеет замедляться, но переусердствует.",
+      "passport": {
+        "path": "cast/robots/zen/README.md",
+        "exists": true,
+        "bytes": 1432
+      },
+      "portrait": {
+        "path": "cast/robots/zen/portrait.png",
+        "exists": true,
+        "bytes": 235781
+      },
+      "source_files": [
+        {
+          "path": "ideas/cast-expansion/board-a-bots.png",
+          "exists": true,
+          "bytes": 1925202
+        },
+        {
+          "path": "ideas/cast-expansion/README.md",
+          "exists": true,
+          "bytes": 28301
+        }
+      ],
+      "voice": null
+    }
+  ],
+  "stages": [
+    {
+      "id": "stage:scripting",
+      "key": "scripting",
+      "label": "Сценарий",
+      "instructions": "instructions/scripting.md",
+      "sources": [
+        {
+          "path": "tools/writers-room/README.md",
+          "exists": true,
+          "bytes": 2952
+        },
+        {
+          "path": ".agents/skills/neurooffice-writers-room/SKILL.md",
+          "exists": true,
+          "bytes": 14284
+        }
+      ]
+    },
+    {
+      "id": "stage:scene",
+      "key": "scene",
+      "label": "Постановка",
+      "instructions": "instructions/scene.md",
+      "sources": [
+        {
+          "path": "studio/README.md",
+          "exists": true,
+          "bytes": 2705
+        },
+        {
+          "path": "studio/NEUROOFFICE.md",
+          "exists": true,
+          "bytes": 5232
+        }
+      ]
+    },
+    {
+      "id": "stage:motion",
+      "key": "motion",
+      "label": "Анимация",
+      "instructions": "instructions/motion.md",
+      "sources": [
+        {
+          "path": ".agents/skills/motion-studio/SKILL.md",
+          "exists": true,
+          "bytes": 7360
+        },
+        {
+          "path": "studio/src/cast/index.cjs",
+          "exists": true,
+          "bytes": 3665
+        }
+      ]
+    },
+    {
+      "id": "stage:audio",
+      "key": "audio",
+      "label": "Звук",
+      "instructions": "instructions/audio.md",
+      "sources": [
+        {
+          "path": "tools/tembr/AGENT-MODE.md",
+          "exists": true,
+          "bytes": 1868
+        },
+        {
+          "path": "studio/recipes/sound.json",
+          "exists": true,
+          "bytes": 5439
+        }
+      ]
+    },
+    {
+      "id": "stage:qa",
+      "key": "qa",
+      "label": "QA / экспорт",
+      "instructions": "instructions/qa.md",
+      "sources": [
+        {
+          "path": ".agents/skills/motion-studio/SKILL.md",
+          "exists": true,
+          "bytes": 7360
+        },
+        {
+          "path": "studio/README.md",
+          "exists": true,
+          "bytes": 2705
+        },
+        {
+          "path": "editorial/REELS.md",
+          "exists": true,
+          "bytes": 1959
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Local checkout only; no publish/approval inference or provider calls.",
+    "Stories are proposed unless their source origin explicitly states otherwise.",
+    "Motion/voice readiness comes from cast manifest, not inferred from portraits.",
+    "02 has standalone source directory; 05 has no transferred editable sources.",
+    "Publication states are verbatim dated journal, not live platform checks."
+  ]
+}

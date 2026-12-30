@@ -1,0 +1,3827 @@
+{
+  "schemaVersion": 1,
+  "group": "humans",
+  "fps": 30,
+  "characters": [
+    {
+      "id": "vera",
+      "name": "Вера",
+      "canonStatus": "canon",
+      "assetState": "animated",
+      "rig": {
+        "id": "motion-studio-trio-bust",
+        "version": "sha256:6e95389b95ecec9fb9376aad8f324fd50d55df2e9c0a5229f5c6450b049a75bc",
+        "source": "studio/src/cast/trio/vera.cjs",
+        "compatibility": "native bust, no leg rig"
+      },
+      "clips": [
+        {
+          "id": "vera.idle",
+          "action": "idle",
+          "label": "Ожидание",
+          "status": "ready",
+          "frames": 120,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "native bust controls",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/vera.idle.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "vera.greeting",
+          "action": "greeting",
+          "label": "Приветствие",
+          "status": "ready",
+          "frames": 48,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "native bust controls",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/vera.greeting.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "vera.think",
+          "action": "think",
+          "label": "Размышление",
+          "status": "ready",
+          "frames": 72,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "native bust controls",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/vera.think.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "vera.talk",
+          "action": "talk",
+          "label": "Речь (не липсинк)",
+          "status": "ready",
+          "frames": 60,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "native bust controls",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/vera.talk.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "vera.nod",
+          "action": "nod",
+          "label": "Кивок",
+          "status": "ready",
+          "frames": 36,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "native bust controls",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/vera.nod.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "vera.react",
+          "action": "react",
+          "label": "Реакция",
+          "status": "ready",
+          "frames": 42,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "native bust controls",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/vera.react.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "vera.work",
+          "action": "work",
+          "label": "Рабочая поза",
+          "status": "ready",
+          "frames": 90,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "native bust controls",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/vera.work.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "vera.celebrate",
+          "action": "celebrate",
+          "label": "Радость",
+          "status": "ready",
+          "frames": 54,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "native bust controls",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/vera.celebrate.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "vera.enter",
+          "action": "enter",
+          "label": "Вход карточкой",
+          "status": "ready",
+          "frames": 36,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "off-left",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "native bust controls",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/vera.enter.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "vera.exit",
+          "action": "exit",
+          "label": "Выход карточкой",
+          "status": "ready",
+          "frames": 36,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "off-right",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "native bust controls",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/vera.exit.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "vera.transition",
+          "action": "transition",
+          "label": "Возврат к нейтрали",
+          "status": "ready",
+          "frames": 24,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "provided fromPose",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "native bust controls",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/vera.transition.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "vera.directive",
+          "action": "directive",
+          "label": "Решительное указание",
+          "status": "ready",
+          "frames": 54,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "native bust controls",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/vera.directive.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 4,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "vera.wave",
+          "action": "wave",
+          "label": "Мах рукой: нужны плечо, локоть, кисть",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": false,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        },
+        {
+          "id": "vera.walk",
+          "action": "walk",
+          "label": "Ходьба: нет ног, таза и опоры",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": true,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        },
+        {
+          "id": "vera.sit",
+          "action": "sit",
+          "label": "Посадка: полноценные таз и ноги",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": false,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        },
+        {
+          "id": "vera.turn",
+          "action": "turn",
+          "label": "Разворот: нужен отдельный ракурс",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": false,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        }
+      ]
+    },
+    {
+      "id": "pasha",
+      "name": "Паша",
+      "canonStatus": "canon",
+      "assetState": "animated",
+      "rig": {
+        "id": "motion-studio-trio-bust",
+        "version": "sha256:eb7962faad7aca93617fbece9227aa2aa38521b6fbcdc0fad4467cf29b4fd053",
+        "source": "studio/src/cast/trio/pasha.cjs",
+        "compatibility": "native bust, no leg rig"
+      },
+      "clips": [
+        {
+          "id": "pasha.idle",
+          "action": "idle",
+          "label": "Ожидание",
+          "status": "ready",
+          "frames": 120,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "native bust controls",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/pasha.idle.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "pasha.greeting",
+          "action": "greeting",
+          "label": "Приветствие",
+          "status": "ready",
+          "frames": 48,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "native bust controls",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/pasha.greeting.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 4,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "pasha.think",
+          "action": "think",
+          "label": "Размышление",
+          "status": "ready",
+          "frames": 72,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "native bust controls",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/pasha.think.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "pasha.talk",
+          "action": "talk",
+          "label": "Речь (не липсинк)",
+          "status": "ready",
+          "frames": 60,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "native bust controls",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/pasha.talk.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "pasha.nod",
+          "action": "nod",
+          "label": "Кивок",
+          "status": "ready",
+          "frames": 36,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "native bust controls",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/pasha.nod.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "pasha.react",
+          "action": "react",
+          "label": "Реакция",
+          "status": "ready",
+          "frames": 42,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "native bust controls",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/pasha.react.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "pasha.work",
+          "action": "work",
+          "label": "Рабочая поза",
+          "status": "ready",
+          "frames": 90,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "native bust controls",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/pasha.work.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "pasha.celebrate",
+          "action": "celebrate",
+          "label": "Радость",
+          "status": "ready",
+          "frames": 54,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "native bust controls",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/pasha.celebrate.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "pasha.enter",
+          "action": "enter",
+          "label": "Вход карточкой",
+          "status": "ready",
+          "frames": 36,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "off-left",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "native bust controls",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/pasha.enter.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "pasha.exit",
+          "action": "exit",
+          "label": "Выход карточкой",
+          "status": "ready",
+          "frames": 36,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "off-right",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "native bust controls",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/pasha.exit.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "pasha.transition",
+          "action": "transition",
+          "label": "Возврат к нейтрали",
+          "status": "ready",
+          "frames": 24,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "provided fromPose",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "native bust controls",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/pasha.transition.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "pasha.pizza-lift",
+          "action": "pizza-lift",
+          "label": "Поднять пиццу",
+          "status": "ready",
+          "frames": 54,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "native bust controls",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/pasha.pizza-lift.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 4,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "pasha.wave",
+          "action": "wave",
+          "label": "Мах рукой: нужны плечо, локоть, кисть",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": false,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        },
+        {
+          "id": "pasha.walk",
+          "action": "walk",
+          "label": "Ходьба: нет ног, таза и опоры",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": true,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        },
+        {
+          "id": "pasha.sit",
+          "action": "sit",
+          "label": "Посадка: полноценные таз и ноги",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": false,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        },
+        {
+          "id": "pasha.turn",
+          "action": "turn",
+          "label": "Разворот: нужен отдельный ракурс",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": false,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        }
+      ]
+    },
+    {
+      "id": "liza",
+      "name": "Лиза",
+      "canonStatus": "canon",
+      "assetState": "static",
+      "rig": {
+        "id": "motion-studio-layered-portrait",
+        "version": "sha256:e0a9164ffd4f5901aeaad7eaee7960beba90aff44d20ecba0963ce30b7ffa3e9",
+        "source": "studio/src/cast/liza.cjs",
+        "compatibility": "prototype card + named face layers; no independent arms or phonemes"
+      },
+      "clips": [
+        {
+          "id": "liza.idle",
+          "action": "idle",
+          "label": "Ожидание",
+          "status": "prototype",
+          "frames": 120,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/liza.idle.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "liza.greeting",
+          "action": "greeting",
+          "label": "Приветствие",
+          "status": "prototype",
+          "frames": 48,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/liza.greeting.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "liza.think",
+          "action": "think",
+          "label": "Размышление",
+          "status": "prototype",
+          "frames": 72,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/liza.think.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "liza.talk",
+          "action": "talk",
+          "label": "Речь (не липсинк)",
+          "status": "prototype",
+          "frames": 60,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/liza.talk.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "liza.nod",
+          "action": "nod",
+          "label": "Кивок",
+          "status": "prototype",
+          "frames": 36,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/liza.nod.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "liza.react",
+          "action": "react",
+          "label": "Реакция",
+          "status": "prototype",
+          "frames": 42,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/liza.react.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "liza.work",
+          "action": "work",
+          "label": "Рабочая поза",
+          "status": "prototype",
+          "frames": 90,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/liza.work.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "liza.celebrate",
+          "action": "celebrate",
+          "label": "Радость",
+          "status": "prototype",
+          "frames": 54,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/liza.celebrate.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "liza.enter",
+          "action": "enter",
+          "label": "Вход карточкой",
+          "status": "prototype",
+          "frames": 36,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "off-left",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/liza.enter.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "liza.exit",
+          "action": "exit",
+          "label": "Выход карточкой",
+          "status": "prototype",
+          "frames": 36,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "off-right",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/liza.exit.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "liza.transition",
+          "action": "transition",
+          "label": "Возврат к нейтрали",
+          "status": "prototype",
+          "frames": 24,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "provided fromPose",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/liza.transition.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "liza.clipboard-cheer",
+          "action": "clipboard-cheer",
+          "label": "Похвала с блокнотом",
+          "status": "prototype",
+          "frames": 54,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/liza.clipboard-cheer.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 4,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "liza.wave",
+          "action": "wave",
+          "label": "Мах рукой: нужны плечо, локоть, кисть",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": false,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        },
+        {
+          "id": "liza.walk",
+          "action": "walk",
+          "label": "Ходьба: нет ног, таза и опоры",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": true,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        },
+        {
+          "id": "liza.sit",
+          "action": "sit",
+          "label": "Посадка: полноценные таз и ноги",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": false,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        },
+        {
+          "id": "liza.turn",
+          "action": "turn",
+          "label": "Разворот: нужен отдельный ракурс",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": false,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        }
+      ]
+    },
+    {
+      "id": "grisha",
+      "name": "Гриша",
+      "canonStatus": "canon",
+      "assetState": "static",
+      "rig": {
+        "id": "motion-studio-layered-portrait",
+        "version": "sha256:299e9141d25cd5488e12739738a1afb91d593af09b1aac26d38ff42db0e8d2ff",
+        "source": "studio/src/cast/grisha.cjs",
+        "compatibility": "prototype card + named face layers; no independent arms or phonemes"
+      },
+      "clips": [
+        {
+          "id": "grisha.idle",
+          "action": "idle",
+          "label": "Ожидание",
+          "status": "prototype",
+          "frames": 120,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/grisha.idle.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "grisha.greeting",
+          "action": "greeting",
+          "label": "Приветствие",
+          "status": "prototype",
+          "frames": 48,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/grisha.greeting.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "grisha.think",
+          "action": "think",
+          "label": "Размышление",
+          "status": "prototype",
+          "frames": 72,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/grisha.think.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "grisha.talk",
+          "action": "talk",
+          "label": "Речь (не липсинк)",
+          "status": "prototype",
+          "frames": 60,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/grisha.talk.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "grisha.nod",
+          "action": "nod",
+          "label": "Кивок",
+          "status": "prototype",
+          "frames": 36,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/grisha.nod.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "grisha.react",
+          "action": "react",
+          "label": "Реакция",
+          "status": "prototype",
+          "frames": 42,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/grisha.react.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "grisha.work",
+          "action": "work",
+          "label": "Рабочая поза",
+          "status": "prototype",
+          "frames": 90,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/grisha.work.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "grisha.celebrate",
+          "action": "celebrate",
+          "label": "Радость",
+          "status": "prototype",
+          "frames": 54,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/grisha.celebrate.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "grisha.enter",
+          "action": "enter",
+          "label": "Вход карточкой",
+          "status": "prototype",
+          "frames": 36,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "off-left",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/grisha.enter.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "grisha.exit",
+          "action": "exit",
+          "label": "Выход карточкой",
+          "status": "prototype",
+          "frames": 36,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "off-right",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/grisha.exit.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "grisha.transition",
+          "action": "transition",
+          "label": "Возврат к нейтрали",
+          "status": "prototype",
+          "frames": 24,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "provided fromPose",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/grisha.transition.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "grisha.lan-check",
+          "action": "lan-check",
+          "label": "Проверка кабеля",
+          "status": "prototype",
+          "frames": 54,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/grisha.lan-check.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 4,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "grisha.wave",
+          "action": "wave",
+          "label": "Мах рукой: нужны плечо, локоть, кисть",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": false,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        },
+        {
+          "id": "grisha.walk",
+          "action": "walk",
+          "label": "Ходьба: нет ног, таза и опоры",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": true,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        },
+        {
+          "id": "grisha.sit",
+          "action": "sit",
+          "label": "Посадка: полноценные таз и ноги",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": false,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        },
+        {
+          "id": "grisha.turn",
+          "action": "turn",
+          "label": "Разворот: нужен отдельный ракурс",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": false,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        }
+      ]
+    },
+    {
+      "id": "misha",
+      "name": "Миша",
+      "canonStatus": "canon",
+      "assetState": "static",
+      "rig": {
+        "id": "motion-studio-layered-portrait",
+        "version": "sha256:fd2fda12d094e64e6c50ebd1d2acd346e15ca8ac212b311eb3b99564292d85a7",
+        "source": "studio/src/cast/misha.cjs",
+        "compatibility": "prototype card + named face layers; no independent arms or phonemes"
+      },
+      "clips": [
+        {
+          "id": "misha.idle",
+          "action": "idle",
+          "label": "Ожидание",
+          "status": "prototype",
+          "frames": 120,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/misha.idle.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "misha.greeting",
+          "action": "greeting",
+          "label": "Приветствие",
+          "status": "prototype",
+          "frames": 48,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/misha.greeting.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "misha.think",
+          "action": "think",
+          "label": "Размышление",
+          "status": "prototype",
+          "frames": 72,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/misha.think.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "misha.talk",
+          "action": "talk",
+          "label": "Речь (не липсинк)",
+          "status": "prototype",
+          "frames": 60,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/misha.talk.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "misha.nod",
+          "action": "nod",
+          "label": "Кивок",
+          "status": "prototype",
+          "frames": 36,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/misha.nod.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "misha.react",
+          "action": "react",
+          "label": "Реакция",
+          "status": "prototype",
+          "frames": 42,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/misha.react.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "misha.work",
+          "action": "work",
+          "label": "Рабочая поза",
+          "status": "prototype",
+          "frames": 90,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/misha.work.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "misha.celebrate",
+          "action": "celebrate",
+          "label": "Радость",
+          "status": "prototype",
+          "frames": 54,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/misha.celebrate.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "misha.enter",
+          "action": "enter",
+          "label": "Вход карточкой",
+          "status": "prototype",
+          "frames": 36,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "off-left",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/misha.enter.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "misha.exit",
+          "action": "exit",
+          "label": "Выход карточкой",
+          "status": "prototype",
+          "frames": 36,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "off-right",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/misha.exit.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "misha.transition",
+          "action": "transition",
+          "label": "Возврат к нейтрали",
+          "status": "prototype",
+          "frames": 24,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "provided fromPose",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/misha.transition.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "misha.note-panic",
+          "action": "note-panic",
+          "label": "Суета со стикерами",
+          "status": "prototype",
+          "frames": 54,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/misha.note-panic.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 4,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "misha.wave",
+          "action": "wave",
+          "label": "Мах рукой: нужны плечо, локоть, кисть",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": false,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        },
+        {
+          "id": "misha.walk",
+          "action": "walk",
+          "label": "Ходьба: нет ног, таза и опоры",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": true,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        },
+        {
+          "id": "misha.sit",
+          "action": "sit",
+          "label": "Посадка: полноценные таз и ноги",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": false,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        },
+        {
+          "id": "misha.turn",
+          "action": "turn",
+          "label": "Разворот: нужен отдельный ракурс",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": false,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        }
+      ]
+    },
+    {
+      "id": "albina",
+      "name": "Альбина",
+      "canonStatus": "canon",
+      "assetState": "static",
+      "rig": {
+        "id": "motion-studio-layered-portrait",
+        "version": "sha256:a703b1a98261f5d6b88bccca84ce91e5878eb2b62426ed969ad5a96323ffe007",
+        "source": "studio/src/cast/albina.cjs",
+        "compatibility": "prototype card + named face layers; no independent arms or phonemes"
+      },
+      "clips": [
+        {
+          "id": "albina.idle",
+          "action": "idle",
+          "label": "Ожидание",
+          "status": "prototype",
+          "frames": 120,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/albina.idle.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "albina.greeting",
+          "action": "greeting",
+          "label": "Приветствие",
+          "status": "prototype",
+          "frames": 48,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/albina.greeting.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "albina.think",
+          "action": "think",
+          "label": "Размышление",
+          "status": "prototype",
+          "frames": 72,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/albina.think.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "albina.talk",
+          "action": "talk",
+          "label": "Речь (не липсинк)",
+          "status": "prototype",
+          "frames": 60,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/albina.talk.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "albina.nod",
+          "action": "nod",
+          "label": "Кивок",
+          "status": "prototype",
+          "frames": 36,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/albina.nod.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "albina.react",
+          "action": "react",
+          "label": "Реакция",
+          "status": "prototype",
+          "frames": 42,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/albina.react.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "albina.work",
+          "action": "work",
+          "label": "Рабочая поза",
+          "status": "prototype",
+          "frames": 90,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/albina.work.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "albina.celebrate",
+          "action": "celebrate",
+          "label": "Радость",
+          "status": "prototype",
+          "frames": 54,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/albina.celebrate.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "albina.enter",
+          "action": "enter",
+          "label": "Вход карточкой",
+          "status": "prototype",
+          "frames": 36,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "off-left",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/albina.enter.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "albina.exit",
+          "action": "exit",
+          "label": "Выход карточкой",
+          "status": "prototype",
+          "frames": 36,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "off-right",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/albina.exit.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "albina.transition",
+          "action": "transition",
+          "label": "Возврат к нейтрали",
+          "status": "prototype",
+          "frames": 24,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "provided fromPose",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/albina.transition.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "albina.receipt-check",
+          "action": "receipt-check",
+          "label": "Проверка расчёта",
+          "status": "prototype",
+          "frames": 54,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/albina.receipt-check.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 4,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "albina.wave",
+          "action": "wave",
+          "label": "Мах рукой: нужны плечо, локоть, кисть",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": false,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        },
+        {
+          "id": "albina.walk",
+          "action": "walk",
+          "label": "Ходьба: нет ног, таза и опоры",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": true,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        },
+        {
+          "id": "albina.sit",
+          "action": "sit",
+          "label": "Посадка: полноценные таз и ноги",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": false,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        },
+        {
+          "id": "albina.turn",
+          "action": "turn",
+          "label": "Разворот: нужен отдельный ракурс",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": false,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        }
+      ]
+    },
+    {
+      "id": "artem",
+      "name": "Артём",
+      "canonStatus": "canon",
+      "assetState": "static",
+      "rig": {
+        "id": "motion-studio-layered-portrait",
+        "version": "sha256:075d7970fbd7aced8c27b8bf2341784cf09bf7f0d59bf8360386e9fe1b3351d3",
+        "source": "studio/src/cast/artem.cjs",
+        "compatibility": "prototype card + named face layers; no independent arms or phonemes"
+      },
+      "clips": [
+        {
+          "id": "artem.idle",
+          "action": "idle",
+          "label": "Ожидание",
+          "status": "prototype",
+          "frames": 120,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/artem.idle.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "artem.greeting",
+          "action": "greeting",
+          "label": "Приветствие",
+          "status": "prototype",
+          "frames": 48,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/artem.greeting.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "artem.think",
+          "action": "think",
+          "label": "Размышление",
+          "status": "prototype",
+          "frames": 72,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/artem.think.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "artem.talk",
+          "action": "talk",
+          "label": "Речь (не липсинк)",
+          "status": "prototype",
+          "frames": 60,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/artem.talk.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "artem.nod",
+          "action": "nod",
+          "label": "Кивок",
+          "status": "prototype",
+          "frames": 36,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/artem.nod.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "artem.react",
+          "action": "react",
+          "label": "Реакция",
+          "status": "prototype",
+          "frames": 42,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/artem.react.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "artem.work",
+          "action": "work",
+          "label": "Рабочая поза",
+          "status": "prototype",
+          "frames": 90,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/artem.work.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "artem.celebrate",
+          "action": "celebrate",
+          "label": "Радость",
+          "status": "prototype",
+          "frames": 54,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/artem.celebrate.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "artem.enter",
+          "action": "enter",
+          "label": "Вход карточкой",
+          "status": "prototype",
+          "frames": 36,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "off-left",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/artem.enter.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "artem.exit",
+          "action": "exit",
+          "label": "Выход карточкой",
+          "status": "prototype",
+          "frames": 36,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "off-right",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/artem.exit.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "artem.transition",
+          "action": "transition",
+          "label": "Возврат к нейтрали",
+          "status": "prototype",
+          "frames": 24,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "provided fromPose",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/artem.transition.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "artem.tablet-review",
+          "action": "tablet-review",
+          "label": "Оценка макета",
+          "status": "prototype",
+          "frames": 54,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/artem.tablet-review.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 4,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "artem.wave",
+          "action": "wave",
+          "label": "Мах рукой: нужны плечо, локоть, кисть",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": false,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        },
+        {
+          "id": "artem.walk",
+          "action": "walk",
+          "label": "Ходьба: нет ног, таза и опоры",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": true,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        },
+        {
+          "id": "artem.sit",
+          "action": "sit",
+          "label": "Посадка: полноценные таз и ноги",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": false,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        },
+        {
+          "id": "artem.turn",
+          "action": "turn",
+          "label": "Разворот: нужен отдельный ракурс",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": false,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        }
+      ]
+    },
+    {
+      "id": "kira",
+      "name": "Кира",
+      "canonStatus": "canon",
+      "assetState": "static",
+      "rig": {
+        "id": "motion-studio-layered-portrait",
+        "version": "sha256:e9ebad61dc575a3fa5396133e4bfbfeb914fb8ea18feb05dcb6fec293ccd1013",
+        "source": "studio/src/cast/kira.cjs",
+        "compatibility": "prototype card + named face layers; no independent arms or phonemes"
+      },
+      "clips": [
+        {
+          "id": "kira.idle",
+          "action": "idle",
+          "label": "Ожидание",
+          "status": "prototype",
+          "frames": 120,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/kira.idle.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "kira.greeting",
+          "action": "greeting",
+          "label": "Приветствие",
+          "status": "prototype",
+          "frames": 48,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/kira.greeting.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "kira.think",
+          "action": "think",
+          "label": "Размышление",
+          "status": "prototype",
+          "frames": 72,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/kira.think.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "kira.talk",
+          "action": "talk",
+          "label": "Речь (не липсинк)",
+          "status": "prototype",
+          "frames": 60,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/kira.talk.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "kira.nod",
+          "action": "nod",
+          "label": "Кивок",
+          "status": "prototype",
+          "frames": 36,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/kira.nod.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "kira.react",
+          "action": "react",
+          "label": "Реакция",
+          "status": "prototype",
+          "frames": 42,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/kira.react.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "kira.work",
+          "action": "work",
+          "label": "Рабочая поза",
+          "status": "prototype",
+          "frames": 90,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/kira.work.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "kira.celebrate",
+          "action": "celebrate",
+          "label": "Радость",
+          "status": "prototype",
+          "frames": 54,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/kira.celebrate.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "kira.enter",
+          "action": "enter",
+          "label": "Вход карточкой",
+          "status": "prototype",
+          "frames": 36,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "off-left",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/kira.enter.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "kira.exit",
+          "action": "exit",
+          "label": "Выход карточкой",
+          "status": "prototype",
+          "frames": 36,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "off-right",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/kira.exit.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "kira.transition",
+          "action": "transition",
+          "label": "Возврат к нейтрали",
+          "status": "prototype",
+          "frames": 24,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "provided fromPose",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/kira.transition.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "kira.phone-pitch",
+          "action": "phone-pitch",
+          "label": "Уверенная реплика",
+          "status": "prototype",
+          "frames": 54,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/kira.phone-pitch.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 4,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "kira.wave",
+          "action": "wave",
+          "label": "Мах рукой: нужны плечо, локоть, кисть",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": false,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        },
+        {
+          "id": "kira.walk",
+          "action": "walk",
+          "label": "Ходьба: нет ног, таза и опоры",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": true,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        },
+        {
+          "id": "kira.sit",
+          "action": "sit",
+          "label": "Посадка: полноценные таз и ноги",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": false,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        },
+        {
+          "id": "kira.turn",
+          "action": "turn",
+          "label": "Разворот: нужен отдельный ракурс",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": false,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        }
+      ]
+    },
+    {
+      "id": "semyon",
+      "name": "Семён",
+      "canonStatus": "canon",
+      "assetState": "static",
+      "rig": {
+        "id": "motion-studio-layered-portrait",
+        "version": "sha256:3b12949db53a578d0726bff9d44a0a5fda45c8d90f5546b2143f01dc18398a8b",
+        "source": "studio/src/cast/semyon.cjs",
+        "compatibility": "prototype card + named face layers; no independent arms or phonemes"
+      },
+      "clips": [
+        {
+          "id": "semyon.idle",
+          "action": "idle",
+          "label": "Ожидание",
+          "status": "prototype",
+          "frames": 120,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/semyon.idle.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "semyon.greeting",
+          "action": "greeting",
+          "label": "Приветствие",
+          "status": "prototype",
+          "frames": 48,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/semyon.greeting.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "semyon.think",
+          "action": "think",
+          "label": "Размышление",
+          "status": "prototype",
+          "frames": 72,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/semyon.think.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "semyon.talk",
+          "action": "talk",
+          "label": "Речь (не липсинк)",
+          "status": "prototype",
+          "frames": 60,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/semyon.talk.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "semyon.nod",
+          "action": "nod",
+          "label": "Кивок",
+          "status": "prototype",
+          "frames": 36,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/semyon.nod.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "semyon.react",
+          "action": "react",
+          "label": "Реакция",
+          "status": "prototype",
+          "frames": 42,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/semyon.react.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "semyon.work",
+          "action": "work",
+          "label": "Рабочая поза",
+          "status": "prototype",
+          "frames": 90,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/semyon.work.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "semyon.celebrate",
+          "action": "celebrate",
+          "label": "Радость",
+          "status": "prototype",
+          "frames": 54,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/semyon.celebrate.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "semyon.enter",
+          "action": "enter",
+          "label": "Вход карточкой",
+          "status": "prototype",
+          "frames": 36,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "off-left",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/semyon.enter.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "semyon.exit",
+          "action": "exit",
+          "label": "Выход карточкой",
+          "status": "prototype",
+          "frames": 36,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "off-right",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/semyon.exit.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "semyon.transition",
+          "action": "transition",
+          "label": "Возврат к нейтрали",
+          "status": "prototype",
+          "frames": 24,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "provided fromPose",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/semyon.transition.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "semyon.bug-found",
+          "action": "bug-found",
+          "label": "Нашёл баг",
+          "status": "prototype",
+          "frames": 54,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/semyon.bug-found.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 4,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "semyon.wave",
+          "action": "wave",
+          "label": "Мах рукой: нужны плечо, локоть, кисть",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": false,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        },
+        {
+          "id": "semyon.walk",
+          "action": "walk",
+          "label": "Ходьба: нет ног, таза и опоры",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": true,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        },
+        {
+          "id": "semyon.sit",
+          "action": "sit",
+          "label": "Посадка: полноценные таз и ноги",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": false,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        },
+        {
+          "id": "semyon.turn",
+          "action": "turn",
+          "label": "Разворот: нужен отдельный ракурс",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": false,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        }
+      ]
+    },
+    {
+      "id": "nina",
+      "name": "Нина",
+      "canonStatus": "canon",
+      "assetState": "static",
+      "rig": {
+        "id": "motion-studio-layered-portrait",
+        "version": "sha256:12f5db0b82d397ce43e4857061fe820bc13941132476d146e2c32d2e1bf49c14",
+        "source": "studio/src/cast/nina.cjs",
+        "compatibility": "prototype card + named face layers; no independent arms or phonemes"
+      },
+      "clips": [
+        {
+          "id": "nina.idle",
+          "action": "idle",
+          "label": "Ожидание",
+          "status": "prototype",
+          "frames": 120,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/nina.idle.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "nina.greeting",
+          "action": "greeting",
+          "label": "Приветствие",
+          "status": "prototype",
+          "frames": 48,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/nina.greeting.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "nina.think",
+          "action": "think",
+          "label": "Размышление",
+          "status": "prototype",
+          "frames": 72,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/nina.think.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "nina.talk",
+          "action": "talk",
+          "label": "Речь (не липсинк)",
+          "status": "prototype",
+          "frames": 60,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/nina.talk.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "nina.nod",
+          "action": "nod",
+          "label": "Кивок",
+          "status": "prototype",
+          "frames": 36,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/nina.nod.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "nina.react",
+          "action": "react",
+          "label": "Реакция",
+          "status": "prototype",
+          "frames": 42,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/nina.react.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "nina.work",
+          "action": "work",
+          "label": "Рабочая поза",
+          "status": "prototype",
+          "frames": 90,
+          "fps": 30,
+          "loop": true,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 8,
+            "outFrames": 8
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/nina.work.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": true
+          }
+        },
+        {
+          "id": "nina.celebrate",
+          "action": "celebrate",
+          "label": "Радость",
+          "status": "prototype",
+          "frames": 54,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/nina.celebrate.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 5,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "nina.enter",
+          "action": "enter",
+          "label": "Вход карточкой",
+          "status": "prototype",
+          "frames": 36,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "off-left",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/nina.enter.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "nina.exit",
+          "action": "exit",
+          "label": "Выход карточкой",
+          "status": "prototype",
+          "frames": 36,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "off-right",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/nina.exit.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "nina.transition",
+          "action": "transition",
+          "label": "Возврат к нейтрали",
+          "status": "prototype",
+          "frames": 24,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "provided fromPose",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/nina.transition.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 6,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "nina.mug-pause",
+          "action": "mug-pause",
+          "label": "Пауза с кружкой",
+          "status": "prototype",
+          "frames": 54,
+          "fps": 30,
+          "loop": false,
+          "startPosture": "neutral",
+          "endPosture": "neutral",
+          "blend": {
+            "inFrames": 4,
+            "outFrames": 4
+          },
+          "compatibility": "portrait head/eye/mouth and root card transforms only",
+          "module": "human-motions.cjs",
+          "export": "draw",
+          "preview": "preview/nina.mug-pause.png",
+          "qa": {
+            "nativeCanvas": true,
+            "sampledFrames": 6,
+            "distinctFrames": 4,
+            "loopParameterMatch": null
+          }
+        },
+        {
+          "id": "nina.wave",
+          "action": "wave",
+          "label": "Мах рукой: нужны плечо, локоть, кисть",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": false,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        },
+        {
+          "id": "nina.walk",
+          "action": "walk",
+          "label": "Ходьба: нет ног, таза и опоры",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": true,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        },
+        {
+          "id": "nina.sit",
+          "action": "sit",
+          "label": "Посадка: полноценные таз и ноги",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": false,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        },
+        {
+          "id": "nina.turn",
+          "action": "turn",
+          "label": "Разворот: нужен отдельный ракурс",
+          "status": "proposed",
+          "frames": null,
+          "fps": 30,
+          "loop": false,
+          "startPosture": null,
+          "endPosture": null,
+          "blend": null,
+          "compatibility": "requires new rig; not rendered",
+          "module": null,
+          "export": null,
+          "preview": null,
+          "qa": null
+        }
+      ]
+    }
+  ]
+}
