@@ -1,6 +1,20 @@
 {
   "samples": [
     {
+      "id": "office-vera",
+      "name": "Вера · Нейроофис",
+      "description": "Руководитель. Жест, кивок, удивление и речь из записи.",
+      "file": "/library/office-vera.json",
+      "preview": "/library/office-vera-preview.png"
+    },
+    {
+      "id": "office-chatik",
+      "name": "Чатик · Нейроофис",
+      "description": "Мятный ассистент. Взмах, кивок, удивление и речь из записи.",
+      "file": "/library/office-chatik.json",
+      "preview": "/library/office-chatik-preview.png"
+    },
+    {
       "id": "thinking",
       "name": "Чатик думает",
       "description": "Наклон головы, взгляд вверх, рука у подбородка и живые точки мысли.",
@@ -47,6 +61,39 @@
       "file": "/library/speaking.json",
       "kind": "speaking",
       "preview": "/library/speaking-preview.png"
+    },
+    {
+      "id": "vera-v1-gesture-nod",
+      "character": "vera",
+      "version": 1,
+      "kind": "gesture",
+      "action": "nod",
+      "name": "Вера · Кивок",
+      "description": "Два кивка с возвратом в исходную позу",
+      "points": [
+        [
+          0,
+          "Покой"
+        ],
+        [
+          46,
+          "Первый кивок"
+        ],
+        [
+          104,
+          "Второй кивок"
+        ],
+        [
+          179,
+          "Возврат"
+        ]
+      ],
+      "compatibility": "Vera v1, 724×724, SVG Lottie light, без звука, без TGS",
+      "file": "/library/vera-v1-gesture-nod.json",
+      "preview": "/library/vera-v1-gesture-nod-preview.png",
+      "fps": 60,
+      "frames": 180,
+      "duration": 3
     }
   ]
 }

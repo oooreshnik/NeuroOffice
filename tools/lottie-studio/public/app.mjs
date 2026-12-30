@@ -36,7 +36,7 @@ function propAt(k){if(!k||k.a!==1||!Array.isArray(k.k))return k?.k;const t=frame
 function setProp(prop,v){if(prop.a===1&&Array.isArray(prop.k)){const t=Math.round(frame+animation.ip);let kf=prop.k.find(x=>x.t===t);if(!kf){const existing=prop.k.filter(x=>x.t<t).at(-1);kf={t,s:clone(Array.isArray(v)?v:[v]),...(existing?.o?{o:clone(existing.o)}:{o:{x:.33,y:.33}}),...(existing?.i?{i:clone(existing.i)}:{i:{x:.67,y:.67}})};prop.k.push(kf);prop.k.sort((a,b)=>a.t-b.t);}else kf.s=clone(Array.isArray(v)?v:[v]);}else{prop.a=0;prop.k=v;}}
 function addKey(prop){const v=propAt(prop);if(v===undefined)return;const t=Math.round(frame+animation.ip);if(prop.a!==1){const arr=Array.isArray(v)?v:[v];prop.a=1;prop.k=[{t:Math.round(animation.ip),s:clone(arr),o:{x:.33,y:.33},i:{x:.67,y:.67}}];if(t!==Math.round(animation.ip))prop.k.push({t,s:clone(arr),o:{x:.33,y:.33},i:{x:.67,y:.67}});}else setProp(prop,v);}
 function inspectorRow(label,content){const row=el('div','property-row');row.append(el('label','property-label',label),content);ui.inspector.append(row);}
-function renderInspector(){if(!ui.inspector)return;ui.inspector.replaceChildren();const l=animation.layers[selected];if(!l){ui.inspector.append(el('p','muted','Выберите слой.'));return;}const nm=el('input');nm.type='text';nm.value=layerLabel(l,selected);nm.maxLength=100;nm.addEventListener('change',()=>change(()=>l.nm=nm.value));inspectorRow('Название',nm);
+function renderInspector(){if(!ui.inspector)return;ui.inspector.replaceChildren();const l=animation.layers[selected];if(!l){ui.inspector.append(el('p','muted','Выберите слой.'));return;}const nm=el('input');nm.type='text';nm.value=layerLabel(l,selected);nm.maxLength=100;nm.addEventListener('change',()=>change(()=>l.nm=nm.value));inspectorRow('Название',nm);castControls(l);
  for(const [key,label,dimension,min,max] of [['p','Позиция',2,-100000,100000],['a','Якорь',2,-100000,100000],['s','Масштаб',2,-10000,10000],['r','Поворот',1,-100000,100000],['o','Прозрачность',1,0,100]]){const prop=l.ks?.[key];if(!prop||prop.s||prop.k==null)continue;const val=propAt(prop);if(val==null)continue;const box=el('div','property-inputs');for(let i=0;i<dimension;i++){const field=el('input');field.type='number';field.min=min;field.max=max;field.step='0.1';field.value=Number((Array.isArray(val)?val[i]:val)??0);field.setAttribute('aria-label',label+(dimension>1?' '+['X','Y'][i]:''));field.addEventListener('change',()=>{const n=Number(field.value);if(!number(n,min,max))return status('Число вне допустимого диапазона.',true);change(()=>{let next=Array.isArray(val)?clone(val):val;if(Array.isArray(next))next[i]=n;else next=n;setProp(prop,next);});});box.append(field);}const keyButton=btn('keyframe',prop.a===1?'◆':'◇',()=>change(()=>addKey(prop)));keyButton.title='Ключевой кадр на текущем кадре';box.append(keyButton);inspectorRow(label,box);}
  const fill=findFill(l.shapes);if(fill?.c&&Array.isArray(propAt(fill.c))){const value=propAt(fill.c), input=el('input');input.type='color';input.value='#'+value.slice(0,3).map(n=>Math.max(0,Math.min(255,Math.round(n*255))).toString(16).padStart(2,'0')).join('');input.addEventListener('change',()=>change(()=>setProp(fill.c,[...input.value.slice(1).match(/../g).map(x=>parseInt(x,16)/255),value[3]??1])));inspectorRow('Заливка',input);}
  for(const [key,label] of [['ip','Начало слоя'],['op','Конец слоя']]){const field=el('input');field.type='number';field.step='1';field.value=l[key]??animation[key];field.addEventListener('change',()=>change(()=>{const n=Number(field.value);if(!number(n,animation.ip,animation.op)||key==='op'&&n<=(l.ip??animation.ip)||key==='ip'&&n>=(l.op??animation.op))throw Error('Недопустимый диапазон слоя.');l[key]=n;}));inspectorRow(label,field);}
@@ -49,7 +49,7 @@ async function request(path,opts={}){const res=await fetch(path,{...opts,headers
 function canLeave(){return !dirty||confirm('Несохранённые изменения будут потеряны. Продолжить?');}
 function load(a,n,p=null){validate(a);animation=clone(a);name=n||a.nm||'Без названия';project=p;selected=a.layers.length?0:-1;frame=0;dirty=!p;history=[];future=[];noticedExternalRevision=null;renderAll();status(p?'Проект загружен.':'Анимация загружена. Сохраните как проект.');}
 async function refreshProjects(silent=false){try{const d=await request('/api/projects');projectRows=d.projects||[];const listKey=JSON.stringify([project?.id,projectRows.map(p=>[p.id,p.name,p.revision,p.updatedAt])]);if(ui.projectList&&listKey!==projectListKey){projectListKey=listKey;ui.projectList.replaceChildren();for(const p of projectRows){const b=btn('project-item'+(project?.id===p.id?' active':''),p.name||'Без названия',async()=>{if(loading||!canLeave())return;busy(true);try{const r=await request('/api/projects/'+encodeURIComponent(p.id));load(r.animation,r.name,r);await refreshProjects();}catch(e){status(e.message,true);}finally{busy(false);}});ui.projectList.append(b);}if(!projectRows.length)ui.projectList.append(el('p','muted','Нет сохранённых проектов.'));}return projectRows;}catch(e){if(!silent)status('Проекты недоступны: '+e.message,true);}}
-async function library(){try{const d=await request('/library/index.json'), items=Array.isArray(d)?d:(d.samples||d.library||d.items||d.animations||[]);if(!ui.libraryList)return;ui.libraryList.replaceChildren();for(const a of items){const p=a.file||a.path||(''+a.id+'.json');const path=p.startsWith('/library/')?p:'/library/'+p;if(!/^\/library\/[a-zA-Z0-9_.-]+\.json$/.test(path))continue;const b=btn('library-item',a.name||a.id,async()=>{if(loading||!canLeave())return;busy(true);try{load(await request(path),a.name||a.id);}catch(e){status(e.message,true);}finally{busy(false);}});if(a.description)b.title=a.description;if(['thinking','ready','success','loading','superhero','speaking'].includes(a.id)){const img=el('img','library-thumb');img.src='/library/'+a.id+'-preview.png';img.alt='';img.loading='lazy';img.addEventListener('error',()=>img.remove());b.prepend(img);}ui.libraryList.append(b);}}catch(e){status('Библиотека недоступна: '+e.message,true);}}
+async function library(){try{const d=await request('/library/index.json'), items=Array.isArray(d)?d:(d.samples||d.library||d.items||d.animations||[]);if(!ui.libraryList)return;ui.libraryList.replaceChildren();for(const a of items){const p=a.file||a.path||(''+a.id+'.json');const path=p.startsWith('/library/')?p:'/library/'+p;if(!/^\/library\/[a-zA-Z0-9_.-]+\.json$/.test(path))continue;const b=btn('library-item',a.name||a.id,async()=>{if(loading||!canLeave())return;busy(true);try{load(await request(path),a.name||a.id);}catch(e){status(e.message,true);}finally{busy(false);}});if(a.description)b.title=a.description;if(/^[a-z0-9-]+$/.test(a.id)&&a.preview==='/library/'+a.id+'-preview.png'){const img=el('img','library-thumb');img.src='/library/'+a.id+'-preview.png';img.alt='';img.loading='lazy';img.addEventListener('error',()=>img.remove());b.prepend(img);}ui.libraryList.append(b);}}catch(e){status('Библиотека недоступна: '+e.message,true);}}
 function titleValue(){return ui.projectTitle&&'value'in ui.projectTitle?ui.projectTitle.value.trim():name;}
 async function save(){if(!animation||loading)return false;busy(true);try{const n=titleValue()||name||'Без названия';const r=await request(project?'/api/projects/'+encodeURIComponent(project.id):'/api/projects',{method:project?'PUT':'POST',body:JSON.stringify({name:n,animation,...(project?{revision:project.revision}:{})})});project=r;name=r.name||n;dirty=false;await refreshProjects();status('Сохранено · версия '+r.revision);return true;}catch(e){status('Сохранение не выполнено: '+e.message,true);return false;}finally{busy(false);}}
 function download(blob,filename){const url=URL.createObjectURL(blob), a=el('a');a.href=url;a.download=filename;a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);}
@@ -62,7 +62,67 @@ bind('projectTitle','change',()=>{const n=titleValue();if(n&&n!==name)change(()=
 bind('saveProject','click',save);bind('exportProject','click',exportProject);
 bind('undo','click',()=>{if(history.length){future.push(snapshot());restore(history.pop());status('Изменение отменено.');}});
 bind('redo','click',()=>{if(future.length){history.push(snapshot());restore(future.pop());status('Изменение возвращено.');}});
-bind('addLayer','click',()=>change(()=>{animation.layers.unshift(shapeLayer(ui.addLayerType?.value));selected=0;}));
+import {perform,volume} from './perform.mjs'
+bind('addLayer','click',async()=>{
+ const id=ui.addLayerType?.value
+ if(!['vera','chatik'].includes(id))return change(()=>{animation.layers.unshift(shapeLayer(id));selected=0})
+ const target=animation
+ try{
+   const base=await request('/library/office-'+id+'.json')
+   if(target!==animation||!target)return
+   change(()=>{
+     const layer=structuredClone(base.layers[0])
+     layer.ind=1+Math.max(0,...animation.layers.map(l=>l.ind||0))
+     layer.ip=animation.ip;layer.op=animation.op
+     const size=Math.min(animation.w*.49,animation.h*.85)
+     layer.ks.s.k=[size*100/724,size*100/724]
+     layer.ks.p.k=[animation.w*(id==='vera'?.26:.74),animation.h/2]
+     const previous=animation.layers[0]
+     // Auto-layout only an untouched single-character portrait. Leave staged layers alone.
+     if(animation.layers.length===1&&animation.w===724&&animation.h===724&&
+       previous.mn==='neurooffice.'+(id==='vera'?'chatik':'vera')&&
+       JSON.stringify(previous.ks)===JSON.stringify(base.layers[0].ks)){
+       previous.ks.p.k=[animation.w*(id==='vera'?.74:.26),animation.h/2]
+       previous.ks.s.k=[size*100/724,size*100/724]
+     }
+     perform(layer,id,{fps:animation.fr,first:layer.ip,last:layer.op})
+     animation.layers.unshift(layer);selected=0
+   })
+ }catch(e){status(e.message,true)}
+})
+function castControls(layer){
+ const id=layer.mn==='neurooffice.vera'?'vera':layer.mn==='neurooffice.chatik'?'chatik':null
+ if(!id)return
+ const action=el('select');action.id='castAction'
+ for(const [k,v] of [['gesture',id==='vera'?'Указать':'Взмах'],['nod','Кивок'],['surprise','Удивление']])action.add(new Option(v,k))
+ action.value=layer.studioAction||'gesture'
+ const apply=voice=>change(()=>{
+   layer.studioAction=action.value
+   perform(layer,id,{first:layer.ip,last:layer.op,fps:animation.fr,action:action.value,voice})
+   if(voice)status('Артикуляция записана в ключи. Для звука подключите микс в режиме «Кино».')
+ })
+ const input=el('input');input.type='file';input.accept='audio/*';input.hidden=true;input.id='castVoice'
+ input.onchange=async()=>{
+   const f=input.files[0];if(!f)return
+   input.value=''
+   const offset=(frame+animation.ip-layer.ip)/animation.fr
+   if(offset<0||frame+animation.ip>=layer.op)return status('Поставьте курсор внутри слоя героя.',true)
+   if(f.size>64*1024*1024)return status('Файл больше 64 МБ.',true)
+   const ac=new AudioContext({sampleRate:48000})
+   try{
+     const data=await ac.decodeAudioData(await f.arrayBuffer())
+     if(animation.layers[selected]!==layer)return
+     apply(volume(data,-offset))
+   }catch(e){status(e.message,true)}finally{ac.close()}
+ }
+ inspectorRow('Игра',action)
+ const row=el('div','cast-actions')
+ const use=btn('','Применить',()=>apply(null))
+ const speech=btn('','Речь из файла',()=>input.click())
+ use.title='Заменить жест и сбросить речь у этого героя'
+ speech.title='Выбранный жест и огибающая чистой реплики с текущего кадра. Заменяет прежнюю речь слоя.'
+ row.append(use,speech,input);ui.inspector.append(row)
+}
 bind('deleteLayer','click',()=>change(()=>{const target=animation.layers[selected];if(animation.layers.some(l=>l.parent===target.ind))throw Error('Сначала отвяжите дочерние слои в JSON.');animation.layers.splice(selected,1);selected=Math.min(selected,animation.layers.length-1);}));
 bind('duplicateLayer','click',()=>change(()=>{const l=clone(animation.layers[selected]);l.ind=Math.max(0,...animation.layers.map(x=>Number(x.ind)||0))+1;l.nm=layerLabel(l,selected)+' — копия';animation.layers.splice(selected,0,l);}));
 function move(delta){change(()=>{const n=selected+delta;if(n<0||n>=animation.layers.length)return;[animation.layers[selected],animation.layers[n]]=[animation.layers[n],animation.layers[selected]];selected=n;});}
@@ -182,3 +242,26 @@ function installBuilder(){
  }else if(location.hash==='#chatik')q('composeOpen').click()
 }
 installBuilder()
+const clipLink=/^#clip=([a-z0-9-]+)$/.exec(location.hash)
+if(clipLink)request('/library/index.json').then(async index=>{
+ const row=index.samples.find(x=>x.id===clipLink[1])
+ if(!row)throw Error('Клип отсутствует в каталоге')
+ const clip=await request('/library/'+row.id+'.json')
+ if(!animation&&!dirty)load(clip,row.name+' · копия')
+}).catch(e=>status(e.message,true))
+const fromCenter=/^#cast=(vera|chatik)\.(gesture|nod|surprise)$/.exec(location.hash)
+if(fromCenter){
+ const [,id,action]=fromCenter
+ request('/library/office-'+id+'.json').then(a=>{
+   if(animation||dirty)return
+   perform(a.layers[0],id,{fps:a.fr,first:a.ip,last:a.op,action})
+   a.layers[0].studioAction=action
+   load(a,a.nm+' · копия')
+ }).catch(e=>status(e.message,true))
+}
+import {openCinema} from './cinema.mjs'
+document.getElementById('openCinema').addEventListener('click',()=>{
+ if(!animation){status('Сначала откройте проект или анимацию из библиотеки.',true);return}
+ setFrame(frame)
+ openCinema(animation,name,frame,download)
+})

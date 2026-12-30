@@ -1,6 +1,6 @@
 ---
 name: motion-studio
-description: Create, revise, render and review short animated videos in the local Motion Studio project on this PC. Use for the user's cartoon shorts, motion design, explainers, mixed 2D and Forma 3D shots, and editing their project timelines. Use another workflow when a different video editor is explicitly requested.
+description: Исторические серии Motion Studio и явно запрошенный резерв. Новые серии NeuroOffice по умолчанию идут через Lottie Studio.
 ---
 
 # Motion Studio

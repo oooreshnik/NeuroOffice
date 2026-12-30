@@ -1,0 +1,27 @@
+{
+  "character": "vera",
+  "version": 1,
+  "kind": "gesture",
+  "action": "nod",
+  "name": "Вера · Кивок",
+  "description": "Два кивка с возвратом в исходную позу",
+  "points": [
+    [
+      0,
+      "Покой"
+    ],
+    [
+      46,
+      "Первый кивок"
+    ],
+    [
+      104,
+      "Второй кивок"
+    ],
+    [
+      179,
+      "Возврат"
+    ]
+  ],
+  "compatibility": "Vera v1, 724×724, SVG Lottie light, без звука, без TGS"
+}

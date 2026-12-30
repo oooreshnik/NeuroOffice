@@ -260,5 +260,15 @@ for ident,name,desc,kind,mode in SAMPLES:
     j={'v':'5.12.2','fr':60,'ip':0,'op':180,'w':512,'h':512,'nm':name,'ddd':0,'assets':[],'layers':layers,'markers':[{'tm':0,'cm':'loop start','dr':0},{'tm':45,'cm':'acting accent','dr':0},{'tm':179,'cm':'loop end','dr':0}]}
     file=ROOT/(ident+'.json');file.write_text(json.dumps(j,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
     index.append({'id':ident,'name':name,'description':desc,'file':'/library/'+ident+'.json','kind':kind})
-(ROOT/'index.json').write_text(json.dumps({'samples':index},ensure_ascii=False,indent=2),encoding='utf-8')
+# Preserve rigs, versioned clips and previews in the shared catalog.
+catalog=ROOT/'index.json'
+data=json.loads(catalog.read_text(encoding='utf-8')) if catalog.exists() else {'samples':[]}
+by_id={row['id']:row for row in data['samples']}
+for row in index:
+    row['preview']='/library/'+row['id']+'-preview.png'
+    if row['id'] in by_id:
+        by_id[row['id']].update(row)
+    else:
+        data['samples'].append(row)
+catalog.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 print('Created',len(index),'samples')

@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "characters": [
+    {
+      "id": "vera",
+      "name": "Вера",
+      "role": "Руководитель",
+      "note": "Медный боб, тёмные очки и бирюзовый жакет. Рука с папкой остаётся опорой жеста.",
+      "source": "studio/src/cast/trio/vera.cjs",
+      "actions": {
+        "gesture": "Указать",
+        "nod": "Кивок",
+        "surprise": "Удивление"
+      }
+    },
+    {
+      "id": "chatik",
+      "name": "Чатик",
+      "role": "ИИ-ассистент",
+      "note": "Мятный корпус, экран-реплика и красный галстук. Антенна догоняет наклон головы.",
+      "source": "studio/src/cast/trio/chatik.cjs",
+      "actions": {
+        "gesture": "Помахать",
+        "nod": "Кивок",
+        "surprise": "Удивление"
+      }
+    }
+  ]
+}

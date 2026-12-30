@@ -7,6 +7,7 @@
   <meta name="description" content="Локальная мастерская Lottie-анимаций: сцена, слои, таймлайн, просмотр и экспорт.">
   <title>Lottie Studio: мастерская анимаций</title>
   <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/cinema.css">
   <script defer src="/vendor/lottie_light.min.js"></script>
   <script type="module" src="/app.mjs"></script>
 </head>
@@ -129,7 +130,7 @@
         <section class="pane-section layer-section">
           <div class="pane-heading"><svg><use href="#i-layers"/></svg><h2>Слои</h2></div>
           <div class="layer-actions" role="toolbar" aria-label="Управление слоями">
-            <label class="sr-only" for="addLayerType">Тип нового слоя</label><select id="addLayerType" aria-label="Тип нового слоя" disabled><option value="rectangle">Прямоугольник</option><option value="ellipse">Эллипс</option></select>
+            <label class="sr-only" for="addLayerType">Тип нового слоя</label><select id="addLayerType" aria-label="Тип нового слоя" disabled><option value="rectangle">Прямоугольник</option><option value="ellipse">Эллипс</option><option value="vera">Вера</option><option value="chatik">Чатик</option></select>
             <button id="addLayer" class="icon-btn" type="button" aria-label="Добавить слой" title="Добавить слой" disabled><svg><use href="#i-plus"/></svg></button>
             <button id="duplicateLayer" class="icon-btn" type="button" aria-label="Копировать слой" title="Копировать слой" disabled><svg><use href="#i-copy"/></svg></button>
             <button id="layerUp" class="icon-btn" type="button" aria-label="Переместить слой вверх" title="Переместить слой вверх" disabled><svg><use href="#i-up"/></svg></button>
@@ -146,7 +147,7 @@
 
       <section class="timeline-panel panel" aria-label="Таймлайн">
         <header class="timeline-toolbar">
-          <div class="pane-heading"><svg><use href="#i-film"/></svg><h2>Таймлайн</h2></div>
+          <div class="pane-heading"><svg><use href="#i-film"/></svg><h2>Таймлайн</h2><button id="openCinema" type="button" title="Lottie Engine · звук и видео">Кино</button></div>
           <div class="transport" role="toolbar" aria-label="Воспроизведение">
             <button id="goStart" type="button" class="icon-btn" title="В начало" aria-label="В начало" disabled><svg><use href="#i-start"/></svg></button>
             <button id="previousFrame" type="button" class="icon-btn" title="Предыдущий кадр" aria-label="Предыдущий кадр" disabled><svg><use href="#i-prev"/></svg></button>
@@ -194,5 +195,28 @@
  </div>
  <footer><span id="composeStatus" role="status">Оригинал останется без изменений</span><button id="composeCopy">Скопировать команду</button><button id="composeUse">В редактор →</button></footer>
 </dialog>
+  <dialog id="cinema" aria-label="Lottie Engine">
+    <header><div><small>LOTTIE STUDIO &nbsp; / &nbsp; КИНО</small><h2 id="filmName">Lottie Engine</h2></div><button id="closeFilm" aria-label="Закрыть">✕</button></header>
+    <div class="film-grid">
+      <div id="filmScreen"></div>
+      <aside>
+        <h3>Монтаж</h3>
+        <div class="film-pair"><label>С кадра<input type="number" id="filmIn" min="0"></label><label>По кадр<input type="number" id="filmOut" min="0"></label></div>
+        <label>События сцены<select id="filmMarks"></select></label>
+        <div class="film-pair"><label>Кадров/с<select id="filmRate"><option value="0">Исходные</option><option>30</option><option>60</option></select></label><label>Размер<select id="filmSize"><option value="1">100%</option><option value="0.5">50%</option><option value="0.25">25%</option></select></label></div>
+        <div class="film-pair"><label>Фон видео<input type="color" id="filmBg" value="#172033"></label><label>Сдвиг звука, с<input type="number" id="filmOffset" min="-60" max="60" step="0.01" value="0"></label></div>
+        <input hidden type="file" id="filmFile" accept="audio/*,.wav,.mp3,.m4a">
+        <div class="film-row"><button id="filmAttach">＋ Звук</button><button id="filmClear" aria-label="Отключить звук">✕</button></div>
+        <small id="filmAudio">Дорожка доступна только в этом окне</small>
+        <output id="filmSpec"></output>
+        <button id="filmExport">Экспорт MP4</button>
+      </aside>
+    </div>
+    <div class="film-controls">
+      <div class="film-row"><button id="filmPlay">▶ Старт</button><output id="filmTime"></output><button id="filmReset">Вся сцена</button></div>
+      <div class="film-track"><canvas width="1400" height="90" id="filmWave"></canvas><input id="filmScrub" aria-label="Кадр" type="range" min="0" step="1"></div>
+      <output id="filmStatus" role="status"></output>
+    </div>
+  </dialog>
 </body>
 </html>
