@@ -7,7 +7,7 @@ import {run} from '../cli.mjs'
 const pause=ms=>new Promise(r=>setTimeout(r,ms))
 import {chromium} from './chromium.mjs'
 const [file,mode,...args]=process.argv.slice(2)
-const a=JSON.parse(fs.readFileSync(file,'utf8'))
+const a=JSON.parse(fs.readFileSync(file,'utf8').replace(/^\uFEFF/,''))
 console.error(validateAnimation(a))
 if(mode==='studio'){
  const server=createServer()
@@ -15,7 +15,7 @@ if(mode==='studio'){
  try{
    const port=server.address().port
    const cli=(...x)=>run(x,{env:{LOTTIE_STUDIO_PORT:String(port)}})
-   const doc=await cli('import','--name',a.nm,'--file',file)
+   const doc=await cli('import','--name',a.nm||'Studio','--file',file)
    console.error(doc)
    await chromium(async(call,ev)=>{
      await call('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:false})

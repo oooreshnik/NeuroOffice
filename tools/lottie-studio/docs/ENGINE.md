@@ -39,13 +39,13 @@ python engine/render.py ../../studio/vibro/Vibro.json cut.mp4 --audio ../../stud
 
 Принимается проверяемый Studio JSON с ip=0 и целочисленной длиной. WebM сохраняет альфа-канал, в MP4 прозрачные области получают чёрный фон. Подложка дополняется тишиной либо заканчивается вместе с видео. Занятый путь не перезаписывается.
 
-Выбор движка из корня для серий, в которых подготовлена соответствующая сцена, можно сначала проверить с --plan.
+Новые серии используют Lottie по умолчанию. Префикс motion явно выбирает историческую или резервную сборку. Проверяйте команды через --plan.
 
 ~~~powershell
 python studio/engine.py motion office sheet --plan
 python studio/engine.py motion stars4 movie --plan
-python studio/engine.py lottie vibro compile sheet
-python studio/engine.py lottie vibro studio movie
+python studio/engine.py vibro compile sheet
+python studio/engine.py vibro studio movie
 ~~~
 
 Старые проекты сохраняют собственные команды. Автоматического перевода произвольных рисующих функций между движками нет. Для векторной постановки см. [проект «Виброрежим»](../../../studio/vibro/README.md).

@@ -15,7 +15,7 @@ const kinds=['pose','emotion','gesture','motion']
 function validate(entry,a){
  const info=validateAnimation(a)
  assert.ok(a.ip===0&&Number.isInteger(a.op),'Use an integer zero-based timeline')
- assert.ok(ident.test(entry.character)&&ident.test(entry.action)&&kinds.includes(entry.kind),'Invalid character/action/kind')
+ assert.ok([entry.character,entry.action].every(id=>typeof id==='string'&&ident.test(id))&&kinds.includes(entry.kind),'Invalid character/action/kind')
  assert.ok(Number.isInteger(entry.version)&&entry.version>0)
  assert.equal(entry.id,[entry.character,'v'+entry.version,entry.kind,entry.action].join('-'))
  assert.ok(entry.name?.trim()&&entry.description?.trim()&&entry.compatibility?.trim())
@@ -62,7 +62,7 @@ if(cmd==='example'){
    assert.equal(e.preview,'/library/'+e.id+'-preview.png')
    assert.equal(fs.readFileSync(dir+e.id+'-preview.png').subarray(1,4).toString(),'PNG')
    const a=read(dir+e.id+'.json')
-   if(e.character)validate(e,a)
+   if('character' in e||'version' in e||'points' in e)validate(e,a)
    else validateAnimation(a)
  }
  console.log(seen.size,'validated Studio assets')

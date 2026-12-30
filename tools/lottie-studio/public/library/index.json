@@ -61,6 +61,39 @@
       "file": "/library/speaking.json",
       "kind": "speaking",
       "preview": "/library/speaking-preview.png"
+    },
+    {
+      "id": "vera-v1-gesture-nod",
+      "character": "vera",
+      "version": 1,
+      "kind": "gesture",
+      "action": "nod",
+      "name": "Вера · Кивок",
+      "description": "Два кивка с возвратом в исходную позу",
+      "points": [
+        [
+          0,
+          "Покой"
+        ],
+        [
+          46,
+          "Первый кивок"
+        ],
+        [
+          104,
+          "Второй кивок"
+        ],
+        [
+          179,
+          "Возврат"
+        ]
+      ],
+      "compatibility": "Vera v1, 724×724, SVG Lottie light, без звука, без TGS",
+      "file": "/library/vera-v1-gesture-nod.json",
+      "preview": "/library/vera-v1-gesture-nod-preview.png",
+      "fps": 60,
+      "frames": 180,
+      "duration": 3
     }
   ]
 }
