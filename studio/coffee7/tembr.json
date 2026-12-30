@@ -1,0 +1,39 @@
+{
+  "id": "neurooffice-coffee-v1",
+  "provider": "starimg",
+  "model": "elevenlabs-tts-v4-turbo",
+  "characters": {
+    "Чатик": {
+      "voice": "Will"
+    },
+    "Кира": {
+      "voice": "Jessica"
+    }
+  },
+  "lines": [
+    {
+      "text": "Теперь я управляю продажами!",
+      "speaker": "Чатик"
+    },
+    {
+      "text": "А за свою кружку скидка есть?",
+      "speaker": "Кира"
+    },
+    {
+      "text": "Конечно! Десять рублей.",
+      "speaker": "Чатик"
+    },
+    {
+      "text": "За каждую?",
+      "speaker": "Кира"
+    },
+    {
+      "text": "Да!",
+      "speaker": "Чатик"
+    },
+    {
+      "text": "Ваш кофе. И десять рублей сдачи!",
+      "speaker": "Чатик"
+    }
+  ]
+}
