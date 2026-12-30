@@ -38,7 +38,10 @@ await chromium(async(call,ev)=>{
  await call('Page.navigate',{url:clip})
  await wait("!!document.querySelector('#canvasHost svg path')&&document.querySelector('#castAction')?.value==='nod'")
  assert.deepEqual(JSON.parse(await ev("document.querySelector('#jsonEditor').value")),read('vera-v1-gesture-nod.json'))
+ // The clip is an unsaved copy in a disposable profile. Avoid the leave-page prompt.
+ await ev("window.addEventListener('beforeunload',event=>event.stopImmediatePropagation(),{capture:true,once:true});true")
  await call('Page.navigate',{url:'about:blank'})
+ await wait("location.href==='about:blank'")
  await call('Page.navigate',{url})
  await wait("!!document.querySelector('#canvasHost svg path')&&!!document.querySelector('#castAction')")
  await ev("document.querySelector('#addLayerType').value='vera';document.querySelector('#addLayer').click()")
