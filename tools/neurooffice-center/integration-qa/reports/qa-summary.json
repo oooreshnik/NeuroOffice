@@ -1,0 +1,299 @@
+{
+  "schema_version": 1,
+  "episode_id": "04-five-stars",
+  "context_episode_id": "episode:04-five-stars",
+  "source": {
+    "project": "studio/projects/stars4.json",
+    "scene": "studio/src/scenes/stars4.cjs",
+    "cast_manifest": "cast/manifest.json"
+  },
+  "checks": [
+    {
+      "id": "schema",
+      "status": "pass",
+      "message": "Schema v1 / Motion Studio / episode ID"
+    },
+    {
+      "id": "project-file",
+      "status": "pass",
+      "message": "studio/projects/stars4.json"
+    },
+    {
+      "id": "scene-file",
+      "status": "pass",
+      "message": "studio/src/scenes/stars4.cjs"
+    },
+    {
+      "id": "cast-file",
+      "status": "pass",
+      "message": "cast/manifest.json"
+    },
+    {
+      "id": "cast-ids",
+      "status": "pass",
+      "message": "Canonical cast IDs unique and declared total correct"
+    },
+    {
+      "id": "cast-selection",
+      "status": "pass",
+      "message": "Known distinct characters"
+    },
+    {
+      "id": "portrait-vera",
+      "status": "pass",
+      "message": "cast/humans/vera/portrait.png"
+    },
+    {
+      "id": "rig-vera",
+      "status": "pass",
+      "message": "studio/src/cast/trio/vera.cjs"
+    },
+    {
+      "id": "portrait-chatik",
+      "status": "pass",
+      "message": "cast/robots/chatik/portrait.png"
+    },
+    {
+      "id": "rig-chatik",
+      "status": "pass",
+      "message": "studio/src/cast/trio/chatik.cjs"
+    },
+    {
+      "id": "portrait-pasha",
+      "status": "pass",
+      "message": "cast/humans/pasha/portrait.png"
+    },
+    {
+      "id": "rig-pasha",
+      "status": "pass",
+      "message": "studio/src/cast/trio/pasha.cjs"
+    },
+    {
+      "id": "project-fingerprint",
+      "status": "pass",
+      "message": "Project bytes match manifest; regenerate if edited"
+    },
+    {
+      "id": "scene-binding",
+      "status": "pass",
+      "message": "Canonical scene path binding"
+    },
+    {
+      "id": "project-frame-spec",
+      "status": "pass",
+      "message": "30 fps, source frames and shot count"
+    },
+    {
+      "id": "shot-01",
+      "status": "pass",
+      "message": "Valid source/output length, transition and camera values"
+    },
+    {
+      "id": "shot-02",
+      "status": "pass",
+      "message": "Valid source/output length, transition and camera values"
+    },
+    {
+      "id": "shot-03",
+      "status": "pass",
+      "message": "Valid source/output length, transition and camera values"
+    },
+    {
+      "id": "shot-04",
+      "status": "pass",
+      "message": "Valid source/output length, transition and camera values"
+    },
+    {
+      "id": "shot-05",
+      "status": "pass",
+      "message": "Valid source/output length, transition and camera values"
+    },
+    {
+      "id": "shot-06",
+      "status": "pass",
+      "message": "Valid source/output length, transition and camera values"
+    },
+    {
+      "id": "shot-07",
+      "status": "pass",
+      "message": "Valid source/output length, transition and camera values"
+    },
+    {
+      "id": "timeline",
+      "status": "pass",
+      "message": "Exact half-open output ranges, contiguous; source cuts can repeat/reorder"
+    },
+    {
+      "id": "audio-mix",
+      "status": "pass",
+      "message": "studio/media/stars4.wav"
+    },
+    {
+      "id": "audio-binding",
+      "status": "pass",
+      "message": "Audio/cue binding matches canonical project"
+    },
+    {
+      "id": "audio-hit-frames",
+      "status": "pass",
+      "message": "Hit points within source timeline"
+    },
+    {
+      "id": "audio-format",
+      "status": "pass",
+      "message": "PCM stereo 16bit 48kHz; covers source frames"
+    },
+    {
+      "id": "context-catalog",
+      "status": "pass",
+      "message": "catalog.json"
+    },
+    {
+      "id": "context-binding",
+      "status": "pass",
+      "message": "Exact context episode, project, duration and character IDs"
+    },
+    {
+      "id": "motion-0-manifest",
+      "status": "pass",
+      "message": "manifest.json"
+    },
+    {
+      "id": "motion-0-module",
+      "status": "pass",
+      "message": "chatik-motion.cjs"
+    },
+    {
+      "id": "motion-0-preview",
+      "status": "pass",
+      "message": "preview.html"
+    },
+    {
+      "id": "motion-0-rig-0",
+      "status": "pass",
+      "message": "studio/src/cast/trio/chatik.cjs"
+    },
+    {
+      "id": "motion-0-rig-1",
+      "status": "pass",
+      "message": "studio/src/cast/trio/index.cjs"
+    },
+    {
+      "id": "motion-0-rig-2",
+      "status": "pass",
+      "message": "studio/src/cast/index.cjs"
+    },
+    {
+      "id": "motion-0",
+      "status": "pass",
+      "message": "Declared ready clip; matched rig version/fps/frame bounds. No injection into existing scene."
+    },
+    {
+      "id": "motion-1-manifest",
+      "status": "pass",
+      "message": "manifest.json"
+    },
+    {
+      "id": "motion-1-module",
+      "status": "pass",
+      "message": "human-motions.cjs"
+    },
+    {
+      "id": "motion-1-preview",
+      "status": "pass",
+      "message": "preview/vera.idle.png"
+    },
+    {
+      "id": "motion-1-rig-0",
+      "status": "pass",
+      "message": "studio/src/cast/trio/vera.cjs"
+    },
+    {
+      "id": "motion-1",
+      "status": "pass",
+      "message": "Declared ready clip; matched rig version/fps/frame bounds. No injection into existing scene."
+    },
+    {
+      "id": "motion-2-manifest",
+      "status": "pass",
+      "message": "manifest.json"
+    },
+    {
+      "id": "motion-2-module",
+      "status": "pass",
+      "message": "human-motions.cjs"
+    },
+    {
+      "id": "motion-2-preview",
+      "status": "pass",
+      "message": "preview/pasha.idle.png"
+    },
+    {
+      "id": "motion-2-rig-0",
+      "status": "pass",
+      "message": "studio/src/cast/trio/pasha.cjs"
+    },
+    {
+      "id": "motion-2",
+      "status": "pass",
+      "message": "Declared ready clip; matched rig version/fps/frame bounds. No injection into existing scene."
+    },
+    {
+      "id": "audio-library-0-manifest",
+      "status": "pass",
+      "message": "audio-manifest.json"
+    },
+    {
+      "id": "audio-library-0-asset",
+      "status": "pass",
+      "message": "studio/media/stars4.wav"
+    },
+    {
+      "id": "audio-library-0",
+      "status": "pass",
+      "message": "Metadata reference only; no additional playback or mix"
+    },
+    {
+      "id": "artifact-file",
+      "status": "pass",
+      "message": "episodes/04-five-stars/Five-Stars.mp4"
+    },
+    {
+      "id": "artifact-probe",
+      "status": "pass",
+      "message": "Existing master: exact frame count, 30fps, 9:16 and stereo 48kHz"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "episodes/04-five-stars/Five-Stars.mp4",
+      "kind": "existing-master",
+      "status": "verified",
+      "bytes": 22758023,
+      "sha256": "db0df9ab76c40f9437042ef10f79f019bedb1e4814ca9396aec432d25323241e",
+      "probe": {
+        "width": 1080,
+        "height": 1920,
+        "nb_frames": "480",
+        "r_frame_rate": "30/1",
+        "codec_name": "h264",
+        "audio_codec": "aac",
+        "audio_rate": "48000"
+      }
+    },
+    {
+      "path": "presets/sheet.jpg",
+      "kind": "actual-motion-studio-tiny-silent-sheet",
+      "status": "verified",
+      "bytes": 114223,
+      "sha256": "f3e8ff3f5f707f3f1a9db8d3785e158e7e77f2d59c4ac10f9921ff82b2f3910e",
+      "frames": [
+        0,
+        60,
+        150
+      ]
+    }
+  ],
+  "render_performed": true,
+  "status": "ready"
+}

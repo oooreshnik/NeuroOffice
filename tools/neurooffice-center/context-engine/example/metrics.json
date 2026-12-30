@@ -1,0 +1,21 @@
+{
+  "baseline": {
+    "bytes": 54331,
+    "words_whitespace": 3852
+  },
+  "baseline_files": [
+    "AGENTS.md",
+    "memory/CURRENT.md",
+    "cast/README.md",
+    "cast/manifest.json"
+  ],
+  "emitted_context": {
+    "bytes": 2395,
+    "words_whitespace": 144
+  },
+  "byte_reduction_percent": 95.59,
+  "word_reduction_percent": 96.26,
+  "provider_tokens": null,
+  "provider_savings": null,
+  "note": "Comparison of exact text bytes and whitespace words only; baseline is four broad context files, not actual provider prompt, and referenced follow-up reads are excluded from emitted context."
+}

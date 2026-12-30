@@ -1,0 +1,289 @@
+{
+  "schema": "neurooffice.episode.v1",
+  "episode_id": "episode:04-five-stars",
+  "version": "snapshot:feac590837ff",
+  "approved_story_id": null,
+  "story": null,
+  "stage": "motion",
+  "cast_ids": [
+    "vera"
+  ],
+  "duration_frames": 480,
+  "fps": 30,
+  "resolution": null,
+  "project": {
+    "id": "stars4",
+    "scene": "stars4",
+    "title": "Нейроофис · 04 · Пять звёзд",
+    "fps": 30,
+    "sourceFrames": 480,
+    "music": "stars4.wav",
+    "backdrop": null,
+    "path": "studio/projects/stars4.json",
+    "cast_manifest": "cast/manifest.json",
+    "scene_path": "studio/src/scenes/stars4.cjs"
+  },
+  "shots": [
+    {
+      "id": "cut-01",
+      "name": "Вера звонит",
+      "from": 0,
+      "to": 60,
+      "length": 60,
+      "camera": [
+        1,
+        270.0,
+        480.0,
+        0,
+        1,
+        270.0,
+        480.0,
+        0
+      ]
+    }
+  ],
+  "motion_registry": [
+    {
+      "source": "motion-library-drafts/humans/manifest.json",
+      "character_id": "vera",
+      "clips": [
+        {
+          "id": "vera.idle",
+          "status": "ready",
+          "duration_frames": 120,
+          "fps": 30,
+          "module": "human-motions.cjs",
+          "compatibility": "native bust controls"
+        },
+        {
+          "id": "vera.greeting",
+          "status": "ready",
+          "duration_frames": 48,
+          "fps": 30,
+          "module": "human-motions.cjs",
+          "compatibility": "native bust controls"
+        },
+        {
+          "id": "vera.think",
+          "status": "ready",
+          "duration_frames": 72,
+          "fps": 30,
+          "module": "human-motions.cjs",
+          "compatibility": "native bust controls"
+        },
+        {
+          "id": "vera.talk",
+          "status": "ready",
+          "duration_frames": 60,
+          "fps": 30,
+          "module": "human-motions.cjs",
+          "compatibility": "native bust controls"
+        },
+        {
+          "id": "vera.nod",
+          "status": "ready",
+          "duration_frames": 36,
+          "fps": 30,
+          "module": "human-motions.cjs",
+          "compatibility": "native bust controls"
+        },
+        {
+          "id": "vera.react",
+          "status": "ready",
+          "duration_frames": 42,
+          "fps": 30,
+          "module": "human-motions.cjs",
+          "compatibility": "native bust controls"
+        },
+        {
+          "id": "vera.work",
+          "status": "ready",
+          "duration_frames": 90,
+          "fps": 30,
+          "module": "human-motions.cjs",
+          "compatibility": "native bust controls"
+        },
+        {
+          "id": "vera.celebrate",
+          "status": "ready",
+          "duration_frames": 54,
+          "fps": 30,
+          "module": "human-motions.cjs",
+          "compatibility": "native bust controls"
+        },
+        {
+          "id": "vera.enter",
+          "status": "ready",
+          "duration_frames": 36,
+          "fps": 30,
+          "module": "human-motions.cjs",
+          "compatibility": "native bust controls"
+        },
+        {
+          "id": "vera.exit",
+          "status": "ready",
+          "duration_frames": 36,
+          "fps": 30,
+          "module": "human-motions.cjs",
+          "compatibility": "native bust controls"
+        },
+        {
+          "id": "vera.transition",
+          "status": "ready",
+          "duration_frames": 24,
+          "fps": 30,
+          "module": "human-motions.cjs",
+          "compatibility": "native bust controls"
+        },
+        {
+          "id": "vera.directive",
+          "status": "ready",
+          "duration_frames": 54,
+          "fps": 30,
+          "module": "human-motions.cjs",
+          "compatibility": "native bust controls"
+        },
+        {
+          "id": "vera.wave",
+          "status": "proposed",
+          "duration_frames": null,
+          "fps": 30,
+          "module": null,
+          "compatibility": "requires new rig; not rendered"
+        },
+        {
+          "id": "vera.walk",
+          "status": "proposed",
+          "duration_frames": null,
+          "fps": 30,
+          "module": null,
+          "compatibility": "requires new rig; not rendered"
+        },
+        {
+          "id": "vera.sit",
+          "status": "proposed",
+          "duration_frames": null,
+          "fps": 30,
+          "module": null,
+          "compatibility": "requires new rig; not rendered"
+        },
+        {
+          "id": "vera.turn",
+          "status": "proposed",
+          "duration_frames": null,
+          "fps": 30,
+          "module": null,
+          "compatibility": "requires new rig; not rendered"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "path": "AGENTS.md",
+      "exists": true,
+      "bytes": 18096
+    },
+    {
+      "path": "memory/CURRENT.md",
+      "exists": true,
+      "bytes": 9270
+    },
+    {
+      "path": "cast/manifest.json",
+      "exists": true,
+      "bytes": 16368
+    },
+    {
+      "path": ".agents/skills/motion-studio/SKILL.md",
+      "exists": true,
+      "bytes": 7360
+    },
+    {
+      "path": "studio/src/cast/index.cjs",
+      "exists": true,
+      "bytes": 3665
+    },
+    {
+      "path": "episodes/04-five-stars/README.md",
+      "exists": true,
+      "bytes": 905
+    },
+    {
+      "path": "episodes/04-five-stars/Five-Stars.mp4",
+      "exists": true,
+      "bytes": 22758023
+    },
+    {
+      "path": "episodes/04-five-stars/cover.png",
+      "exists": true,
+      "bytes": 2127333
+    },
+    {
+      "path": "episodes/04-five-stars/YOUTUBE.md",
+      "exists": true,
+      "bytes": 1001
+    },
+    {
+      "path": "studio/projects/stars4.json",
+      "exists": true,
+      "bytes": 2744
+    },
+    {
+      "path": "studio/src/scenes/stars4.cjs",
+      "exists": true,
+      "bytes": 50
+    },
+    {
+      "path": "studio/stars4/README.md",
+      "exists": true,
+      "bytes": 2773
+    },
+    {
+      "path": "studio/stars4/BRIEF.md",
+      "exists": true,
+      "bytes": 1383
+    },
+    {
+      "path": "studio/stars4/script.md",
+      "exists": true,
+      "bytes": 3247
+    },
+    {
+      "path": "studio/stars4/brief.json",
+      "exists": true,
+      "bytes": 2535
+    },
+    {
+      "path": "cast/humans/vera/README.md",
+      "exists": true,
+      "bytes": 1864
+    },
+    {
+      "path": "cast/humans/vera/portrait.png",
+      "exists": true,
+      "bytes": 394778
+    },
+    {
+      "path": "studio/src/cast/trio/vera.cjs",
+      "exists": true,
+      "bytes": 6884
+    },
+    {
+      "path": "universe/trio/vera.svg",
+      "exists": true,
+      "bytes": 16260
+    }
+  ],
+  "source_revision": {
+    "commit": "feac590837ffa55fce123240d0b6ff64509d153a",
+    "branch": "episodes/two-words-probe",
+    "tracked_changes": true,
+    "worktree": "read-only snapshot of local checkout; not necessarily main"
+  },
+  "limitations": [
+    "Cast selection is explicit, not full episode roster.",
+    "No guessed resolution or story approval.",
+    "Draft clips need integration/author QA."
+  ]
+}

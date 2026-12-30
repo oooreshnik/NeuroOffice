@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "humans.vera-pasha-dialogue",
+  "fps": 30,
+  "durationFrames": 300,
+  "tracks": {
+    "vera": [
+      {
+        "start": 0,
+        "end": 60,
+        "clip": "vera.idle"
+      },
+      {
+        "start": 60,
+        "end": 96,
+        "clip": "vera.nod"
+      },
+      {
+        "start": 96,
+        "end": 156,
+        "clip": "vera.talk"
+      },
+      {
+        "start": 156,
+        "end": 216,
+        "clip": "vera.think",
+        "label": "слушает"
+      },
+      {
+        "start": 216,
+        "end": 258,
+        "clip": "vera.react"
+      },
+      {
+        "start": 258,
+        "end": 300,
+        "clip": "vera.idle"
+      }
+    ],
+    "pasha": [
+      {
+        "start": 0,
+        "end": 60,
+        "clip": "pasha.idle"
+      },
+      {
+        "start": 60,
+        "end": 96,
+        "clip": "pasha.greeting"
+      },
+      {
+        "start": 96,
+        "end": 156,
+        "clip": "pasha.think",
+        "label": "слушает"
+      },
+      {
+        "start": 156,
+        "end": 216,
+        "clip": "pasha.talk"
+      },
+      {
+        "start": 216,
+        "end": 258,
+        "clip": "pasha.nod"
+      },
+      {
+        "start": 258,
+        "end": 300,
+        "clip": "pasha.idle"
+      }
+    ]
+  },
+  "blendInFrames": 8,
+  "module": "motion-assembly.cjs",
+  "export": "draw",
+  "preview": "assembly-qa.png",
+  "qa": "assembly-qa.json"
+}
