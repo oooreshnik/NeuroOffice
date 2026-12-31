@@ -25,3 +25,7 @@ studio/out/
 
 # Local native scene render cache
 .scene-cache/
+
+# Accepted short-sketch masters (exact paths)
+!/shorts/SH0007-coffee-discount/final.mp4
+!/shorts/SH0008-cold-calls/final.mp4
