@@ -67,7 +67,10 @@ async function lottiePage(){
        canvas.replaceChildren()
        doc.nm=c.name+' · '+c.actions[action]
        players.get(c.id)?.destroy()
-       const p=window.lottie.loadAnimation({container:canvas,renderer:'svg',animationData:structuredClone(doc),autoplay:playing,loop:true})
+       // The catalogue camera is independent of the editable/downloadable source.
+       const frame=c.previewViewBox
+       const rendererSettings=Array.isArray(frame)&&frame.length===4&&frame.every(Number.isFinite)&&frame[2]>0&&frame[3]>0?{viewBoxSize:frame.join(' ')}:{}
+       const p=window.lottie.loadAnimation({container:canvas,renderer:'svg',rendererSettings,animationData:structuredClone(doc),autoplay:playing,loop:true})
        players.set(c.id,p)
        if(!playing)p.addEventListener('DOMLoaded',()=>p.goToAndStop(Math.round((doc.op-doc.ip)*.35),true))
        edit.href='http://127.0.0.1:8809/#cast='+c.id+'.'+action
