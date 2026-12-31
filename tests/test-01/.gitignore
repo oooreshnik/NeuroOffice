@@ -1,0 +1,6 @@
+.cache/
+__pycache__/
+!/*/final.mp4
+!/*/source/animatic.mp4
+!/references/*/preview.mp4
+!/qa/*/loop.mp4

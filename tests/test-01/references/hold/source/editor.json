@@ -1,0 +1,30 @@
+{
+  "id": "01-1c13fac863ce",
+  "revision": 1,
+  "check": {
+    "animation": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "frames": 74,
+      "duration": 2.466666666666667,
+      "layerCount": 38,
+      "shapeCount": 2472,
+      "bytes": 499463,
+      "version": "5.12.2"
+    },
+    "tgs": {
+      "eligible": false,
+      "code": "tgs-canvas",
+      "message": "TGS: холст 512×512"
+    },
+    "featureCounts": {
+      "layers": 1,
+      "assets": 1,
+      "textLayers": 0,
+      "shapeLayers": 0,
+      "imageLayers": 0
+    }
+  },
+  "roundTrip": true
+}

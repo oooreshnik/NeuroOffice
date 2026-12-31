@@ -1,0 +1,120 @@
+{
+  "id": "C",
+  "folder": "C-impulse",
+  "name": "Абсурдный импульс",
+  "edit": "Толчок, полёт, число, лицо. После рывка мотора Чатик внезапно совершенно спокоен.",
+  "acting": "Резкая атака, отрывистое обещание, возглас на «ты», сухой ответ.",
+  "gaps": [
+    7,
+    4,
+    14,
+    5,
+    4,
+    6,
+    9,
+    25
+  ],
+  "frames": 481,
+  "fps": 30,
+  "beats": [
+    {
+      "name": "Завал",
+      "frame": 0
+    },
+    {
+      "name": "Команда",
+      "frame": 104
+    },
+    {
+      "name": "Улика",
+      "frame": 161
+    },
+    {
+      "name": "Признание",
+      "frame": 271
+    },
+    {
+      "name": "Допрос",
+      "frame": 293
+    },
+    {
+      "name": "Причина",
+      "frame": 345
+    },
+    {
+      "name": "Новый круг",
+      "frame": 417
+    }
+  ],
+  "events": {
+    "motor": 161,
+    "proof": 176,
+    "turn": 254,
+    "reset": 461
+  },
+  "lines": [
+    {
+      "role": "Вера",
+      "voice": "Sarah",
+      "text": "Чатик, кто у нас тратит столько бумаги?",
+      "start": 7,
+      "end": 100,
+      "take": "source/takes/C/1.wav",
+      "sha256": "555410b509cb5ab763fab21b2e46bd98975f51e98cd5e488df7e7de0178d070b"
+    },
+    {
+      "role": "Чатик",
+      "voice": "Will",
+      "text": "Секунду. Распечатаю отчёт.",
+      "start": 104,
+      "end": 166,
+      "take": "source/takes/C/2.wav",
+      "sha256": "ce9c1353cec175bbfaa0a013e60b24bba1d7dbdb409ff32dc8a3396d83fd5e62"
+    },
+    {
+      "role": "Вера",
+      "voice": "Sarah",
+      "text": "Девяносто девять процентов… Ты?!",
+      "start": 180,
+      "end": 266,
+      "take": "source/takes/C/3.wav",
+      "sha256": "f110752a978b4fad955ab8f0264eed96d2d615bde548cffd505af7c16724f3b3"
+    },
+    {
+      "role": "Чатик",
+      "voice": "Will",
+      "text": "Я.",
+      "start": 271,
+      "end": 289,
+      "take": "source/takes/C/4.wav",
+      "sha256": "2be0214ca2971aa19d679d2ea7dc066cc2c043817e19b3d08ea113d62dfb8939"
+    },
+    {
+      "role": "Вера",
+      "voice": "Sarah",
+      "text": "И что ты печатаешь?",
+      "start": 293,
+      "end": 339,
+      "take": "source/takes/X/5.wav",
+      "sha256": "25f1ebae1e87d58e9ed35c37ab2a7dbf955f7fbcfcaa86b1743af992d793f85e"
+    },
+    {
+      "role": "Чатик",
+      "voice": "Will",
+      "text": "Отчёты об экономии бумаги.",
+      "start": 345,
+      "end": 408,
+      "take": "source/takes/C/6.wav",
+      "sha256": "c1ad463eedc2ab1db7e5041b7be4237692a61dd520ac52a0cbfa5a7ecc709006"
+    },
+    {
+      "role": "Вера",
+      "voice": "Sarah",
+      "text": "А можно подробнее?",
+      "start": 417,
+      "end": 456,
+      "take": "source/takes/C/7.wav",
+      "sha256": "8daa2b04a73a1a8348e006339ec4d1ec7dd68343bddd4a3ca537a40631a83a3f"
+    }
+  ]
+}

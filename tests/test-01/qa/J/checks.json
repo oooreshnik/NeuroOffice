@@ -1,0 +1,131 @@
+{
+  "id": "J",
+  "file": "J-carbon/final.mp4",
+  "sha256": "5cf51380163e2b0158b85acca0447a13d433f085314ff324fa061dea62ae24c5",
+  "frames": 538,
+  "seconds": 17.9333,
+  "image": "1080 × 1920 · H.264 · 30 fps",
+  "audio": "AAC · 44.1 kHz · stereo",
+  "lufs": -16.5,
+  "truePeak": -0.9,
+  "sourceCorrelation": 0.999,
+  "editFrames": [
+    27,
+    102,
+    169,
+    178,
+    253,
+    303,
+    515
+  ],
+  "seam": {
+    "rgbMAE": 6.887,
+    "lastSteps": [
+      8.386,
+      8.717,
+      7.925
+    ],
+    "firstSteps": [
+      6.653,
+      7.229,
+      7.849
+    ],
+    "audioStep": 0.010263491421937943,
+    "last50ms": -25.19,
+    "first50ms": -25.17
+  },
+  "lips": [
+    {
+      "role": "vera",
+      "line": 1,
+      "range": [
+        18,
+        106
+      ],
+      "active": [
+        18,
+        102
+      ],
+      "peak": 25
+    },
+    {
+      "role": "chatik",
+      "line": 2,
+      "range": [
+        112,
+        174
+      ],
+      "active": [
+        113,
+        170
+      ],
+      "peak": 116
+    },
+    {
+      "role": "vera",
+      "line": 3,
+      "range": [
+        188,
+        275
+      ],
+      "active": [
+        188,
+        271
+      ],
+      "peak": 193
+    },
+    {
+      "role": "chatik",
+      "line": 4,
+      "range": [
+        281,
+        298
+      ],
+      "active": [
+        281,
+        294
+      ],
+      "peak": 284
+    },
+    {
+      "role": "vera",
+      "line": 5,
+      "range": [
+        303,
+        351
+      ],
+      "active": [
+        304,
+        347
+      ],
+      "peak": 306
+    },
+    {
+      "role": "chatik",
+      "line": 6,
+      "range": [
+        357,
+        422
+      ],
+      "active": [
+        358,
+        418
+      ],
+      "peak": 359
+    },
+    {
+      "role": "vera",
+      "line": 7,
+      "range": [
+        446,
+        502
+      ],
+      "active": [
+        447,
+        498
+      ],
+      "peak": 448
+    }
+  ],
+  "mouthCurveVerified": true
+}
