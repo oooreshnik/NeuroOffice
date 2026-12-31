@@ -1,3 +1,4 @@
+if(new URLSearchParams(location.search).get("embedded")==="1")document.body.dataset.embedded="true";
 'use strict';
 const $=q=>document.querySelector(q), $$=q=>Array.from(document.querySelectorAll(q))
 const pool=TEST.profiles, names=pool[0].beats.map(x=>x.name)

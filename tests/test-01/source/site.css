@@ -120,3 +120,21 @@ body[data-windows="6"] .caption{margin-bottom:4px}
  .opts{gap:4px}.opts button{padding:6px 9px}
  body[data-windows="6"] .panel video{max-height:25vh}
 }
+
+
+/* Keep the standalone test layout unchanged. The embedded workbench fits the Center width. */
+body[data-embedded="true"] .wrap{width:96%;max-width:1340px}
+body[data-embedded="true"][data-windows="6"] .players,
+body[data-embedded="true"][data-windows="6"] .notes{
+  grid-template-columns:repeat(3,minmax(0,1fr));
+}
+body[data-embedded="true"][data-windows="4"] .players,
+body[data-embedded="true"][data-windows="4"] .notes{
+  grid-template-columns:repeat(2,minmax(0,1fr));
+}
+body[data-embedded="true"] .panel video{max-height:360px}
+@media(max-width:700px){
+ body[data-embedded="true"][data-windows="6"] .players{grid-template-columns:repeat(2,minmax(0,1fr))}
+ body[data-embedded="true"][data-windows] .notes{grid-template-columns:1fr}
+ body[data-embedded="true"] .panel video{max-height:260px}
+}

@@ -8,7 +8,7 @@
   "state": "local review",
   "winner": null,
   "published": false,
-  "centerIntegrated": false,
+  "centerIntegrated": true,
   "format": {
     "width": 1080,
     "height": 1920,

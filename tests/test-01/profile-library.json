@@ -1,0 +1,805 @@
+{
+  "schema_version": 1,
+  "title": "NeuroOffice: directing profile library",
+  "status": "reviewed_examples_owner_winner_pending",
+  "winner": null,
+  "test_id": "01",
+  "test_title": "А можно подробнее?",
+  "overview": "A directing profile is a reusable hypothesis for staging and editing: timing, shot size, cut, reaction and voice delivery. Not a visual style or a fixed shot count.",
+  "invariants": {
+    "test_story": "А можно подробнее?",
+    "cast": [
+      "Vera",
+      "Chatik"
+    ],
+    "format": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "audio": "AAC stereo 44100"
+    },
+    "shared": [
+      "story and meaning of dialogue",
+      "character identities and art",
+      "location and props",
+      "canonical voice identities; distinct directed takes allowed"
+    ],
+    "varied": [
+      "shot size and order",
+      "cut timing and attention",
+      "pauses and intonation",
+      "acting and sound bridges",
+      "duration and loop strategy"
+    ]
+  },
+  "rules": [
+    "Сначала сформулируй, какой эффект монтажа проверяется: реакция, раскрытие причины, темп, пауза, смена крупности или петля. Не добавляй движение ради движения.",
+    "Для честного A/B-теста сохраняй один сюжет, персонажей, канонический визуал, декорации и смысловой порядок реплик; меняй режиссуру, не содержание.",
+    "Под выбранный монтаж отдельно режиссируй озвучку, интонации и паузы; сохраняй узнаваемость голосов. Не экономь на дублях, если это снижает качество.",
+    "Сначала черновой аниматик с фактической длительностью реплик и монтажом по смысловым битам. Проверь с включённым и выключенным звуком.",
+    "Кадрируй осмысленно: реакция слушателя может быть важнее говорящего; склейка должна раскрывать новую информацию. Сохраняй географию и причинность.",
+    "Один основной фокус в кадре; движение глаз, головы и корпуса не обязано начинаться одновременно. Реквизит и кисти должны оставаться связаны.",
+    "Избегай одинаковых пауз и механического ритма. Контраст длинных и коротких планов важнее количества склеек.",
+    "Создавай редактируемые нативные Lottie-исходники в Lottie Studio, а также финальные MP4, тайминги, звуковые дорожки и примеры приёмов.",
+    "Проверь читаемость на телефоне, анатомию и маски на переходах, синхронизацию речи и жестов, две итерации петли, точные контрольные суммы и round-trip редактора.",
+    "Профили — проверенные производственные гипотезы, а не утверждённые предпочтения аудитории. Не назначай победителя без решения владельца."
+  ],
+  "workflow": [
+    "Read this context, manifest and source before starting.",
+    "Choose a profile by stable ID and state what the new scene needs.",
+    "Adapt beats, not a literal replay; keep original cast and new story.",
+    "Plan an animatic with directed voice takes, then stage in native Lottie Studio.",
+    "Render, verify against the QA rules, and add new examples to the catalog with unique IDs.",
+    "Report results; user selects a preferred profile."
+  ],
+  "evidence": {
+    "manifest": "tests/test-01/manifest.json",
+    "research": "tests/test-01/RESEARCH.md",
+    "brief": "tests/test-01/BRIEF.md",
+    "script": "tests/test-01/source/script.md",
+    "profile_source": "tests/test-01/source/profiles.json",
+    "camera": "tests/test-01/source/camera.mjs",
+    "acting": "tests/test-01/source/acting.mjs",
+    "stage": "tests/test-01/source/stage.mjs",
+    "qa": "tests/test-01/qa/README.md",
+    "references": "tests/test-01/references/",
+    "comparison": "tests/test-01/index.html"
+  },
+  "caveats": [
+    "Test numbers are observations, not target requirements. No audience-performance claim follows from technical QA.",
+    "Speech sync in this test is amplitude-driven, not phoneme-specific.",
+    "Voice distribution rights are not separately verified in the source test documentation."
+  ],
+  "profiles": [
+    {
+      "id": "test01/A",
+      "short_id": "A",
+      "name": "Контроль",
+      "source_folder": "tests/test-01/A-control/",
+      "montage": "Общий план с мягким приближением к отчёту. Смотрим, достаточно ли одной смены внимания.",
+      "acting": "Вера деловита, ответ без улыбки в голосе, спокойное уточнение.",
+      "use_when": "Контрольный вариант для ясной двухфигурной сцены и базового сравнения.",
+      "guardrail": "Мелкий текст или яркий лист не должны отвлекать от кивка. Не считай контроль автоматически слабым.",
+      "test_metrics": {
+        "frames": 525,
+        "seconds": 17.5,
+        "hard_cuts": 2,
+        "fps": 30,
+        "gaps_frames": [
+          10,
+          12,
+          22,
+          10,
+          9,
+          10,
+          16,
+          30
+        ]
+      },
+      "beats": [
+        {
+          "name": "Завал",
+          "frame": 0
+        },
+        {
+          "name": "Команда",
+          "frame": 114
+        },
+        {
+          "name": "Улика",
+          "frame": 174
+        },
+        {
+          "name": "Признание",
+          "frame": 296
+        },
+        {
+          "name": "Допрос",
+          "frame": 322
+        },
+        {
+          "name": "Причина",
+          "frame": 377
+        },
+        {
+          "name": "Новый круг",
+          "frame": 456
+        }
+      ],
+      "events": {
+        "motor": 174,
+        "proof": 197,
+        "turn": 274,
+        "reset": 505
+      },
+      "assets": {
+        "video": "tests/test-01/A-control/final.mp4",
+        "animation": "tests/test-01/A-control/animation.json",
+        "editor": "tests/test-01/A-control/source/editor.json",
+        "timing": "tests/test-01/A-control/source/timing.json",
+        "shots": "tests/test-01/A-control/source/final-shots.json",
+        "mouth": "tests/test-01/A-control/source/mouth.json",
+        "dotlottie": "tests/test-01/A-control/source/edit.lottie",
+        "qa": "tests/test-01/qa/A/checks.json",
+        "stems": "tests/test-01/A-control/stems/"
+      }
+    },
+    {
+      "id": "test01/B",
+      "short_id": "B",
+      "name": "Ситкомный бит",
+      "source_folder": "tests/test-01/B-sitcom/",
+      "montage": "Вера слушает до конца. Даём ей время перевести взгляд с лица на лоток и решиться на вопрос.",
+      "acting": "Недоверие через заминку, «я» с гордостью, вопрос вежливый, почти извиняющийся.",
+      "use_when": "Ситкомные диалоги: мысль и реакция слушателя раньше ответа.",
+      "guardrail": "Пауза нужна лишь при изменении мысли или эмоции; не держи пустую реакцию.",
+      "test_metrics": {
+        "frames": 627,
+        "seconds": 20.9,
+        "hard_cuts": 5,
+        "fps": 30,
+        "gaps_frames": [
+          13,
+          19,
+          25,
+          19,
+          16,
+          17,
+          31,
+          32
+        ]
+      },
+      "beats": [
+        {
+          "name": "Завал",
+          "frame": 0
+        },
+        {
+          "name": "Команда",
+          "frame": 129
+        },
+        {
+          "name": "Улика",
+          "frame": 185
+        },
+        {
+          "name": "Признание",
+          "frame": 318
+        },
+        {
+          "name": "Допрос",
+          "frame": 351
+        },
+        {
+          "name": "Причина",
+          "frame": 428
+        },
+        {
+          "name": "Новый круг",
+          "frame": 539
+        }
+      ],
+      "events": {
+        "motor": 185,
+        "proof": 211,
+        "turn": 287,
+        "reset": 607
+      },
+      "assets": {
+        "video": "tests/test-01/B-sitcom/final.mp4",
+        "animation": "tests/test-01/B-sitcom/animation.json",
+        "editor": "tests/test-01/B-sitcom/source/editor.json",
+        "timing": "tests/test-01/B-sitcom/source/timing.json",
+        "shots": "tests/test-01/B-sitcom/source/final-shots.json",
+        "mouth": "tests/test-01/B-sitcom/source/mouth.json",
+        "dotlottie": "tests/test-01/B-sitcom/source/edit.lottie",
+        "qa": "tests/test-01/qa/B/checks.json",
+        "stems": "tests/test-01/B-sitcom/stems/"
+      }
+    },
+    {
+      "id": "test01/C",
+      "short_id": "C",
+      "name": "Абсурдный импульс",
+      "source_folder": "tests/test-01/C-impulse/",
+      "montage": "Толчок, полёт, число, лицо. После рывка мотора Чатик внезапно совершенно спокоен.",
+      "acting": "Резкая атака, отрывистое обещание, возглас на «ты», сухой ответ.",
+      "use_when": "Предметный абсурд и резкая эскалация: причина, действие, последствие.",
+      "guardrail": "Не показывай эффект до причины; финальные резкие акценты должны читаться на телефоне.",
+      "test_metrics": {
+        "frames": 481,
+        "seconds": 16.0333,
+        "hard_cuts": 11,
+        "fps": 30,
+        "gaps_frames": [
+          7,
+          4,
+          14,
+          5,
+          4,
+          6,
+          9,
+          25
+        ]
+      },
+      "beats": [
+        {
+          "name": "Завал",
+          "frame": 0
+        },
+        {
+          "name": "Команда",
+          "frame": 104
+        },
+        {
+          "name": "Улика",
+          "frame": 161
+        },
+        {
+          "name": "Признание",
+          "frame": 271
+        },
+        {
+          "name": "Допрос",
+          "frame": 293
+        },
+        {
+          "name": "Причина",
+          "frame": 345
+        },
+        {
+          "name": "Новый круг",
+          "frame": 417
+        }
+      ],
+      "events": {
+        "motor": 161,
+        "proof": 176,
+        "turn": 254,
+        "reset": 461
+      },
+      "assets": {
+        "video": "tests/test-01/C-impulse/final.mp4",
+        "animation": "tests/test-01/C-impulse/animation.json",
+        "editor": "tests/test-01/C-impulse/source/editor.json",
+        "timing": "tests/test-01/C-impulse/source/timing.json",
+        "shots": "tests/test-01/C-impulse/source/final-shots.json",
+        "mouth": "tests/test-01/C-impulse/source/mouth.json",
+        "dotlottie": "tests/test-01/C-impulse/source/edit.lottie",
+        "qa": "tests/test-01/qa/C/checks.json",
+        "stems": "tests/test-01/C-impulse/stems/"
+      }
+    },
+    {
+      "id": "test01/D",
+      "short_id": "D",
+      "name": "Подозреваемый",
+      "source_folder": "tests/test-01/D-suspect/",
+      "montage": "Не уходим с Чатика под вопросом Веры. Чем убедительнее улика, тем он довольнее.",
+      "acting": "Вера тише, Чатик торопится блеснуть, отчёт почти награда.",
+      "use_when": "Драматическая ирония: зритель подозревает Чатика раньше Веры.",
+      "guardrail": "Не заставляй персонажа стыдиться до появления улики; не раскрывай виновника слишком рано.",
+      "test_metrics": {
+        "frames": 561,
+        "seconds": 18.7,
+        "hard_cuts": 6,
+        "fps": 30,
+        "gaps_frames": [
+          9,
+          7,
+          23,
+          9,
+          18,
+          8,
+          18,
+          27
+        ]
+      },
+      "beats": [
+        {
+          "name": "Завал",
+          "frame": 0
+        },
+        {
+          "name": "Команда",
+          "frame": 111
+        },
+        {
+          "name": "Улика",
+          "frame": 165
+        },
+        {
+          "name": "Признание",
+          "frame": 278
+        },
+        {
+          "name": "Допрос",
+          "frame": 313
+        },
+        {
+          "name": "Причина",
+          "frame": 391
+        },
+        {
+          "name": "Новый круг",
+          "frame": 471
+        }
+      ],
+      "events": {
+        "motor": 165,
+        "proof": 189,
+        "turn": 257,
+        "reset": 541
+      },
+      "assets": {
+        "video": "tests/test-01/D-suspect/final.mp4",
+        "animation": "tests/test-01/D-suspect/animation.json",
+        "editor": "tests/test-01/D-suspect/source/editor.json",
+        "timing": "tests/test-01/D-suspect/source/timing.json",
+        "shots": "tests/test-01/D-suspect/source/final-shots.json",
+        "mouth": "tests/test-01/D-suspect/source/mouth.json",
+        "dotlottie": "tests/test-01/D-suspect/source/edit.lottie",
+        "qa": "tests/test-01/qa/D/checks.json",
+        "stems": "tests/test-01/D-suspect/stems/"
+      }
+    },
+    {
+      "id": "test01/E",
+      "short_id": "E",
+      "name": "Вещественное доказательство",
+      "source_folder": "tests/test-01/E-exhibit/",
+      "montage": "Лоток, страница, портрет. Люди ждут, пока принтер закончит говорить.",
+      "acting": "Реплики рубленые, с пространством для мотора. Цифра читается вслух по частям.",
+      "use_when": "Физическая улика как третий актёр: предмет меняет состояние.",
+      "guardrail": "Каждая вставка должна продвигать смысл, а не просто демонстрировать предмет.",
+      "test_metrics": {
+        "frames": 615,
+        "seconds": 20.5,
+        "hard_cuts": 10,
+        "fps": 30,
+        "gaps_frames": [
+          14,
+          10,
+          36,
+          14,
+          9,
+          15,
+          20,
+          37
+        ]
+      },
+      "beats": [
+        {
+          "name": "Завал",
+          "frame": 0
+        },
+        {
+          "name": "Команда",
+          "frame": 119
+        },
+        {
+          "name": "Улика",
+          "frame": 181
+        },
+        {
+          "name": "Признание",
+          "frame": 342
+        },
+        {
+          "name": "Допрос",
+          "frame": 367
+        },
+        {
+          "name": "Причина",
+          "frame": 427
+        },
+        {
+          "name": "Новый круг",
+          "frame": 540
+        }
+      ],
+      "events": {
+        "motor": 181,
+        "proof": 218,
+        "turn": 316,
+        "reset": 595
+      },
+      "assets": {
+        "video": "tests/test-01/E-exhibit/final.mp4",
+        "animation": "tests/test-01/E-exhibit/animation.json",
+        "editor": "tests/test-01/E-exhibit/source/editor.json",
+        "timing": "tests/test-01/E-exhibit/source/timing.json",
+        "shots": "tests/test-01/E-exhibit/source/final-shots.json",
+        "mouth": "tests/test-01/E-exhibit/source/mouth.json",
+        "dotlottie": "tests/test-01/E-exhibit/source/edit.lottie",
+        "qa": "tests/test-01/qa/E/checks.json",
+        "stems": "tests/test-01/E-exhibit/stems/"
+      }
+    },
+    {
+      "id": "test01/F",
+      "short_id": "F",
+      "name": "Слышно за кадром",
+      "source_folder": "tests/test-01/F-offscreen/",
+      "montage": "Часть реплики слышна до появления говорящего. Ответы заканчиваются на лице собеседника.",
+      "acting": "Вопрос на одном дыхании, партнёр вступает на хвосте, «подробнее» доверительно.",
+      "use_when": "Быстрые реплики и реакция адресата: J/L-склейки и звуковые мосты.",
+      "guardrail": "Не совпадай всеми звуковыми и визуальными границами; проверь смысл при выключенном звуке.",
+      "test_metrics": {
+        "frames": 472,
+        "seconds": 15.7333,
+        "hard_cuts": 8,
+        "fps": 30,
+        "gaps_frames": [
+          6,
+          3,
+          14,
+          5,
+          5,
+          4,
+          9,
+          25
+        ]
+      },
+      "beats": [
+        {
+          "name": "Завал",
+          "frame": 0
+        },
+        {
+          "name": "Команда",
+          "frame": 102
+        },
+        {
+          "name": "Улика",
+          "frame": 159
+        },
+        {
+          "name": "Признание",
+          "frame": 260
+        },
+        {
+          "name": "Допрос",
+          "frame": 282
+        },
+        {
+          "name": "Причина",
+          "frame": 332
+        },
+        {
+          "name": "Новый круг",
+          "frame": 405
+        }
+      ],
+      "events": {
+        "motor": 159,
+        "proof": 174,
+        "turn": 243,
+        "reset": 452
+      },
+      "assets": {
+        "video": "tests/test-01/F-offscreen/final.mp4",
+        "animation": "tests/test-01/F-offscreen/animation.json",
+        "editor": "tests/test-01/F-offscreen/source/editor.json",
+        "timing": "tests/test-01/F-offscreen/source/timing.json",
+        "shots": "tests/test-01/F-offscreen/source/final-shots.json",
+        "mouth": "tests/test-01/F-offscreen/source/mouth.json",
+        "dotlottie": "tests/test-01/F-offscreen/source/edit.lottie",
+        "qa": "tests/test-01/qa/F/checks.json",
+        "stems": "tests/test-01/F-offscreen/stems/"
+      }
+    },
+    {
+      "id": "test01/G",
+      "short_id": "G",
+      "name": "Один свидетель",
+      "source_folder": "tests/test-01/G-witness/",
+      "montage": "Камера непрерывно переходит за взглядом от Веры к лотку и Чатику. Единственный план.",
+      "acting": "Разговор по душам, плавные фразы с внутренней паузой, без повышения голоса.",
+      "use_when": "Непрерывное действие, где движение внимания важнее смены планов.",
+      "guardrail": "Камера следует за взглядом и причиной; движение камеры не самоцель.",
+      "test_metrics": {
+        "frames": 611,
+        "seconds": 20.3667,
+        "hard_cuts": 0,
+        "fps": 30,
+        "gaps_frames": [
+          12,
+          15,
+          23,
+          12,
+          12,
+          12,
+          20,
+          31
+        ]
+      },
+      "beats": [
+        {
+          "name": "Завал",
+          "frame": 0
+        },
+        {
+          "name": "Команда",
+          "frame": 142
+        },
+        {
+          "name": "Улика",
+          "frame": 209
+        },
+        {
+          "name": "Признание",
+          "frame": 337
+        },
+        {
+          "name": "Допрос",
+          "frame": 376
+        },
+        {
+          "name": "Причина",
+          "frame": 434
+        },
+        {
+          "name": "Новый круг",
+          "frame": 541
+        }
+      ],
+      "events": {
+        "motor": 209,
+        "proof": 233,
+        "turn": 313,
+        "reset": 591
+      },
+      "assets": {
+        "video": "tests/test-01/G-witness/final.mp4",
+        "animation": "tests/test-01/G-witness/animation.json",
+        "editor": "tests/test-01/G-witness/source/editor.json",
+        "timing": "tests/test-01/G-witness/source/timing.json",
+        "shots": "tests/test-01/G-witness/source/final-shots.json",
+        "mouth": "tests/test-01/G-witness/source/mouth.json",
+        "dotlottie": "tests/test-01/G-witness/source/edit.lottie",
+        "qa": "tests/test-01/qa/G/checks.json",
+        "stems": "tests/test-01/G-witness/stems/"
+      }
+    },
+    {
+      "id": "test01/H",
+      "short_id": "H",
+      "name": "Допрос",
+      "source_folder": "tests/test-01/H-interview/",
+      "montage": "Одна и та же пара встречных крупностей. На объяснении Чатика впервые ломаем порядок.",
+      "acting": "Подозрение нарастает с каждым вопросом. Ответ как пункт протокола.",
+      "use_when": "Эскалация вопросов с повторяющейся монтажной парой и её сломом.",
+      "guardrail": "Если зритель не распознал повторяющийся ритм, слом не сработает.",
+      "test_metrics": {
+        "frames": 526,
+        "seconds": 17.5333,
+        "hard_cuts": 9,
+        "fps": 30,
+        "gaps_frames": [
+          8,
+          9,
+          17,
+          9,
+          9,
+          9,
+          12,
+          28
+        ]
+      },
+      "beats": [
+        {
+          "name": "Завал",
+          "frame": 0
+        },
+        {
+          "name": "Команда",
+          "frame": 116
+        },
+        {
+          "name": "Улика",
+          "frame": 177
+        },
+        {
+          "name": "Признание",
+          "frame": 291
+        },
+        {
+          "name": "Допрос",
+          "frame": 316
+        },
+        {
+          "name": "Причина",
+          "frame": 372
+        },
+        {
+          "name": "Новый круг",
+          "frame": 459
+        }
+      ],
+      "events": {
+        "motor": 177,
+        "proof": 195,
+        "turn": 270,
+        "reset": 506
+      },
+      "assets": {
+        "video": "tests/test-01/H-interview/final.mp4",
+        "animation": "tests/test-01/H-interview/animation.json",
+        "editor": "tests/test-01/H-interview/source/editor.json",
+        "timing": "tests/test-01/H-interview/source/timing.json",
+        "shots": "tests/test-01/H-interview/source/final-shots.json",
+        "mouth": "tests/test-01/H-interview/source/mouth.json",
+        "dotlottie": "tests/test-01/H-interview/source/edit.lottie",
+        "qa": "tests/test-01/qa/H/checks.json",
+        "stems": "tests/test-01/H-interview/stems/"
+      }
+    },
+    {
+      "id": "test01/I",
+      "short_id": "I",
+      "name": "По глазам",
+      "source_folder": "tests/test-01/I-eyeline/",
+      "montage": "Сначала взгляд Веры, потом именно то, что она увидела. Только в конце видим обоих вместе.",
+      "acting": "Вера проговаривает догадку с трудом. Чатик бережно помогает разобраться.",
+      "use_when": "Постепенное понимание: глаза, объект внимания, затем ответ.",
+      "guardrail": "Не показывай ответ раньше взгляда; медленное чтение должно иметь смысл.",
+      "test_metrics": {
+        "frames": 598,
+        "seconds": 19.9333,
+        "hard_cuts": 10,
+        "fps": 30,
+        "gaps_frames": [
+          8,
+          14,
+          23,
+          15,
+          8,
+          13,
+          22,
+          29
+        ]
+      },
+      "beats": [
+        {
+          "name": "Завал",
+          "frame": 0
+        },
+        {
+          "name": "Команда",
+          "frame": 114
+        },
+        {
+          "name": "Улика",
+          "frame": 171
+        },
+        {
+          "name": "Признание",
+          "frame": 321
+        },
+        {
+          "name": "Допрос",
+          "frame": 346
+        },
+        {
+          "name": "Причина",
+          "frame": 420
+        },
+        {
+          "name": "Новый круг",
+          "frame": 508
+        }
+      ],
+      "events": {
+        "motor": 171,
+        "proof": 195,
+        "turn": 294,
+        "reset": 578
+      },
+      "assets": {
+        "video": "tests/test-01/I-eyeline/final.mp4",
+        "animation": "tests/test-01/I-eyeline/animation.json",
+        "editor": "tests/test-01/I-eyeline/source/editor.json",
+        "timing": "tests/test-01/I-eyeline/source/timing.json",
+        "shots": "tests/test-01/I-eyeline/source/final-shots.json",
+        "mouth": "tests/test-01/I-eyeline/source/mouth.json",
+        "dotlottie": "tests/test-01/I-eyeline/source/edit.lottie",
+        "qa": "tests/test-01/qa/I/checks.json",
+        "stems": "tests/test-01/I-eyeline/stems/"
+      }
+    },
+    {
+      "id": "test01/J",
+      "short_id": "J",
+      "name": "Вторая копия",
+      "source_folder": "tests/test-01/J-carbon/",
+      "montage": "Рифмуем две подачи бумаги в одном масштабе. Середина короткая, финальное решение разыграно целиком.",
+      "acting": "Ровный темп аппарата. После ответа обычный, почти ласковый вопрос Веры.",
+      "use_when": "Причинная петля: match-cut листа связывает начало и конец.",
+      "guardrail": "Петля должна замыкаться причинно, не просто возвращаться заставкой; не теряй причину нового события.",
+      "test_metrics": {
+        "frames": 538,
+        "seconds": 17.9333,
+        "hard_cuts": 7,
+        "fps": 30,
+        "gaps_frames": [
+          18,
+          6,
+          14,
+          6,
+          5,
+          6,
+          24,
+          36
+        ]
+      },
+      "beats": [
+        {
+          "name": "Завал",
+          "frame": 0
+        },
+        {
+          "name": "Команда",
+          "frame": 112
+        },
+        {
+          "name": "Улика",
+          "frame": 169
+        },
+        {
+          "name": "Признание",
+          "frame": 281
+        },
+        {
+          "name": "Допрос",
+          "frame": 303
+        },
+        {
+          "name": "Причина",
+          "frame": 357
+        },
+        {
+          "name": "Новый круг",
+          "frame": 446
+        }
+      ],
+      "events": {
+        "motor": 169,
+        "proof": 184,
+        "turn": 263,
+        "reset": 518
+      },
+      "assets": {
+        "video": "tests/test-01/J-carbon/final.mp4",
+        "animation": "tests/test-01/J-carbon/animation.json",
+        "editor": "tests/test-01/J-carbon/source/editor.json",
+        "timing": "tests/test-01/J-carbon/source/timing.json",
+        "shots": "tests/test-01/J-carbon/source/final-shots.json",
+        "mouth": "tests/test-01/J-carbon/source/mouth.json",
+        "dotlottie": "tests/test-01/J-carbon/source/edit.lottie",
+        "qa": "tests/test-01/qa/J/checks.json",
+        "stems": "tests/test-01/J-carbon/stems/"
+      }
+    }
+  ]
+}

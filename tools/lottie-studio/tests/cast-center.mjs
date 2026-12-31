@@ -42,8 +42,9 @@ await chromium(async(call,ev)=>{
  await size(390);await snap('center-mobile')
  assert.ok(await ev('document.body.scrollWidth<=innerWidth'))
  await size(1366)
- const clip=await ev("Array.from(document.links).find(a=>a.hash==='#clip=vera-v1-gesture-nod')?.href")
- assert.equal(clip,studio+'/#clip=vera-v1-gesture-nod')
+ assert.ok(await ev("!!document.querySelector('.lt-profile-library .lt-profile-frame')"))
+ // Legacy clip no longer occupies the Center page, but remains available in Studio.
+ const clip=studio+'/#clip=vera-v1-gesture-nod'
  await call('Page.navigate',{url:clip})
  await wait("!!document.querySelector('#canvasHost svg path')&&document.querySelector('#castAction')?.value==='nod'")
  assert.deepEqual(JSON.parse(await ev("document.querySelector('#jsonEditor').value")),read('vera-v1-gesture-nod.json'))

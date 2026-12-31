@@ -21,3 +21,5 @@ Browser QA: start an isolated instance with `python server.py --port 8899`, then
 [Страница библиотеки](http://127.0.0.1:8808/#lottie) · [Lottie Engine и запуск двух сервисов](../../lottie-studio/docs/ENGINE.md). Для совместного запуска используйте Start-Lottie.cmd в корне. Новая страница использует те же векторные эталоны Веры и Чатика, что и Lottie Studio, без отдельной базы копий. Обработчики Центра отдают только разрешённые статические файлы. Изменения делаются в проектах редактора на порту 8809.
 
 Test 01: `/tests/test-01/index.html` (link on Direction Lab). Ten finished variants with up to six synchronized comparison slots, favorites and notes. The original source folder stays unchanged.
+
+Lottie tab now embeds Test 01 directly below the character motion library. The standalone page remains available with its original controls and shared HTTP-origin localStorage. Agent context: tests/test-01/profile-library.json and tests/test-01/PROFILE-LIBRARY.md. No legacy montage demos in the working tab.
