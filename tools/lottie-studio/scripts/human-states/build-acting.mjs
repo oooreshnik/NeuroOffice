@@ -1,6 +1,7 @@
 // Native Lottie cast generation. Uses canonical static source and project's vector converter.
 // Outputs unique local review assets only; no catalog writes.
 import fs from 'node:fs';
+import {finish} from './finish.mjs';
 import path from 'node:path';
 import {createRequire} from 'node:module';
 import {pathToFileURL} from 'node:url';
@@ -176,6 +177,7 @@ function actionClip(id,c,action){
  const a={v:'5.12.2',nm:'Нейроофис · '+c.name+(action==='idle'?'':' · '+({gesture:'Жест',nod:'Кивок',surprise:'Удивление'}[action])),fr:60,ip:0,op:180,w:724,h:724,assets:[],layers:[{ty:4,nm:c.name,mn:'neurooffice.'+id,ind:1,ip:0,op:180,st:0,sr:1,
    ks:transform({p:[362,362],a:[362,362]}),shapes:rig.shapes}]};
  if(action!=='idle')a.layers[0].studioAction=action;
+ finish(rig.shapes,id,action);
  validateAnimation(a);
  return a;
 }

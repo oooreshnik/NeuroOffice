@@ -1,5 +1,37 @@
 # NeuroOffice — human character Lottie states
 
+## V3 · 31.12.2026
+
+Паша, Лиза, Гриша, Миша, Альбина, Артём, Кира, Семён и Нина сохраняют прежние ID.
+Версия рисунка в `office-cast.json` для этих девяти равна `artVersion: 3`.
+У Веры и Чатика остаются исходные шаблоны с `perform.mjs`.
+[Разбор и контрольные кадры](QA-v3.md) · [SHA-256](sha256.json).
+
+Из `tools/lottie-studio` запусти
+
+```powershell
+node scripts/human-states/build.mjs --check
+node scripts/human-states/roundtrip.mjs
+node scripts/human-states/validate-native-library.mjs --public=public --source-root=../..
+node scripts/human-states/review.mjs ../../studio/work/human-review full
+```
+
+Для изменения рисунка открой соответствующий генератор из списка ниже и [finish.mjs](finish.mjs).
+Он добавляет детали и вторичное движение внутри именованных групп в координатах исходника.
+Команда `node scripts/human-states/build.mjs --write` собирает 36 документов в новой временной
+папке, валидирует и обновляет только эти JSON в `public/library`. Затем выполни
+`node scripts/human-states/review.mjs ../../studio/work/human-review previews` для девяти PNG.
+После проверки отличий обнови контрольные суммы через `node scripts/human-states/roundtrip.mjs --update`
+и повтори проверки. SHA-256 считается для UTF-8 сериализации `JSON.stringify` каждого документа в памяти.
+
+Фоновая проверка использует изолированный Chromium и встроенный SVG-плеер Studio.
+Вместо `full` для быстрой проверки поз доступен режим `keys`. После режима можно перечислить ID
+через пробел. В папке проверки сохраняются PNG, номера кадров, границы и разница на стыке в `frames.json`.
+Для проверки 33 ссылок на редактор добавь к валидатору `--editor-url=http://127.0.0.1:8809 --browser`
+с фактическим портом Studio.
+
+## Original pipeline
+
 This library extends the existing Vera and Chatik native Lottie examples with the other nine human characters. It does not change robot assets or the existing two rigs.
 
 - 9 character base documents, 27 distinct, editable action documents.

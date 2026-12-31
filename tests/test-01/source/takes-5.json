@@ -1,0 +1,50 @@
+{
+  "id": "t01-paper-5-kt-v1",
+  "provider": "starimg",
+  "model": "elevenlabs-tts-v4-turbo",
+  "characters": {
+    "Вера": {
+      "voice": "Sarah"
+    },
+    "Чатик": {
+      "voice": "Will"
+    }
+  },
+  "lines": [
+    {
+      "speaker": "Чатик",
+      "text": "Отчёты об экономии бумаги.",
+      "target": "L6"
+    },
+    {
+      "speaker": "Чатик",
+      "text": "Отчёты об экономии бумаги!",
+      "target": "L6"
+    },
+    {
+      "speaker": "Вера",
+      "text": "А… можно подробнее?..",
+      "target": "O7"
+    },
+    {
+      "speaker": "Вера",
+      "text": "А можно… подробнее?..",
+      "target": "O7"
+    },
+    {
+      "speaker": "Вера",
+      "text": "А! Можно подробнее?!",
+      "target": "T7"
+    },
+    {
+      "speaker": "Вера",
+      "text": "А… Можно подробнее?!",
+      "target": "T7"
+    },
+    {
+      "speaker": "Вера",
+      "text": "А можно ПОДРОБНЕЕ?!",
+      "target": "T7"
+    }
+  ]
+}

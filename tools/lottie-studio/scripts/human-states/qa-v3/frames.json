@@ -1,0 +1,431 @@
+[
+  {
+    "id": "vera",
+    "action": "gesture",
+    "hash": "198ae62ed7c1e67b108d764fcdd37e4fbc13bb5d2abf4e18d6c6dc6cf7b32ec9",
+    "frames": 180,
+    "clearance": [
+      33,
+      5,
+      18
+    ],
+    "peakFrame": 41,
+    "loopDelta": 0
+  },
+  {
+    "id": "vera",
+    "action": "nod",
+    "hash": "62c9b32dd73e286ed30718197ce45d67a7e6a4a8e1132314c14d24d03223caf3",
+    "frames": 180,
+    "clearance": [
+      33,
+      4,
+      23
+    ],
+    "peakFrame": 36,
+    "loopDelta": 0
+  },
+  {
+    "id": "vera",
+    "action": "surprise",
+    "hash": "9b521362bbe339de0bd352d18d8b7e051cc3688c701351148545eb348c94cfb9",
+    "frames": 180,
+    "clearance": [
+      32,
+      6,
+      23
+    ],
+    "peakFrame": 26,
+    "loopDelta": 0
+  },
+  {
+    "id": "chatik",
+    "action": "gesture",
+    "hash": "5961294623b0dc73ac66fe171eb8967135b66f5661a5bc9493d9027702cc91ce",
+    "frames": 180,
+    "clearance": [
+      27,
+      7,
+      3
+    ],
+    "peakFrame": 51,
+    "loopDelta": 0
+  },
+  {
+    "id": "chatik",
+    "action": "nod",
+    "hash": "2f2e367300e955c0d0bc44e9a2a97809f0c3640064aa3dcde2d134b6148ce43f",
+    "frames": 180,
+    "clearance": [
+      27,
+      6,
+      7
+    ],
+    "peakFrame": 36,
+    "loopDelta": 0
+  },
+  {
+    "id": "chatik",
+    "action": "surprise",
+    "hash": "8af2d12d1ee5a8283cd5d617e908b732a8cecfcd60410fb63ba6a5ec58ffb83d",
+    "frames": 180,
+    "clearance": [
+      26,
+      6,
+      7
+    ],
+    "peakFrame": 25,
+    "loopDelta": 0
+  },
+  {
+    "id": "pasha",
+    "action": "gesture",
+    "hash": "baaaae8c1fd26ece2552bda6dce9fdfddfdc927b3b8d61e484fb708b36835388",
+    "frames": 180,
+    "clearance": [
+      13,
+      14,
+      11
+    ],
+    "peakFrame": 27,
+    "loopDelta": 0
+  },
+  {
+    "id": "pasha",
+    "action": "nod",
+    "hash": "bf8bee9a13cd572bdc9f69c172863f1782db56a0edfdb4d994d6e0d6e71cbb63",
+    "frames": 180,
+    "clearance": [
+      13,
+      13,
+      11
+    ],
+    "peakFrame": 28,
+    "loopDelta": 0
+  },
+  {
+    "id": "pasha",
+    "action": "surprise",
+    "hash": "b38265cfaa776ffbadde826f50f3944f5cd939bbbc234e57f442595ef649007f",
+    "frames": 180,
+    "clearance": [
+      13,
+      10,
+      11
+    ],
+    "peakFrame": 29,
+    "loopDelta": 0
+  },
+  {
+    "id": "liza",
+    "action": "gesture",
+    "hash": "e7a1224917c8c450a33c6af1e778c3ef5d46207fb0914af817d933931ad134bf",
+    "frames": 180,
+    "clearance": [
+      35,
+      17,
+      6
+    ],
+    "peakFrame": 18,
+    "loopDelta": 0
+  },
+  {
+    "id": "liza",
+    "action": "nod",
+    "hash": "83695cce604236f15fdf5667687d50347240e32583cc7829b912daea84c96f67",
+    "frames": 180,
+    "clearance": [
+      35,
+      17,
+      25
+    ],
+    "peakFrame": 42,
+    "loopDelta": 0
+  },
+  {
+    "id": "liza",
+    "action": "surprise",
+    "hash": "3fc87f57f31953aa8302c8560b4fd01294717b5620153597ecee39fd6ec9bc61",
+    "frames": 180,
+    "clearance": [
+      35,
+      18,
+      22
+    ],
+    "peakFrame": 28,
+    "loopDelta": 0
+  },
+  {
+    "id": "grisha",
+    "action": "gesture",
+    "hash": "80d0f28de806969c2f0d890b86b1defbcdecf3cdab9c1f8bd2c015f1e0f85e61",
+    "frames": 180,
+    "clearance": [
+      45,
+      19,
+      37
+    ],
+    "peakFrame": 146,
+    "loopDelta": 0
+  },
+  {
+    "id": "grisha",
+    "action": "nod",
+    "hash": "dde7d53d31b2e1bd9cb934b26ff20dfc0390cc961a8ad1d8fe522353a39db7fc",
+    "frames": 180,
+    "clearance": [
+      45,
+      16,
+      37
+    ],
+    "peakFrame": 63,
+    "loopDelta": 0
+  },
+  {
+    "id": "grisha",
+    "action": "surprise",
+    "hash": "af9c243ebfda2331759ea53a35efc3b4969fec8c8190a0276f7d2fb5dc654e3d",
+    "frames": 180,
+    "clearance": [
+      45,
+      18,
+      37
+    ],
+    "peakFrame": 46,
+    "loopDelta": 0
+  },
+  {
+    "id": "misha",
+    "action": "gesture",
+    "hash": "73be5ec109f2962da81545487672386eacdc99d4fbf51aa4b7378b15b85e5055",
+    "frames": 180,
+    "clearance": [
+      37,
+      20,
+      29
+    ],
+    "peakFrame": 26,
+    "loopDelta": 0
+  },
+  {
+    "id": "misha",
+    "action": "nod",
+    "hash": "82112231cc34f3d148c9e2a5729e8a93ea4019983eb5b3c8e98865574eb7ecf5",
+    "frames": 180,
+    "clearance": [
+      37,
+      21,
+      29
+    ],
+    "peakFrame": 34,
+    "loopDelta": 0
+  },
+  {
+    "id": "misha",
+    "action": "surprise",
+    "hash": "d36b22780eead417e5f0963c92c7b0c1fafce2d6d119acc882887d0a0cd31c6d",
+    "frames": 180,
+    "clearance": [
+      37,
+      18,
+      29
+    ],
+    "peakFrame": 39,
+    "loopDelta": 0
+  },
+  {
+    "id": "albina",
+    "action": "gesture",
+    "hash": "b6e78d60315b03a4e34cb333c2193d09bdecbc3a9acc29a9f56f16a8c3280aeb",
+    "frames": 180,
+    "clearance": [
+      31,
+      12,
+      14
+    ],
+    "peakFrame": 16,
+    "loopDelta": 0
+  },
+  {
+    "id": "albina",
+    "action": "nod",
+    "hash": "626555d3154e5d3f313b1060b84c5a985b9de2f6a85a0ae50fd8bc88bd68f482",
+    "frames": 180,
+    "clearance": [
+      31,
+      10,
+      16
+    ],
+    "peakFrame": 36,
+    "loopDelta": 0
+  },
+  {
+    "id": "albina",
+    "action": "surprise",
+    "hash": "bbf28c793be5cccd261154692c3029ad836ba08da8b9bc3be4670159851a5de0",
+    "frames": 180,
+    "clearance": [
+      31,
+      12,
+      15
+    ],
+    "peakFrame": 34,
+    "loopDelta": 0
+  },
+  {
+    "id": "artem",
+    "action": "gesture",
+    "hash": "5aef5ba841c5f8000ad6d96a69fbfd3926c243ee38679c4f2d829f7a8bcdef02",
+    "frames": 180,
+    "clearance": [
+      21,
+      14,
+      32
+    ],
+    "peakFrame": 28,
+    "loopDelta": 0
+  },
+  {
+    "id": "artem",
+    "action": "nod",
+    "hash": "b2d02b27e9be462f515f46ea813940157344691c9fd371002209c31aab210c31",
+    "frames": 180,
+    "clearance": [
+      21,
+      11,
+      33
+    ],
+    "peakFrame": 65,
+    "loopDelta": 0
+  },
+  {
+    "id": "artem",
+    "action": "surprise",
+    "hash": "31fcd66409f68925787fd35a261b19a4dd34cca88f1f14ad4ac62976143ed5b5",
+    "frames": 180,
+    "clearance": [
+      21,
+      13,
+      33
+    ],
+    "peakFrame": 150,
+    "loopDelta": 0
+  },
+  {
+    "id": "kira",
+    "action": "gesture",
+    "hash": "502f0ee459decce401e56d011e8b8feac559cc390b15e82951256de870840407",
+    "frames": 180,
+    "clearance": [
+      21,
+      30,
+      15
+    ],
+    "peakFrame": 24,
+    "loopDelta": 0
+  },
+  {
+    "id": "kira",
+    "action": "nod",
+    "hash": "25a5f22384af1354a1e9052b83d4dce1fb67fc5f485db6dbfe8ee5772a035fc4",
+    "frames": 180,
+    "clearance": [
+      39,
+      30,
+      27
+    ],
+    "peakFrame": 17,
+    "loopDelta": 0
+  },
+  {
+    "id": "kira",
+    "action": "surprise",
+    "hash": "62f67cf4be38b26f083f8873591d254d396ac75a390a32f15f417aa39bf5675b",
+    "frames": 180,
+    "clearance": [
+      39,
+      27,
+      15
+    ],
+    "peakFrame": 17,
+    "loopDelta": 0
+  },
+  {
+    "id": "semyon",
+    "action": "gesture",
+    "hash": "12acfc2b83cac1bffe59ed5da9a89c6bfcc873f5bcb3ad21392b007820b48ef9",
+    "frames": 180,
+    "clearance": [
+      20,
+      57,
+      11
+    ],
+    "peakFrame": 26,
+    "loopDelta": 0
+  },
+  {
+    "id": "semyon",
+    "action": "nod",
+    "hash": "0b5d7bf2dcdebe6d634a01b54a73cbbef95fcbe143727c9e1241e8a627522a09",
+    "frames": 180,
+    "clearance": [
+      23,
+      52,
+      11
+    ],
+    "peakFrame": 42,
+    "loopDelta": 0
+  },
+  {
+    "id": "semyon",
+    "action": "surprise",
+    "hash": "be0ff53ba493717be7b8285f63ef1e62f8da10540852ea7421a93564629bb0c6",
+    "frames": 180,
+    "clearance": [
+      21,
+      51,
+      11
+    ],
+    "peakFrame": 30,
+    "loopDelta": 0
+  },
+  {
+    "id": "nina",
+    "action": "gesture",
+    "hash": "269df5a22d1afdbf2e8045bebd9315f40dfe35758bb0e3eeb19915d0f56298cc",
+    "frames": 180,
+    "clearance": [
+      13,
+      19,
+      14
+    ],
+    "peakFrame": 28,
+    "loopDelta": 0
+  },
+  {
+    "id": "nina",
+    "action": "nod",
+    "hash": "d63cd9eaf67f5257f244ca4c8b588156b657e137496e819c7516e50c6f7e0ca4",
+    "frames": 180,
+    "clearance": [
+      23,
+      16,
+      15
+    ],
+    "peakFrame": 56,
+    "loopDelta": 0
+  },
+  {
+    "id": "nina",
+    "action": "surprise",
+    "hash": "54bbd2f048238203cbfe337afb398adcee1b8f240e38e456be94fbf5083ab0bb",
+    "frames": 180,
+    "clearance": [
+      20,
+      19,
+      15
+    ],
+    "peakFrame": 33,
+    "loopDelta": 0
+  }
+]

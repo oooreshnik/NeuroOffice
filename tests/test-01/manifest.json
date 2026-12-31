@@ -1,14 +1,14 @@
 {
   "title": "А можно подробнее?",
   "test": "01 — Общий",
-  "version": 1,
+  "version": 2,
   "date": "2026-12-31",
-  "base": "integration/direction-scripts-20261231 @ 092f7df",
-  "branch": "tests/01-general",
+  "base": "feature/lottie-direction-context-20261231 @ cac3ad9",
+  "branch": "feature/lottie-library-kt",
   "state": "local review",
   "winner": null,
   "published": false,
-  "centerIntegrated": false,
+  "centerIntegrated": true,
   "format": {
     "width": 1080,
     "height": 1920,
@@ -44,7 +44,8 @@
     "source/verify.py",
     "source/screen.mjs",
     "source/references.mjs",
-    "source/catalog.py"
+    "source/catalog.py",
+    "source/audit.mjs"
   ],
   "sources": {
     "script": "source/script.md",
@@ -53,6 +54,9 @@
     "voice": [
       "source/takes-1.json",
       "source/takes-2.json",
+      "source/takes-3.json",
+      "source/takes-4.json",
+      "source/takes-5.json",
       "source/select.json"
     ],
     "provider": "Тембр · AI STAR · elevenlabs-tts-v4-turbo · Will, Sarah",
@@ -62,7 +66,9 @@
     "studio": "NeuroOffice Lottie Studio 1.0 + Engine @ 87d5e07",
     "art": "references/visual-style/manifest.json",
     "reports": "qa/README.md",
-    "rights": "Собственные сцены, материалы проекта и разрешённые записи для локальной работы. Публичная лицензия голосов отдельно не проверялась."
+    "rights": "Собственные сцены, материалы проекта и разрешённые записи для локальной работы. Публичная лицензия голосов отдельно не проверялась.",
+    "library": "profile-library.json",
+    "review": "qa/KT.md"
   },
   "profiles": [
     {
@@ -3118,6 +3124,3073 @@
           "time": 17.933333,
           "decoded": 538,
           "dropped": 0
+        }
+      ],
+      "status": "checked"
+    },
+    {
+      "id": "K",
+      "folder": "K-stone",
+      "name": "Не моргни",
+      "edit": "Замерли оба. Широкий неподвижный кадр держит даже признание. Единственная вспышка крупного плана — запоздалая реакция на «Я».",
+      "acting": "Почти служебное чтение с внезапным нажимом на «ты». Глаза уходят первыми, очки догоняют рывок головы.",
+      "gaps": [
+        10,
+        18,
+        23,
+        24,
+        27,
+        15,
+        21,
+        32
+      ],
+      "use_when": "Неловкость между знакомыми, когда зрителю дают рассмотреть паузу.",
+      "guardrail": "Не глушить микродвижение взгляда и артикуляцию. Выдержка без точки взрыва потеряет смысл.",
+      "frames": 603,
+      "seconds": 20.1,
+      "cuts": 2,
+      "beats": [
+        {
+          "name": "Завал",
+          "frame": 0
+        },
+        {
+          "name": "Команда",
+          "frame": 125
+        },
+        {
+          "name": "Улика",
+          "frame": 184
+        },
+        {
+          "name": "Признание",
+          "frame": 319
+        },
+        {
+          "name": "Допрос",
+          "frame": 362
+        },
+        {
+          "name": "Причина",
+          "frame": 422
+        },
+        {
+          "name": "Новый круг",
+          "frame": 506
+        }
+      ],
+      "events": {
+        "motor": 184,
+        "proof": 208,
+        "turn": 283,
+        "reset": 583
+      },
+      "lines": [
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "Чатик, кто у нас тратит столько бумаги?",
+          "start": 10,
+          "end": 107,
+          "take": "source/takes/K/1.wav",
+          "sha256": "0a7faaeba30393167e42884514fb9c370def5417c146d214d71cfcc83af3aff0"
+        },
+        {
+          "role": "Чатик",
+          "voice": "Will",
+          "text": "Секунду. Распечатаю отчёт.",
+          "start": 125,
+          "end": 189,
+          "take": "source/takes/K/2.wav",
+          "sha256": "03e1467ff810e47abf80839dbdbe9bc97592d4bb61e7eb3f8e44f1a6d9b36887"
+        },
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "Девяносто девять процентов… Ты?!",
+          "start": 212,
+          "end": 295,
+          "take": "source/takes/K/3.wav",
+          "sha256": "4a8fe6b2fcfa4f0025eb68bbabeee85e71e11d1a53622fb9dbe354944aaa036c"
+        },
+        {
+          "role": "Чатик",
+          "voice": "Will",
+          "text": "Я.",
+          "start": 319,
+          "end": 335,
+          "take": "source/takes/K/4.wav",
+          "sha256": "68754ea98c93dde7a925888b36b82b62c93b0debcfcd048a7567448649dd822d"
+        },
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "И что ты печатаешь?",
+          "start": 362,
+          "end": 407,
+          "take": "source/takes/K/5.wav",
+          "sha256": "d1fcd476ba7d51090887ec52ac362b791555d9c33b27a668648e2097dba64c8f"
+        },
+        {
+          "role": "Чатик",
+          "voice": "Will",
+          "text": "Отчёты об экономии бумаги.",
+          "start": 422,
+          "end": 485,
+          "take": "source/takes/K/6.wav",
+          "sha256": "f2a3b3f3f401737e11385c8027f6422f3068d672bb554468ebd29ef68d8d22d4"
+        },
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "А можно подробнее?",
+          "start": 506,
+          "end": 571,
+          "take": "source/takes/K/7.wav",
+          "sha256": "5ed0f79503e4cf6650c7c337f70ed9a36ba6d6030aac9bb7aadbbe428c0c2384"
+        }
+      ],
+      "studio": {
+        "id": "k-91b1f7e05c15",
+        "revision": 1,
+        "roundTrip": true
+      },
+      "files": {
+        "animation.json": "K-stone/animation.json",
+        "final.mp4": "K-stone/final.mp4",
+        "source/editor.json": "K-stone/source/editor.json",
+        "source/timing.json": "K-stone/source/timing.json",
+        "source/mouth.json": "K-stone/source/mouth.json",
+        "source/mix.json": "K-stone/source/mix.json",
+        "source/board.json": "K-stone/source/board.json",
+        "source/animatic.mp4": "K-stone/source/animatic.mp4",
+        "source/storyboard.jpg": "K-stone/source/storyboard.jpg",
+        "source/shots.json": "K-stone/source/shots.json",
+        "source/final-shots.json": "K-stone/source/final-shots.json",
+        "source/edit.lottie": "K-stone/source/edit.lottie",
+        "source/poster.jpg": "K-stone/source/poster.jpg"
+      },
+      "stems": {
+        "chatik": "K-stone/stems/chatik.wav",
+        "vera": "K-stone/stems/vera.wav",
+        "vo": "K-stone/stems/vo.wav",
+        "sfx": "K-stone/stems/sfx.wav",
+        "music": "K-stone/stems/music.wav",
+        "mix": "K-stone/stems/mix.wav"
+      },
+      "checks": {
+        "checks.json": "qa/K/checks.json",
+        "playback.json": "qa/K/playback.json",
+        "levels.txt": "qa/K/levels.txt",
+        "whole.jpg": "qa/K/whole.jpg",
+        "speech.jpg": "qa/K/speech.jpg",
+        "seam.jpg": "qa/K/seam.jpg",
+        "loop.mp4": "qa/K/loop.mp4"
+      },
+      "metrics": {
+        "id": "K",
+        "file": "K-stone/final.mp4",
+        "sha256": "997f4ee533dc4bae9ac0f0f6a8bcf163b0ed8919ec578bbc45510949d3957d43",
+        "frames": 603,
+        "seconds": 20.1,
+        "image": "1080 × 1920 · H.264 · 30 fps",
+        "audio": "AAC · 44.1 kHz · stereo",
+        "lufs": -16.6,
+        "truePeak": -1.2,
+        "sourceCorrelation": 0.9993,
+        "editFrames": [
+          328,
+          358
+        ],
+        "seam": {
+          "rgbMAE": 5.628,
+          "lastSteps": [
+            6.575,
+            7.156,
+            6.331
+          ],
+          "firstSteps": [
+            5.275,
+            5.907,
+            6.537
+          ],
+          "audioStep": 0.013432582840323448,
+          "last50ms": -25.07,
+          "first50ms": -24.59
+        },
+        "lips": [
+          {
+            "role": "vera",
+            "line": 1,
+            "range": [
+              10,
+              107
+            ],
+            "active": [
+              11,
+              103
+            ],
+            "peak": 12
+          },
+          {
+            "role": "chatik",
+            "line": 2,
+            "range": [
+              125,
+              189
+            ],
+            "active": [
+              126,
+              185
+            ],
+            "peak": 129
+          },
+          {
+            "role": "vera",
+            "line": 3,
+            "range": [
+              212,
+              295
+            ],
+            "active": [
+              212,
+              291
+            ],
+            "peak": 220
+          },
+          {
+            "role": "chatik",
+            "line": 4,
+            "range": [
+              319,
+              335
+            ],
+            "active": [
+              319,
+              331
+            ],
+            "peak": 322
+          },
+          {
+            "role": "vera",
+            "line": 5,
+            "range": [
+              362,
+              407
+            ],
+            "active": [
+              362,
+              403
+            ],
+            "peak": 365
+          },
+          {
+            "role": "chatik",
+            "line": 6,
+            "range": [
+              422,
+              485
+            ],
+            "active": [
+              423,
+              482
+            ],
+            "peak": 424
+          },
+          {
+            "role": "vera",
+            "line": 7,
+            "range": [
+              506,
+              571
+            ],
+            "active": [
+              507,
+              567
+            ],
+            "peak": 510
+          }
+        ],
+        "mouthCurveVerified": true
+      },
+      "playback": [
+        {
+          "muted": false,
+          "ended": true,
+          "time": 20.1,
+          "decoded": 599,
+          "dropped": 14
+        },
+        {
+          "muted": true,
+          "ended": true,
+          "time": 20.1,
+          "decoded": 603,
+          "dropped": 8
+        }
+      ],
+      "status": "checked"
+    },
+    {
+      "id": "L",
+      "folder": "L-duet",
+      "name": "На два голоса",
+      "edit": "Верхняя и нижняя половины кадра дают видеть обоих в разных крупностях. Лист разрывает дуэт, просьба снова собирает пару за столом.",
+      "acting": "Фразы подхватывают ритм друг друга. Почти синхронные встречные наклоны и общий морг с разницей в два кадра.",
+      "gaps": [
+        8,
+        3,
+        14,
+        4,
+        4,
+        5,
+        8,
+        27
+      ],
+      "use_when": "Перебранка или сговор, где важны сразу две несовместимые реакции.",
+      "guardrail": "Не заставлять читать сразу две строки. Разделитель не должен задевать глаза.",
+      "frames": 470,
+      "seconds": 15.6667,
+      "cuts": 4,
+      "beats": [
+        {
+          "name": "Завал",
+          "frame": 0
+        },
+        {
+          "name": "Команда",
+          "frame": 101
+        },
+        {
+          "name": "Улика",
+          "frame": 156
+        },
+        {
+          "name": "Признание",
+          "frame": 258
+        },
+        {
+          "name": "Допрос",
+          "frame": 279
+        },
+        {
+          "name": "Причина",
+          "frame": 332
+        },
+        {
+          "name": "Новый круг",
+          "frame": 404
+        }
+      ],
+      "events": {
+        "motor": 156,
+        "proof": 171,
+        "turn": 242,
+        "reset": 450
+      },
+      "lines": [
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "Чатик, кто у нас тратит столько бумаги?",
+          "start": 8,
+          "end": 98,
+          "take": "source/takes/L/1.wav",
+          "sha256": "ff6e1321ce2e76e10f80855436b78c770a45b26216cb9df05d7219a4526aa093"
+        },
+        {
+          "role": "Чатик",
+          "voice": "Will",
+          "text": "Секунду. Распечатаю отчёт.",
+          "start": 101,
+          "end": 161,
+          "take": "source/takes/L/2.wav",
+          "sha256": "c38443a613e99fc22afe1b6a71b1db84c15cb5b2bd85eb62b66770da8923055e"
+        },
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "Девяносто девять процентов… Ты?!",
+          "start": 175,
+          "end": 254,
+          "take": "source/takes/L/3.wav",
+          "sha256": "ed2ef5af51733657c2bd1714d50b81fe24fe7dfa9b52647b3fff9eafe46d0a4f"
+        },
+        {
+          "role": "Чатик",
+          "voice": "Will",
+          "text": "Я.",
+          "start": 258,
+          "end": 275,
+          "take": "source/takes/L/4.wav",
+          "sha256": "f6cbb0c2bacdddd3a921da5bbf2782b867d68699815b63b6af5af1eb7866bfee"
+        },
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "И что ты печатаешь?",
+          "start": 279,
+          "end": 327,
+          "take": "source/takes/L/5.wav",
+          "sha256": "c5219ea4a720ac466b11406f9ac815faeddc7ea0af6ca9585f243d75987923b6"
+        },
+        {
+          "role": "Чатик",
+          "voice": "Will",
+          "text": "Отчёты об экономии бумаги.",
+          "start": 332,
+          "end": 396,
+          "take": "source/takes/L/6.wav",
+          "sha256": "7b50baf92629ae8233bb79d0f7cc98eef67dfc80f8c73801420d6487d292b849"
+        },
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "А можно подробнее?",
+          "start": 404,
+          "end": 443,
+          "take": "source/takes/L/7.wav",
+          "sha256": "187f1dccabcc58874694515bdd8f47007bf137661fa2c29d55709a1bc3bd8a90"
+        }
+      ],
+      "studio": {
+        "id": "l-75f379a9d8bc",
+        "revision": 1,
+        "roundTrip": true
+      },
+      "files": {
+        "animation.json": "L-duet/animation.json",
+        "final.mp4": "L-duet/final.mp4",
+        "source/editor.json": "L-duet/source/editor.json",
+        "source/timing.json": "L-duet/source/timing.json",
+        "source/mouth.json": "L-duet/source/mouth.json",
+        "source/mix.json": "L-duet/source/mix.json",
+        "source/board.json": "L-duet/source/board.json",
+        "source/animatic.mp4": "L-duet/source/animatic.mp4",
+        "source/storyboard.jpg": "L-duet/source/storyboard.jpg",
+        "source/shots.json": "L-duet/source/shots.json",
+        "source/final-shots.json": "L-duet/source/final-shots.json",
+        "source/edit.lottie": "L-duet/source/edit.lottie",
+        "source/poster.jpg": "L-duet/source/poster.jpg"
+      },
+      "stems": {
+        "chatik": "L-duet/stems/chatik.wav",
+        "vera": "L-duet/stems/vera.wav",
+        "vo": "L-duet/stems/vo.wav",
+        "sfx": "L-duet/stems/sfx.wav",
+        "music": "L-duet/stems/music.wav",
+        "mix": "L-duet/stems/mix.wav"
+      },
+      "checks": {
+        "checks.json": "qa/L/checks.json",
+        "playback.json": "qa/L/playback.json",
+        "levels.txt": "qa/L/levels.txt",
+        "whole.jpg": "qa/L/whole.jpg",
+        "speech.jpg": "qa/L/speech.jpg",
+        "seam.jpg": "qa/L/seam.jpg",
+        "loop.mp4": "qa/L/loop.mp4"
+      },
+      "metrics": {
+        "id": "L",
+        "file": "L-duet/final.mp4",
+        "sha256": "d728a4d62503b1c8a25cb357902e377e9a18db898860c46af0cc77b4edf754cb",
+        "frames": 470,
+        "seconds": 15.6667,
+        "image": "1080 × 1920 · H.264 · 30 fps",
+        "audio": "AAC · 44.1 kHz · stereo",
+        "lufs": -16.1,
+        "truePeak": -1.4,
+        "sourceCorrelation": 0.99917,
+        "editFrames": [
+          103,
+          153,
+          239,
+          396
+        ],
+        "seam": {
+          "rgbMAE": 5.384,
+          "lastSteps": [
+            6.623,
+            6.903,
+            5.872
+          ],
+          "firstSteps": [
+            5.358,
+            6.045,
+            6.778
+          ],
+          "audioStep": 0.01275411807000637,
+          "last50ms": -26.14,
+          "first50ms": -25.1
+        },
+        "lips": [
+          {
+            "role": "vera",
+            "line": 1,
+            "range": [
+              8,
+              98
+            ],
+            "active": [
+              8,
+              94
+            ],
+            "peak": 10
+          },
+          {
+            "role": "chatik",
+            "line": 2,
+            "range": [
+              101,
+              161
+            ],
+            "active": [
+              102,
+              157
+            ],
+            "peak": 105
+          },
+          {
+            "role": "vera",
+            "line": 3,
+            "range": [
+              175,
+              254
+            ],
+            "active": [
+              175,
+              251
+            ],
+            "peak": 180
+          },
+          {
+            "role": "chatik",
+            "line": 4,
+            "range": [
+              258,
+              275
+            ],
+            "active": [
+              259,
+              271
+            ],
+            "peak": 261
+          },
+          {
+            "role": "vera",
+            "line": 5,
+            "range": [
+              279,
+              327
+            ],
+            "active": [
+              280,
+              323
+            ],
+            "peak": 281
+          },
+          {
+            "role": "chatik",
+            "line": 6,
+            "range": [
+              332,
+              396
+            ],
+            "active": [
+              333,
+              392
+            ],
+            "peak": 343
+          },
+          {
+            "role": "vera",
+            "line": 7,
+            "range": [
+              404,
+              443
+            ],
+            "active": [
+              405,
+              439
+            ],
+            "peak": 407
+          }
+        ],
+        "mouthCurveVerified": true
+      },
+      "playback": [
+        {
+          "muted": false,
+          "ended": true,
+          "time": 15.666667,
+          "decoded": 466,
+          "dropped": 45
+        },
+        {
+          "muted": true,
+          "ended": true,
+          "time": 15.666667,
+          "decoded": 470,
+          "dropped": 16
+        }
+      ],
+      "status": "checked"
+    },
+    {
+      "id": "M",
+      "folder": "M-fold",
+      "name": "Загнутый угол",
+      "edit": "Цифра уже видна. Портрет под загибом. Склейку на лицо робота разрешает только расправившаяся бумага.",
+      "acting": "Заминка Веры до обвинения. Чатик съёживается и признаётся вполголоса.",
+      "gaps": [
+        11,
+        13,
+        22,
+        17,
+        13,
+        11,
+        17,
+        33
+      ],
+      "use_when": "Улика с двумя уровнями информации, когда зритель может сам закончить догадку.",
+      "guardrail": "Прикрывать только ответ, оставлять читаемым вопрос. Дать время увидеть открывшееся лицо.",
+      "frames": 641,
+      "seconds": 21.3667,
+      "cuts": 6,
+      "beats": [
+        {
+          "name": "Завал",
+          "frame": 0
+        },
+        {
+          "name": "Команда",
+          "frame": 122
+        },
+        {
+          "name": "Улика",
+          "frame": 186
+        },
+        {
+          "name": "Признание",
+          "frame": 320
+        },
+        {
+          "name": "Допрос",
+          "frame": 362
+        },
+        {
+          "name": "Причина",
+          "frame": 445
+        },
+        {
+          "name": "Новый круг",
+          "frame": 551
+        }
+      ],
+      "events": {
+        "motor": 186,
+        "proof": 209,
+        "turn": 291,
+        "reset": 621
+      },
+      "lines": [
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "Чатик, кто у нас тратит столько бумаги?",
+          "start": 11,
+          "end": 109,
+          "take": "source/takes/M/1.wav",
+          "sha256": "1b9088d55d4714babb2466a30207dbefeb08e0136684a88cb66edf22efed194e"
+        },
+        {
+          "role": "Чатик",
+          "voice": "Will",
+          "text": "Секунду. Распечатаю отчёт.",
+          "start": 122,
+          "end": 191,
+          "take": "source/takes/M/2.wav",
+          "sha256": "e95df6e6fd023f8b63435c6bea476b82c51ec6b68c6ed087b870a9ed02b6ef36"
+        },
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "Девяносто девять процентов… Ты?!",
+          "start": 213,
+          "end": 303,
+          "take": "source/takes/M/3.wav",
+          "sha256": "a17fead2da66aafb1658cfb7485d6b4c13361964469c35baea931de3d69cb65c"
+        },
+        {
+          "role": "Чатик",
+          "voice": "Will",
+          "text": "Я.",
+          "start": 320,
+          "end": 349,
+          "take": "source/takes/M/4.wav",
+          "sha256": "b3cd154232c1446d044dee54c51361a17ced9c96fce146ff7c9f6f9797b62fda"
+        },
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "И что ты печатаешь?",
+          "start": 362,
+          "end": 434,
+          "take": "source/takes/M/5.wav",
+          "sha256": "35cdec67657b55c95103489316f3051186b196becdce6f4b15f439496098160e"
+        },
+        {
+          "role": "Чатик",
+          "voice": "Will",
+          "text": "Отчёты об экономии бумаги.",
+          "start": 445,
+          "end": 534,
+          "take": "source/takes/M/6.wav",
+          "sha256": "93a96d0aa6a4958cfc4e3d79fac0839570b032c002e3769488365cd57793eac6"
+        },
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "А можно подробнее?",
+          "start": 551,
+          "end": 608,
+          "take": "source/takes/M/7.wav",
+          "sha256": "4c39f20060706a570e80a08e8b9b0892891347ef45ec964772e4d439c9c24a06"
+        }
+      ],
+      "studio": {
+        "id": "m-c80cbd93cede",
+        "revision": 1,
+        "roundTrip": true
+      },
+      "files": {
+        "animation.json": "M-fold/animation.json",
+        "final.mp4": "M-fold/final.mp4",
+        "source/editor.json": "M-fold/source/editor.json",
+        "source/timing.json": "M-fold/source/timing.json",
+        "source/mouth.json": "M-fold/source/mouth.json",
+        "source/mix.json": "M-fold/source/mix.json",
+        "source/board.json": "M-fold/source/board.json",
+        "source/animatic.mp4": "M-fold/source/animatic.mp4",
+        "source/storyboard.jpg": "M-fold/source/storyboard.jpg",
+        "source/shots.json": "M-fold/source/shots.json",
+        "source/final-shots.json": "M-fold/source/final-shots.json",
+        "source/edit.lottie": "M-fold/source/edit.lottie",
+        "source/poster.jpg": "M-fold/source/poster.jpg"
+      },
+      "stems": {
+        "chatik": "M-fold/stems/chatik.wav",
+        "vera": "M-fold/stems/vera.wav",
+        "vo": "M-fold/stems/vo.wav",
+        "sfx": "M-fold/stems/sfx.wav",
+        "music": "M-fold/stems/music.wav",
+        "mix": "M-fold/stems/mix.wav"
+      },
+      "checks": {
+        "checks.json": "qa/M/checks.json",
+        "playback.json": "qa/M/playback.json",
+        "levels.txt": "qa/M/levels.txt",
+        "whole.jpg": "qa/M/whole.jpg",
+        "speech.jpg": "qa/M/speech.jpg",
+        "seam.jpg": "qa/M/seam.jpg",
+        "loop.mp4": "qa/M/loop.mp4"
+      },
+      "metrics": {
+        "id": "M",
+        "file": "M-fold/final.mp4",
+        "sha256": "7d3dec8b9b067eb25ac8582ae12a3c56b9210e886d01381ec7ecd2d923d5a99c",
+        "frames": 641,
+        "seconds": 21.3667,
+        "image": "1080 × 1920 · H.264 · 30 fps",
+        "audio": "AAC · 44.1 kHz · stereo",
+        "lufs": -16.2,
+        "truePeak": -1.2,
+        "sourceCorrelation": 0.99928,
+        "editFrames": [
+          114,
+          190,
+          294,
+          358,
+          463,
+          551
+        ],
+        "seam": {
+          "rgbMAE": 6.867,
+          "lastSteps": [
+            8.17,
+            8.616,
+            7.856
+          ],
+          "firstSteps": [
+            6.731,
+            7.446,
+            8.186
+          ],
+          "audioStep": 0.014088870957493782,
+          "last50ms": -26.37,
+          "first50ms": -24.04
+        },
+        "lips": [
+          {
+            "role": "vera",
+            "line": 1,
+            "range": [
+              11,
+              109
+            ],
+            "active": [
+              11,
+              105
+            ],
+            "peak": 13
+          },
+          {
+            "role": "chatik",
+            "line": 2,
+            "range": [
+              122,
+              191
+            ],
+            "active": [
+              122,
+              187
+            ],
+            "peak": 126
+          },
+          {
+            "role": "vera",
+            "line": 3,
+            "range": [
+              213,
+              303
+            ],
+            "active": [
+              213,
+              299
+            ],
+            "peak": 217
+          },
+          {
+            "role": "chatik",
+            "line": 4,
+            "range": [
+              320,
+              349
+            ],
+            "active": [
+              321,
+              343
+            ],
+            "peak": 324
+          },
+          {
+            "role": "vera",
+            "line": 5,
+            "range": [
+              362,
+              434
+            ],
+            "active": [
+              362,
+              430
+            ],
+            "peak": 364
+          },
+          {
+            "role": "chatik",
+            "line": 6,
+            "range": [
+              445,
+              534
+            ],
+            "active": [
+              446,
+              529
+            ],
+            "peak": 447
+          },
+          {
+            "role": "vera",
+            "line": 7,
+            "range": [
+              551,
+              608
+            ],
+            "active": [
+              552,
+              605
+            ],
+            "peak": 553
+          }
+        ],
+        "mouthCurveVerified": true
+      },
+      "playback": [
+        {
+          "muted": false,
+          "ended": true,
+          "time": 21.366667,
+          "decoded": 641,
+          "dropped": 62
+        },
+        {
+          "muted": true,
+          "ended": true,
+          "time": 21.366667,
+          "decoded": 641,
+          "dropped": 28
+        }
+      ],
+      "status": "checked"
+    },
+    {
+      "id": "N",
+      "folder": "N-ratchet",
+      "name": "Три щелчка",
+      "edit": "Каждый вопрос подтягивает кадр к Вере ступенями. Ответ про экономию одним ударом сбрасывает накопленный масштаб.",
+      "acting": "Вопросы всё настойчивее. Чатик наращивает амплитуду, потом застывает. В финале Вера внезапно вежлива.",
+      "gaps": [
+        8,
+        10,
+        19,
+        7,
+        9,
+        16,
+        24,
+        32
+      ],
+      "use_when": "Серия уточнений с резкой сменой статуса собеседников.",
+      "guardrail": "Следить за краями очков. Сохранять точку фиксации взгляда при наездах.",
+      "frames": 574,
+      "seconds": 19.1333,
+      "cuts": 6,
+      "beats": [
+        {
+          "name": "Завал",
+          "frame": 0
+        },
+        {
+          "name": "Команда",
+          "frame": 107
+        },
+        {
+          "name": "Улика",
+          "frame": 167
+        },
+        {
+          "name": "Признание",
+          "frame": 287
+        },
+        {
+          "name": "Допрос",
+          "frame": 313
+        },
+        {
+          "name": "Причина",
+          "frame": 379
+        },
+        {
+          "name": "Новый круг",
+          "frame": 481
+        }
+      ],
+      "events": {
+        "motor": 167,
+        "proof": 187,
+        "turn": 268,
+        "reset": 554
+      },
+      "lines": [
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "Чатик, кто у нас тратит столько бумаги?",
+          "start": 8,
+          "end": 97,
+          "take": "source/takes/N/1.wav",
+          "sha256": "70cd1d64e716016fad41b9f70449a9e8219f9a9267fd5f9c176f7f42760099f0"
+        },
+        {
+          "role": "Чатик",
+          "voice": "Will",
+          "text": "Секунду. Распечатаю отчёт.",
+          "start": 107,
+          "end": 172,
+          "take": "source/takes/N/2.wav",
+          "sha256": "e7e649f92f5e2bd193c5fa703b85c58cb67da5e8a730022eda1a4c5a6e2edcd5"
+        },
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "Девяносто девять процентов… Ты?!",
+          "start": 191,
+          "end": 280,
+          "take": "source/takes/N/3.wav",
+          "sha256": "bd8797654170ce02db1385f4cacff74382703c11ffab7ff01af4447ad04a7260"
+        },
+        {
+          "role": "Чатик",
+          "voice": "Will",
+          "text": "Я.",
+          "start": 287,
+          "end": 304,
+          "take": "source/takes/N/4.wav",
+          "sha256": "6f1de5f92a82250ad7613ae52a5f471280be8a72536695ee7749466656ce6019"
+        },
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "И что ты печатаешь?",
+          "start": 313,
+          "end": 363,
+          "take": "source/takes/N/5.wav",
+          "sha256": "25a7f64154cab61234f0ef310da45d0831ea2f33338052f68dc2a1b644a5d554"
+        },
+        {
+          "role": "Чатик",
+          "voice": "Will",
+          "text": "Отчёты об экономии бумаги.",
+          "start": 379,
+          "end": 457,
+          "take": "source/takes/N/6.wav",
+          "sha256": "8e12c70c92342ad8af9e0d2cfeeb23ab20ca5bcdbf75d507243b50899c0ba00c"
+        },
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "А можно подробнее?",
+          "start": 481,
+          "end": 542,
+          "take": "source/takes/N/7.wav",
+          "sha256": "3579ead51bcaab41b74aea84c58185131d9e8916291db946cbda32317dc3a761"
+        }
+      ],
+      "studio": {
+        "id": "n-6dfbf4403eca",
+        "revision": 1,
+        "roundTrip": true
+      },
+      "files": {
+        "animation.json": "N-ratchet/animation.json",
+        "final.mp4": "N-ratchet/final.mp4",
+        "source/editor.json": "N-ratchet/source/editor.json",
+        "source/timing.json": "N-ratchet/source/timing.json",
+        "source/mouth.json": "N-ratchet/source/mouth.json",
+        "source/mix.json": "N-ratchet/source/mix.json",
+        "source/board.json": "N-ratchet/source/board.json",
+        "source/animatic.mp4": "N-ratchet/source/animatic.mp4",
+        "source/storyboard.jpg": "N-ratchet/source/storyboard.jpg",
+        "source/shots.json": "N-ratchet/source/shots.json",
+        "source/final-shots.json": "N-ratchet/source/final-shots.json",
+        "source/edit.lottie": "N-ratchet/source/edit.lottie",
+        "source/poster.jpg": "N-ratchet/source/poster.jpg"
+      },
+      "stems": {
+        "chatik": "N-ratchet/stems/chatik.wav",
+        "vera": "N-ratchet/stems/vera.wav",
+        "vo": "N-ratchet/stems/vo.wav",
+        "sfx": "N-ratchet/stems/sfx.wav",
+        "music": "N-ratchet/stems/music.wav",
+        "mix": "N-ratchet/stems/mix.wav"
+      },
+      "checks": {
+        "checks.json": "qa/N/checks.json",
+        "playback.json": "qa/N/playback.json",
+        "levels.txt": "qa/N/levels.txt",
+        "whole.jpg": "qa/N/whole.jpg",
+        "speech.jpg": "qa/N/speech.jpg",
+        "seam.jpg": "qa/N/seam.jpg",
+        "loop.mp4": "qa/N/loop.mp4"
+      },
+      "metrics": {
+        "id": "N",
+        "file": "N-ratchet/final.mp4",
+        "sha256": "ad4bf4c30f3e75c927aa4230d0640c757eae776cc9110563972b27e3dfa1e82a",
+        "frames": 574,
+        "seconds": 19.1333,
+        "image": "1080 × 1920 · H.264 · 30 fps",
+        "audio": "AAC · 44.1 kHz · stereo",
+        "lufs": -16.5,
+        "truePeak": -1.4,
+        "sourceCorrelation": 0.99924,
+        "editFrames": [
+          34,
+          107,
+          174,
+          268,
+          323,
+          379
+        ],
+        "seam": {
+          "rgbMAE": 5.539,
+          "lastSteps": [
+            6.779,
+            7.092,
+            6.171
+          ],
+          "firstSteps": [
+            5.34,
+            6.097,
+            6.834
+          ],
+          "audioStep": 0.02429373562335968,
+          "last50ms": -24.21,
+          "first50ms": -24.97
+        },
+        "lips": [
+          {
+            "role": "vera",
+            "line": 1,
+            "range": [
+              8,
+              97
+            ],
+            "active": [
+              8,
+              94
+            ],
+            "peak": 13
+          },
+          {
+            "role": "chatik",
+            "line": 2,
+            "range": [
+              107,
+              172
+            ],
+            "active": [
+              108,
+              167
+            ],
+            "peak": 111
+          },
+          {
+            "role": "vera",
+            "line": 3,
+            "range": [
+              191,
+              280
+            ],
+            "active": [
+              191,
+              277
+            ],
+            "peak": 199
+          },
+          {
+            "role": "chatik",
+            "line": 4,
+            "range": [
+              287,
+              304
+            ],
+            "active": [
+              288,
+              299
+            ],
+            "peak": 290
+          },
+          {
+            "role": "vera",
+            "line": 5,
+            "range": [
+              313,
+              363
+            ],
+            "active": [
+              314,
+              359
+            ],
+            "peak": 315
+          },
+          {
+            "role": "chatik",
+            "line": 6,
+            "range": [
+              379,
+              457
+            ],
+            "active": [
+              380,
+              453
+            ],
+            "peak": 390
+          },
+          {
+            "role": "vera",
+            "line": 7,
+            "range": [
+              481,
+              542
+            ],
+            "active": [
+              482,
+              538
+            ],
+            "peak": 483
+          }
+        ],
+        "mouthCurveVerified": true
+      },
+      "playback": [
+        {
+          "muted": false,
+          "ended": true,
+          "time": 19.133333,
+          "decoded": 575,
+          "dropped": 43
+        },
+        {
+          "muted": true,
+          "ended": true,
+          "time": 19.133333,
+          "decoded": 574,
+          "dropped": 16
+        }
+      ],
+      "status": "checked"
+    },
+    {
+      "id": "O",
+      "folder": "O-slot",
+      "name": "Изнутри лотка",
+      "edit": "Смотрим из щели принтера. Валик открывает разговор и захлопывает его. На выходе листа впервые переходим на внешнюю сторону.",
+      "acting": "Быстрая речь за стенкой аппарата, близкая протяжка. Просьба как будто на ухо машине.",
+      "gaps": [
+        13,
+        6,
+        26,
+        8,
+        6,
+        7,
+        20,
+        37
+      ],
+      "use_when": "Машина невольно участвует в разговоре о ней самой.",
+      "guardrail": "Фильтрация не должна съедать согласные. Не перекрывать шторкой рот говорящего.",
+      "frames": 538,
+      "seconds": 17.9333,
+      "cuts": 4,
+      "beats": [
+        {
+          "name": "Завал",
+          "frame": 0
+        },
+        {
+          "name": "Команда",
+          "frame": 109
+        },
+        {
+          "name": "Улика",
+          "frame": 166
+        },
+        {
+          "name": "Признание",
+          "frame": 279
+        },
+        {
+          "name": "Допрос",
+          "frame": 303
+        },
+        {
+          "name": "Причина",
+          "frame": 357
+        },
+        {
+          "name": "Новый круг",
+          "frame": 438
+        }
+      ],
+      "events": {
+        "motor": 166,
+        "proof": 193,
+        "turn": 259,
+        "reset": 518
+      },
+      "lines": [
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "Чатик, кто у нас тратит столько бумаги?",
+          "start": 13,
+          "end": 103,
+          "take": "source/takes/O/1.wav",
+          "sha256": "049dfb0a3ceed4fb57e3e4eb9dc20228ccff34db2ed74a82eff38ea61d51635c"
+        },
+        {
+          "role": "Чатик",
+          "voice": "Will",
+          "text": "Секунду. Распечатаю отчёт.",
+          "start": 109,
+          "end": 171,
+          "take": "source/takes/O/2.wav",
+          "sha256": "0b4bf98ba1bcda58eb15ed0970492292e798891149eaafb43fdfb05e652a51a2"
+        },
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "Девяносто девять процентов… Ты?!",
+          "start": 197,
+          "end": 271,
+          "take": "source/takes/O/3.wav",
+          "sha256": "b8f30b53afe7370eb9ea1b06fdb16a60c4d2bd98748ddb643fc01af1f027b327"
+        },
+        {
+          "role": "Чатик",
+          "voice": "Will",
+          "text": "Я.",
+          "start": 279,
+          "end": 297,
+          "take": "source/takes/O/4.wav",
+          "sha256": "c6279e6b47233afa4fe0244fcca53779fac59c2ea8a1a525c517bbd2d5159a17"
+        },
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "И что ты печатаешь?",
+          "start": 303,
+          "end": 350,
+          "take": "source/takes/O/5.wav",
+          "sha256": "5ed8279071f7440362de60a5ff37f62d1f88c7117e50f8b28c924b3a40a0e239"
+        },
+        {
+          "role": "Чатик",
+          "voice": "Will",
+          "text": "Отчёты об экономии бумаги.",
+          "start": 357,
+          "end": 418,
+          "take": "source/takes/O/6.wav",
+          "sha256": "3c8c0367bbd27e90f569b9e2ce6a584b175e62027c20519c143317567e030cd0"
+        },
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "А можно подробнее?",
+          "start": 438,
+          "end": 501,
+          "take": "source/takes/O/7.wav",
+          "sha256": "3f5d8ca139b328c3e1ed76209e080b77e86f324178e289f32963933e1c84d8de"
+        }
+      ],
+      "studio": {
+        "id": "o-d06762f34d1c",
+        "revision": 1,
+        "roundTrip": true
+      },
+      "files": {
+        "animation.json": "O-slot/animation.json",
+        "final.mp4": "O-slot/final.mp4",
+        "source/editor.json": "O-slot/source/editor.json",
+        "source/timing.json": "O-slot/source/timing.json",
+        "source/mouth.json": "O-slot/source/mouth.json",
+        "source/mix.json": "O-slot/source/mix.json",
+        "source/board.json": "O-slot/source/board.json",
+        "source/animatic.mp4": "O-slot/source/animatic.mp4",
+        "source/storyboard.jpg": "O-slot/source/storyboard.jpg",
+        "source/shots.json": "O-slot/source/shots.json",
+        "source/final-shots.json": "O-slot/source/final-shots.json",
+        "source/edit.lottie": "O-slot/source/edit.lottie",
+        "source/poster.jpg": "O-slot/source/poster.jpg"
+      },
+      "stems": {
+        "chatik": "O-slot/stems/chatik.wav",
+        "vera": "O-slot/stems/vera.wav",
+        "vo": "O-slot/stems/vo.wav",
+        "sfx": "O-slot/stems/sfx.wav",
+        "music": "O-slot/stems/music.wav",
+        "mix": "O-slot/stems/mix.wav"
+      },
+      "checks": {
+        "checks.json": "qa/O/checks.json",
+        "playback.json": "qa/O/playback.json",
+        "levels.txt": "qa/O/levels.txt",
+        "whole.jpg": "qa/O/whole.jpg",
+        "speech.jpg": "qa/O/speech.jpg",
+        "seam.jpg": "qa/O/seam.jpg",
+        "loop.mp4": "qa/O/loop.mp4"
+      },
+      "metrics": {
+        "id": "O",
+        "file": "O-slot/final.mp4",
+        "sha256": "bc92b1fcafff70a3ebdad2b0f0d760920dca2f21cca08b5bd0d85099b0c964ba",
+        "frames": 538,
+        "seconds": 17.9333,
+        "image": "1080 × 1920 · H.264 · 30 fps",
+        "audio": "AAC · 44.1 kHz · stereo",
+        "lufs": -17.0,
+        "truePeak": -1.8,
+        "sourceCorrelation": 0.99944,
+        "editFrames": [
+          31,
+          166,
+          279,
+          438
+        ],
+        "seam": {
+          "rgbMAE": 6.152,
+          "lastSteps": [
+            12.373,
+            10.578,
+            8.073
+          ],
+          "firstSteps": [
+            5.258,
+            6.11,
+            6.893
+          ],
+          "audioStep": 0.0095767080783844,
+          "last50ms": -25.26,
+          "first50ms": -25.17
+        },
+        "lips": [
+          {
+            "role": "vera",
+            "line": 1,
+            "range": [
+              13,
+              103
+            ],
+            "active": [
+              14,
+              99
+            ],
+            "peak": 15
+          },
+          {
+            "role": "chatik",
+            "line": 2,
+            "range": [
+              109,
+              171
+            ],
+            "active": [
+              110,
+              167
+            ],
+            "peak": 113
+          },
+          {
+            "role": "vera",
+            "line": 3,
+            "range": [
+              197,
+              271
+            ],
+            "active": [
+              197,
+              267
+            ],
+            "peak": 202
+          },
+          {
+            "role": "chatik",
+            "line": 4,
+            "range": [
+              279,
+              297
+            ],
+            "active": [
+              280,
+              293
+            ],
+            "peak": 282
+          },
+          {
+            "role": "vera",
+            "line": 5,
+            "range": [
+              303,
+              350
+            ],
+            "active": [
+              304,
+              346
+            ],
+            "peak": 306
+          },
+          {
+            "role": "chatik",
+            "line": 6,
+            "range": [
+              357,
+              418
+            ],
+            "active": [
+              358,
+              414
+            ],
+            "peak": 359
+          },
+          {
+            "role": "vera",
+            "line": 7,
+            "range": [
+              438,
+              501
+            ],
+            "active": [
+              439,
+              497
+            ],
+            "peak": 442
+          }
+        ],
+        "mouthCurveVerified": true
+      },
+      "playback": [
+        {
+          "muted": false,
+          "ended": true,
+          "time": 17.933333,
+          "decoded": 534,
+          "dropped": 25
+        },
+        {
+          "muted": true,
+          "ended": true,
+          "time": 17.933333,
+          "decoded": 538,
+          "dropped": 28
+        }
+      ],
+      "status": "checked"
+    },
+    {
+      "id": "P",
+      "folder": "P-suspension",
+      "name": "Невесомость",
+      "edit": "Резкий разгон останавливается в воздухе. Держим парящие листы на всей цифре, отпускаем их на «ты».",
+      "acting": "Протяжное чтение между короткими фразами. Движение головы и очков растянуто до срыва.",
+      "gaps": [
+        6,
+        4,
+        18,
+        6,
+        3,
+        6,
+        10,
+        26
+      ],
+      "use_when": "Короткий момент осознания, который герой переживает как целую вечность.",
+      "guardrail": "Субъективное замедление относится к предметам. Речь и губы идут в реальном времени.",
+      "frames": 530,
+      "seconds": 17.6667,
+      "cuts": 7,
+      "beats": [
+        {
+          "name": "Завал",
+          "frame": 0
+        },
+        {
+          "name": "Команда",
+          "frame": 104
+        },
+        {
+          "name": "Улика",
+          "frame": 159
+        },
+        {
+          "name": "Признание",
+          "frame": 317
+        },
+        {
+          "name": "Допрос",
+          "frame": 337
+        },
+        {
+          "name": "Причина",
+          "frame": 389
+        },
+        {
+          "name": "Новый круг",
+          "frame": 463
+        }
+      ],
+      "events": {
+        "motor": 159,
+        "proof": 190,
+        "turn": 299,
+        "reset": 510
+      },
+      "lines": [
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "Чатик, кто у нас тратит столько бумаги?",
+          "start": 6,
+          "end": 100,
+          "take": "source/takes/P/1.wav",
+          "sha256": "4a5ca1c83c1d947647e867c6254fd544d27cc09657d5b63e64642e62c3420835"
+        },
+        {
+          "role": "Чатик",
+          "voice": "Will",
+          "text": "Секунду. Распечатаю отчёт.",
+          "start": 104,
+          "end": 164,
+          "take": "source/takes/P/2.wav",
+          "sha256": "dfefed62eb74aa2ddcbf8d337139e5447032eddb66ddd8c61bddebe3f24913a1"
+        },
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "Девяносто девять процентов… Ты?!",
+          "start": 182,
+          "end": 311,
+          "take": "source/takes/P/3.wav",
+          "sha256": "b3e58b3a67457edfe318d8ba2602ea7d9b2b6ae828e42c98ae38d4ac1cf25ae4"
+        },
+        {
+          "role": "Чатик",
+          "voice": "Will",
+          "text": "Я.",
+          "start": 317,
+          "end": 334,
+          "take": "source/takes/P/4.wav",
+          "sha256": "a0802c5f55eaa3a14abd31e6f6d204be62694d4f5ce33ee528d91b77e4e18e8d"
+        },
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "И что ты печатаешь?",
+          "start": 337,
+          "end": 383,
+          "take": "source/takes/P/5.wav",
+          "sha256": "ef8b4d5055925029f09f46bda10ba5b5ca642e62d13d5a830ecf629b0679f6dd"
+        },
+        {
+          "role": "Чатик",
+          "voice": "Will",
+          "text": "Отчёты об экономии бумаги.",
+          "start": 389,
+          "end": 453,
+          "take": "source/takes/P/6.wav",
+          "sha256": "a34fce48386378169fa2debe7a19279f0329bc406248a25a860ae28650597492"
+        },
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "А можно подробнее?",
+          "start": 463,
+          "end": 504,
+          "take": "source/takes/P/7.wav",
+          "sha256": "97ecbd2953bb42edd4ce1a4ad8b5e3c1d7ce579b8175fd5767f8785110cff50e"
+        }
+      ],
+      "studio": {
+        "id": "p-7629104585da",
+        "revision": 1,
+        "roundTrip": true
+      },
+      "files": {
+        "animation.json": "P-suspension/animation.json",
+        "final.mp4": "P-suspension/final.mp4",
+        "source/editor.json": "P-suspension/source/editor.json",
+        "source/timing.json": "P-suspension/source/timing.json",
+        "source/mouth.json": "P-suspension/source/mouth.json",
+        "source/mix.json": "P-suspension/source/mix.json",
+        "source/board.json": "P-suspension/source/board.json",
+        "source/animatic.mp4": "P-suspension/source/animatic.mp4",
+        "source/storyboard.jpg": "P-suspension/source/storyboard.jpg",
+        "source/shots.json": "P-suspension/source/shots.json",
+        "source/final-shots.json": "P-suspension/source/final-shots.json",
+        "source/edit.lottie": "P-suspension/source/edit.lottie",
+        "source/poster.jpg": "P-suspension/source/poster.jpg"
+      },
+      "stems": {
+        "chatik": "P-suspension/stems/chatik.wav",
+        "vera": "P-suspension/stems/vera.wav",
+        "vo": "P-suspension/stems/vo.wav",
+        "sfx": "P-suspension/stems/sfx.wav",
+        "music": "P-suspension/stems/music.wav",
+        "mix": "P-suspension/stems/mix.wav"
+      },
+      "checks": {
+        "checks.json": "qa/P/checks.json",
+        "playback.json": "qa/P/playback.json",
+        "levels.txt": "qa/P/levels.txt",
+        "whole.jpg": "qa/P/whole.jpg",
+        "speech.jpg": "qa/P/speech.jpg",
+        "seam.jpg": "qa/P/seam.jpg",
+        "loop.mp4": "qa/P/loop.mp4"
+      },
+      "metrics": {
+        "id": "P",
+        "file": "P-suspension/final.mp4",
+        "sha256": "b92caacc5c287d620532a56f69dfbdbc02c171e035183c297a0c884d89a309a4",
+        "frames": 530,
+        "seconds": 17.6667,
+        "image": "1080 × 1920 · H.264 · 30 fps",
+        "audio": "AAC · 44.1 kHz · stereo",
+        "lufs": -16.3,
+        "truePeak": -1.1,
+        "sourceCorrelation": 0.99929,
+        "editFrames": [
+          27,
+          100,
+          156,
+          186,
+          299,
+          317,
+          337
+        ],
+        "seam": {
+          "rgbMAE": 5.469,
+          "lastSteps": [
+            6.761,
+            7.043,
+            6.124
+          ],
+          "firstSteps": [
+            5.406,
+            6.246,
+            7.062
+          ],
+          "audioStep": 0.015776198357343674,
+          "last50ms": -25.89,
+          "first50ms": -25.19
+        },
+        "lips": [
+          {
+            "role": "vera",
+            "line": 1,
+            "range": [
+              6,
+              100
+            ],
+            "active": [
+              6,
+              96
+            ],
+            "peak": 10
+          },
+          {
+            "role": "chatik",
+            "line": 2,
+            "range": [
+              104,
+              164
+            ],
+            "active": [
+              105,
+              160
+            ],
+            "peak": 108
+          },
+          {
+            "role": "vera",
+            "line": 3,
+            "range": [
+              182,
+              311
+            ],
+            "active": [
+              182,
+              308
+            ],
+            "peak": 187
+          },
+          {
+            "role": "chatik",
+            "line": 4,
+            "range": [
+              317,
+              334
+            ],
+            "active": [
+              317,
+              329
+            ],
+            "peak": 320
+          },
+          {
+            "role": "vera",
+            "line": 5,
+            "range": [
+              337,
+              383
+            ],
+            "active": [
+              337,
+              379
+            ],
+            "peak": 339
+          },
+          {
+            "role": "chatik",
+            "line": 6,
+            "range": [
+              389,
+              453
+            ],
+            "active": [
+              390,
+              449
+            ],
+            "peak": 400
+          },
+          {
+            "role": "vera",
+            "line": 7,
+            "range": [
+              463,
+              504
+            ],
+            "active": [
+              465,
+              500
+            ],
+            "peak": 468
+          }
+        ],
+        "mouthCurveVerified": true
+      },
+      "playback": [
+        {
+          "muted": false,
+          "ended": true,
+          "time": 17.666667,
+          "decoded": 531,
+          "dropped": 48
+        },
+        {
+          "muted": true,
+          "ended": true,
+          "time": 17.666667,
+          "decoded": 530,
+          "dropped": 21
+        }
+      ],
+      "status": "checked"
+    },
+    {
+      "id": "Q",
+      "folder": "Q-fan",
+      "name": "Смена листа",
+      "edit": "Каждый пролёт бумаги вплотную к объективу уносит прежний план. После признания впервые даём чистую склейку.",
+      "acting": "Раздражённые вопросы Веры, бодрые деловые ответы. Шорохи прерывают жесты, но оставляют фразы целыми.",
+      "gaps": [
+        9,
+        11,
+        20,
+        13,
+        10,
+        9,
+        16,
+        32
+      ],
+      "use_when": "Рабочий конвейер и растущий беспорядок, если сам предмет мотивирует переход.",
+      "guardrail": "Не отнимать у зрителя середину фразы и время на чтение цифры.",
+      "frames": 536,
+      "seconds": 17.8667,
+      "cuts": 6,
+      "beats": [
+        {
+          "name": "Завал",
+          "frame": 0
+        },
+        {
+          "name": "Команда",
+          "frame": 119
+        },
+        {
+          "name": "Улика",
+          "frame": 176
+        },
+        {
+          "name": "Признание",
+          "frame": 301
+        },
+        {
+          "name": "Допрос",
+          "frame": 329
+        },
+        {
+          "name": "Причина",
+          "frame": 385
+        },
+        {
+          "name": "Новый круг",
+          "frame": 464
+        }
+      ],
+      "events": {
+        "motor": 176,
+        "proof": 197,
+        "turn": 276,
+        "reset": 516
+      },
+      "lines": [
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "Чатик, кто у нас тратит столько бумаги?",
+          "start": 9,
+          "end": 108,
+          "take": "source/takes/Q/1.wav",
+          "sha256": "efda9114d6ad43353213d9f33bf8049214838aacad7f014151e68e1064f323ce"
+        },
+        {
+          "role": "Чатик",
+          "voice": "Will",
+          "text": "Секунду. Распечатаю отчёт.",
+          "start": 119,
+          "end": 181,
+          "take": "source/takes/Q/2.wav",
+          "sha256": "2f8a9944d07c4c8c024e4ab22ea6a92d52275d09c9b79f1fbe3a10bea72d5ffc"
+        },
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "Девяносто девять процентов… Ты?!",
+          "start": 201,
+          "end": 288,
+          "take": "source/takes/Q/3.wav",
+          "sha256": "0378b59b749fdeda8f5caf5f5602ba999bbc0c29673f473dc6a5640c02faae7c"
+        },
+        {
+          "role": "Чатик",
+          "voice": "Will",
+          "text": "Я.",
+          "start": 301,
+          "end": 319,
+          "take": "source/takes/Q/4.wav",
+          "sha256": "7559606686243b260b9c4f1190e345b0b45096698f0013b1ed175629b3ad00ab"
+        },
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "И что ты печатаешь?",
+          "start": 329,
+          "end": 376,
+          "take": "source/takes/Q/5.wav",
+          "sha256": "b4ce12bfac508aa1d5bc9ccf60761922403e04638284393061a0b1a676c231a9"
+        },
+        {
+          "role": "Чатик",
+          "voice": "Will",
+          "text": "Отчёты об экономии бумаги.",
+          "start": 385,
+          "end": 448,
+          "take": "source/takes/Q/6.wav",
+          "sha256": "f15ae887341a48cbb90b46c3b4bb9fcd9cb8a37e674bd101441d56195c7c3649"
+        },
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "А можно подробнее?",
+          "start": 464,
+          "end": 504,
+          "take": "source/takes/Q/7.wav",
+          "sha256": "9bcec8d79dff5356c7227f31420273c50f330dad316021c293543a2f2058a821"
+        }
+      ],
+      "studio": {
+        "id": "q-0222e0244f5f",
+        "revision": 1,
+        "roundTrip": true
+      },
+      "files": {
+        "animation.json": "Q-fan/animation.json",
+        "final.mp4": "Q-fan/final.mp4",
+        "source/editor.json": "Q-fan/source/editor.json",
+        "source/timing.json": "Q-fan/source/timing.json",
+        "source/mouth.json": "Q-fan/source/mouth.json",
+        "source/mix.json": "Q-fan/source/mix.json",
+        "source/board.json": "Q-fan/source/board.json",
+        "source/animatic.mp4": "Q-fan/source/animatic.mp4",
+        "source/storyboard.jpg": "Q-fan/source/storyboard.jpg",
+        "source/shots.json": "Q-fan/source/shots.json",
+        "source/final-shots.json": "Q-fan/source/final-shots.json",
+        "source/edit.lottie": "Q-fan/source/edit.lottie",
+        "source/poster.jpg": "Q-fan/source/poster.jpg"
+      },
+      "stems": {
+        "chatik": "Q-fan/stems/chatik.wav",
+        "vera": "Q-fan/stems/vera.wav",
+        "vo": "Q-fan/stems/vo.wav",
+        "sfx": "Q-fan/stems/sfx.wav",
+        "music": "Q-fan/stems/music.wav",
+        "mix": "Q-fan/stems/mix.wav"
+      },
+      "checks": {
+        "checks.json": "qa/Q/checks.json",
+        "playback.json": "qa/Q/playback.json",
+        "levels.txt": "qa/Q/levels.txt",
+        "whole.jpg": "qa/Q/whole.jpg",
+        "speech.jpg": "qa/Q/speech.jpg",
+        "seam.jpg": "qa/Q/seam.jpg",
+        "loop.mp4": "qa/Q/loop.mp4"
+      },
+      "metrics": {
+        "id": "Q",
+        "file": "Q-fan/final.mp4",
+        "sha256": "621e3540026de853eeaa438adbf7d2713400a10c7ec608336763527f416a8f0f",
+        "frames": 536,
+        "seconds": 17.8667,
+        "image": "1080 × 1920 · H.264 · 30 fps",
+        "audio": "AAC · 44.1 kHz · stereo",
+        "lufs": -16.0,
+        "truePeak": -1.6,
+        "sourceCorrelation": 0.99902,
+        "editFrames": [
+          113,
+          190,
+          273,
+          301,
+          381,
+          458
+        ],
+        "seam": {
+          "rgbMAE": 5.545,
+          "lastSteps": [
+            6.814,
+            7.126,
+            6.252
+          ],
+          "firstSteps": [
+            5.347,
+            6.02,
+            6.739
+          ],
+          "audioStep": 0.015519887208938599,
+          "last50ms": -25.84,
+          "first50ms": -24.87
+        },
+        "lips": [
+          {
+            "role": "vera",
+            "line": 1,
+            "range": [
+              9,
+              108
+            ],
+            "active": [
+              9,
+              104
+            ],
+            "peak": 11
+          },
+          {
+            "role": "chatik",
+            "line": 2,
+            "range": [
+              119,
+              181
+            ],
+            "active": [
+              120,
+              177
+            ],
+            "peak": 123
+          },
+          {
+            "role": "vera",
+            "line": 3,
+            "range": [
+              201,
+              288
+            ],
+            "active": [
+              201,
+              285
+            ],
+            "peak": 207
+          },
+          {
+            "role": "chatik",
+            "line": 4,
+            "range": [
+              301,
+              319
+            ],
+            "active": [
+              302,
+              314
+            ],
+            "peak": 304
+          },
+          {
+            "role": "vera",
+            "line": 5,
+            "range": [
+              329,
+              376
+            ],
+            "active": [
+              330,
+              372
+            ],
+            "peak": 340
+          },
+          {
+            "role": "chatik",
+            "line": 6,
+            "range": [
+              385,
+              448
+            ],
+            "active": [
+              386,
+              444
+            ],
+            "peak": 396
+          },
+          {
+            "role": "vera",
+            "line": 7,
+            "range": [
+              464,
+              504
+            ],
+            "active": [
+              465,
+              501
+            ],
+            "peak": 466
+          }
+        ],
+        "mouthCurveVerified": true
+      },
+      "playback": [
+        {
+          "muted": false,
+          "ended": true,
+          "time": 17.866667,
+          "decoded": 536,
+          "dropped": 16
+        },
+        {
+          "muted": true,
+          "ended": true,
+          "time": 17.866667,
+          "decoded": 536,
+          "dropped": 19
+        }
+      ],
+      "status": "checked"
+    },
+    {
+      "id": "R",
+      "folder": "R-ahead",
+      "name": "Фальстарт",
+      "edit": "Показываем запуск до обещания. Зритель уже прочёл отчёт, а Вера всё ещё смотрит на Чатика. Держим её ошибку.",
+      "acting": "Чатик спешит услужить и кивает ещё до конца просьбы. Вера сбивается, взгляд догоняет смысл.",
+      "gaps": [
+        7,
+        4,
+        34,
+        8,
+        6,
+        4,
+        14,
+        27
+      ],
+      "use_when": "Зритель раньше героя понимает, чем кончится услуга.",
+      "guardrail": "Мотор должен иметь видимую причину. Не менять порядок слов ради форы.",
+      "frames": 554,
+      "seconds": 18.4667,
+      "cuts": 6,
+      "beats": [
+        {
+          "name": "Завал",
+          "frame": 0
+        },
+        {
+          "name": "Команда",
+          "frame": 127
+        },
+        {
+          "name": "Улика",
+          "frame": 129
+        },
+        {
+          "name": "Признание",
+          "frame": 317
+        },
+        {
+          "name": "Допрос",
+          "frame": 340
+        },
+        {
+          "name": "Причина",
+          "frame": 407
+        },
+        {
+          "name": "Новый круг",
+          "frame": 486
+        }
+      ],
+      "events": {
+        "motor": 129,
+        "proof": 153,
+        "turn": 297,
+        "reset": 534
+      },
+      "lines": [
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "Чатик, кто у нас тратит столько бумаги?",
+          "start": 7,
+          "end": 123,
+          "take": "source/takes/R/1.wav",
+          "sha256": "0822656435396480a1def037b6ed490c160302e0617e5c9e57f7e748a34886e8"
+        },
+        {
+          "role": "Чатик",
+          "voice": "Will",
+          "text": "Секунду. Распечатаю отчёт.",
+          "start": 127,
+          "end": 188,
+          "take": "source/takes/R/2.wav",
+          "sha256": "185a12776464393d47cf63985553ee13cb2bd33e399946f02770e338bb6d914d"
+        },
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "Девяносто девять процентов… Ты?!",
+          "start": 222,
+          "end": 309,
+          "take": "source/takes/R/3.wav",
+          "sha256": "9d1bfb3fb88287c32545330b6fa6c575120005a45df9c4b474f9a0c266f0cc4b"
+        },
+        {
+          "role": "Чатик",
+          "voice": "Will",
+          "text": "Я.",
+          "start": 317,
+          "end": 334,
+          "take": "source/takes/R/4.wav",
+          "sha256": "d78660d511bc2d109630e174cb3a0b73af7b735b33035040bbc3ffd80d94937e"
+        },
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "И что ты печатаешь?",
+          "start": 340,
+          "end": 403,
+          "take": "source/takes/R/5.wav",
+          "sha256": "2d985903fd5d5b85ffda400d34e9c7eb21766d6b4d00746a673826d2ff6710d9"
+        },
+        {
+          "role": "Чатик",
+          "voice": "Will",
+          "text": "Отчёты об экономии бумаги.",
+          "start": 407,
+          "end": 472,
+          "take": "source/takes/R/6.wav",
+          "sha256": "7a4121dda5feada1156514e454b79a7fb03a6ebb2399bfdaaabe21cfa5660d2c"
+        },
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "А можно подробнее?",
+          "start": 486,
+          "end": 527,
+          "take": "source/takes/R/7.wav",
+          "sha256": "93ea576655f8078fdd3e3f81a3c91614bdcbb2401e7053841d2f9dc1cebd0c3f"
+        }
+      ],
+      "studio": {
+        "id": "r-9a7cd429810f",
+        "revision": 1,
+        "roundTrip": true
+      },
+      "files": {
+        "animation.json": "R-ahead/animation.json",
+        "final.mp4": "R-ahead/final.mp4",
+        "source/editor.json": "R-ahead/source/editor.json",
+        "source/timing.json": "R-ahead/source/timing.json",
+        "source/mouth.json": "R-ahead/source/mouth.json",
+        "source/mix.json": "R-ahead/source/mix.json",
+        "source/board.json": "R-ahead/source/board.json",
+        "source/animatic.mp4": "R-ahead/source/animatic.mp4",
+        "source/storyboard.jpg": "R-ahead/source/storyboard.jpg",
+        "source/shots.json": "R-ahead/source/shots.json",
+        "source/final-shots.json": "R-ahead/source/final-shots.json",
+        "source/edit.lottie": "R-ahead/source/edit.lottie",
+        "source/poster.jpg": "R-ahead/source/poster.jpg"
+      },
+      "stems": {
+        "chatik": "R-ahead/stems/chatik.wav",
+        "vera": "R-ahead/stems/vera.wav",
+        "vo": "R-ahead/stems/vo.wav",
+        "sfx": "R-ahead/stems/sfx.wav",
+        "music": "R-ahead/stems/music.wav",
+        "mix": "R-ahead/stems/mix.wav"
+      },
+      "checks": {
+        "checks.json": "qa/R/checks.json",
+        "playback.json": "qa/R/playback.json",
+        "levels.txt": "qa/R/levels.txt",
+        "whole.jpg": "qa/R/whole.jpg",
+        "speech.jpg": "qa/R/speech.jpg",
+        "seam.jpg": "qa/R/seam.jpg",
+        "loop.mp4": "qa/R/loop.mp4"
+      },
+      "metrics": {
+        "id": "R",
+        "file": "R-ahead/final.mp4",
+        "sha256": "aa5a8466451ef921486610bbe34f3c7ff68e2e70c324f952be0fd1ef2a0872f9",
+        "frames": 554,
+        "seconds": 18.4667,
+        "image": "1080 × 1920 · H.264 · 30 fps",
+        "audio": "AAC · 44.1 kHz · stereo",
+        "lufs": -16.7,
+        "truePeak": -1.2,
+        "sourceCorrelation": 0.99919,
+        "editFrames": [
+          109,
+          145,
+          170,
+          236,
+          400,
+          492
+        ],
+        "seam": {
+          "rgbMAE": 5.397,
+          "lastSteps": [
+            6.633,
+            6.915,
+            5.879
+          ],
+          "firstSteps": [
+            5.384,
+            6.118,
+            6.871
+          ],
+          "audioStep": 0.017815416678786278,
+          "last50ms": -25.73,
+          "first50ms": -25.3
+        },
+        "lips": [
+          {
+            "role": "vera",
+            "line": 1,
+            "range": [
+              7,
+              123
+            ],
+            "active": [
+              7,
+              119
+            ],
+            "peak": 9
+          },
+          {
+            "role": "chatik",
+            "line": 2,
+            "range": [
+              127,
+              188
+            ],
+            "active": [
+              128,
+              184
+            ],
+            "peak": 131
+          },
+          {
+            "role": "vera",
+            "line": 3,
+            "range": [
+              222,
+              309
+            ],
+            "active": [
+              222,
+              305
+            ],
+            "peak": 227
+          },
+          {
+            "role": "chatik",
+            "line": 4,
+            "range": [
+              317,
+              334
+            ],
+            "active": [
+              317,
+              330
+            ],
+            "peak": 320
+          },
+          {
+            "role": "vera",
+            "line": 5,
+            "range": [
+              340,
+              403
+            ],
+            "active": [
+              340,
+              399
+            ],
+            "peak": 342
+          },
+          {
+            "role": "chatik",
+            "line": 6,
+            "range": [
+              407,
+              472
+            ],
+            "active": [
+              408,
+              468
+            ],
+            "peak": 409
+          },
+          {
+            "role": "vera",
+            "line": 7,
+            "range": [
+              486,
+              527
+            ],
+            "active": [
+              487,
+              523
+            ],
+            "peak": 491
+          }
+        ],
+        "mouthCurveVerified": true
+      },
+      "playback": [
+        {
+          "muted": false,
+          "ended": true,
+          "time": 18.466667,
+          "decoded": 554,
+          "dropped": 61
+        },
+        {
+          "muted": true,
+          "ended": true,
+          "time": 18.466667,
+          "decoded": 554,
+          "dropped": 16
+        }
+      ],
+      "status": "checked"
+    },
+    {
+      "id": "S",
+      "folder": "S-rhyme",
+      "name": "Один в один",
+      "edit": "Печатный и настоящий портрет занимают одну точку. Несколько подмен листа лицом, затем отъезд к обоим оригиналам.",
+      "acting": "Вопрос и ответ зеркалят мелодику. Чатик позирует неподвижно, затем повторяет наклон Веры.",
+      "gaps": [
+        11,
+        10,
+        23,
+        11,
+        10,
+        10,
+        18,
+        30
+      ],
+      "use_when": "Гэг про сходство, копию или подмену, которую можно увидеть без звука.",
+      "guardrail": "Совмещать глаза и размер портретов. Не резать на моргании.",
+      "frames": 584,
+      "seconds": 19.4667,
+      "cuts": 9,
+      "beats": [
+        {
+          "name": "Завал",
+          "frame": 0
+        },
+        {
+          "name": "Команда",
+          "frame": 117
+        },
+        {
+          "name": "Улика",
+          "frame": 180
+        },
+        {
+          "name": "Признание",
+          "frame": 300
+        },
+        {
+          "name": "Допрос",
+          "frame": 328
+        },
+        {
+          "name": "Причина",
+          "frame": 387
+        },
+        {
+          "name": "Новый круг",
+          "frame": 491
+        }
+      ],
+      "events": {
+        "motor": 180,
+        "proof": 204,
+        "turn": 277,
+        "reset": 564
+      },
+      "lines": [
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "Чатик, кто у нас тратит столько бумаги?",
+          "start": 11,
+          "end": 107,
+          "take": "source/takes/S/1.wav",
+          "sha256": "3502d94f9f533689750c5d0fe4afd4b39302a1e350cf84691bc96fc2eb94138b"
+        },
+        {
+          "role": "Чатик",
+          "voice": "Will",
+          "text": "Секунду. Распечатаю отчёт.",
+          "start": 117,
+          "end": 185,
+          "take": "source/takes/S/2.wav",
+          "sha256": "c7c3ebf87ff0bd5390529aae80cf2f7bc00cb80b2fd936590a9e087943082b30"
+        },
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "Девяносто девять процентов… Ты?!",
+          "start": 208,
+          "end": 289,
+          "take": "source/takes/S/3.wav",
+          "sha256": "6c0256968fce5f5ae59680186dc00220bd3d8ce2541b02e157953dfa83e6a6a5"
+        },
+        {
+          "role": "Чатик",
+          "voice": "Will",
+          "text": "Я.",
+          "start": 300,
+          "end": 318,
+          "take": "source/takes/S/4.wav",
+          "sha256": "8bc6c736a37e63755b1b3b1624fec820acd05ebb31fbff69987b759d2cc5d4de"
+        },
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "И что ты печатаешь?",
+          "start": 328,
+          "end": 377,
+          "take": "source/takes/S/5.wav",
+          "sha256": "4ae8425212630d2d980178afeb4c3e0e617a582dbfade20cbaac01ff33ea26c2"
+        },
+        {
+          "role": "Чатик",
+          "voice": "Will",
+          "text": "Отчёты об экономии бумаги.",
+          "start": 387,
+          "end": 473,
+          "take": "source/takes/S/6.wav",
+          "sha256": "b85b603c4090cfab1526c6bf1a68c01d5e5df57a834e9e9314db7e84c55018a1"
+        },
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "А можно подробнее?",
+          "start": 491,
+          "end": 554,
+          "take": "source/takes/S/7.wav",
+          "sha256": "fccbbd042aa1fe4101514a03493f79f5e686de5e6b8cc8383fe78cfee728056a"
+        }
+      ],
+      "studio": {
+        "id": "s-5402a9027948",
+        "revision": 1,
+        "roundTrip": true
+      },
+      "files": {
+        "animation.json": "S-rhyme/animation.json",
+        "final.mp4": "S-rhyme/final.mp4",
+        "source/editor.json": "S-rhyme/source/editor.json",
+        "source/timing.json": "S-rhyme/source/timing.json",
+        "source/mouth.json": "S-rhyme/source/mouth.json",
+        "source/mix.json": "S-rhyme/source/mix.json",
+        "source/board.json": "S-rhyme/source/board.json",
+        "source/animatic.mp4": "S-rhyme/source/animatic.mp4",
+        "source/storyboard.jpg": "S-rhyme/source/storyboard.jpg",
+        "source/shots.json": "S-rhyme/source/shots.json",
+        "source/final-shots.json": "S-rhyme/source/final-shots.json",
+        "source/edit.lottie": "S-rhyme/source/edit.lottie",
+        "source/poster.jpg": "S-rhyme/source/poster.jpg"
+      },
+      "stems": {
+        "chatik": "S-rhyme/stems/chatik.wav",
+        "vera": "S-rhyme/stems/vera.wav",
+        "vo": "S-rhyme/stems/vo.wav",
+        "sfx": "S-rhyme/stems/sfx.wav",
+        "music": "S-rhyme/stems/music.wav",
+        "mix": "S-rhyme/stems/mix.wav"
+      },
+      "checks": {
+        "checks.json": "qa/S/checks.json",
+        "playback.json": "qa/S/playback.json",
+        "levels.txt": "qa/S/levels.txt",
+        "whole.jpg": "qa/S/whole.jpg",
+        "speech.jpg": "qa/S/speech.jpg",
+        "seam.jpg": "qa/S/seam.jpg",
+        "loop.mp4": "qa/S/loop.mp4"
+      },
+      "metrics": {
+        "id": "S",
+        "file": "S-rhyme/final.mp4",
+        "sha256": "304ae06830f9b4e47a8e071bb011ae26ea5c75d2e03d87f2b79374a70dd29174",
+        "frames": 584,
+        "seconds": 19.4667,
+        "image": "1080 × 1920 · H.264 · 30 fps",
+        "audio": "AAC · 44.1 kHz · stereo",
+        "lufs": -16.3,
+        "truePeak": -1.2,
+        "sourceCorrelation": 0.99923,
+        "editFrames": [
+          121,
+          180,
+          212,
+          261,
+          277,
+          328,
+          387,
+          481,
+          564
+        ],
+        "seam": {
+          "rgbMAE": 5.485,
+          "lastSteps": [
+            6.547,
+            6.897,
+            5.995
+          ],
+          "firstSteps": [
+            5.298,
+            5.873,
+            6.514
+          ],
+          "audioStep": 0.029430672526359558,
+          "last50ms": -24.71,
+          "first50ms": -24.98
+        },
+        "lips": [
+          {
+            "role": "vera",
+            "line": 1,
+            "range": [
+              11,
+              107
+            ],
+            "active": [
+              11,
+              104
+            ],
+            "peak": 13
+          },
+          {
+            "role": "chatik",
+            "line": 2,
+            "range": [
+              117,
+              185
+            ],
+            "active": [
+              117,
+              180
+            ],
+            "peak": 121
+          },
+          {
+            "role": "vera",
+            "line": 3,
+            "range": [
+              208,
+              289
+            ],
+            "active": [
+              208,
+              286
+            ],
+            "peak": 213
+          },
+          {
+            "role": "chatik",
+            "line": 4,
+            "range": [
+              300,
+              318
+            ],
+            "active": [
+              300,
+              312
+            ],
+            "peak": 308
+          },
+          {
+            "role": "vera",
+            "line": 5,
+            "range": [
+              328,
+              377
+            ],
+            "active": [
+              328,
+              372
+            ],
+            "peak": 330
+          },
+          {
+            "role": "chatik",
+            "line": 6,
+            "range": [
+              387,
+              473
+            ],
+            "active": [
+              388,
+              469
+            ],
+            "peak": 431
+          },
+          {
+            "role": "vera",
+            "line": 7,
+            "range": [
+              491,
+              554
+            ],
+            "active": [
+              492,
+              550
+            ],
+            "peak": 493
+          }
+        ],
+        "mouthCurveVerified": true
+      },
+      "playback": [
+        {
+          "muted": false,
+          "ended": true,
+          "time": 19.466667,
+          "decoded": 584,
+          "dropped": 23
+        },
+        {
+          "muted": true,
+          "ended": true,
+          "time": 19.466667,
+          "decoded": 584,
+          "dropped": 23
+        }
+      ],
+      "status": "checked"
+    },
+    {
+      "id": "T",
+      "folder": "T-curtain",
+      "name": "Уже всё",
+      "edit": "После объяснения отъезжаем и закрываем сцену бумагой. Вера останавливает мнимый финал новой просьбой, лист соскальзывает.",
+      "acting": "Категорический ответ. Длинный выдох в тишине, потом у Веры возникает оптимистичная мысль. Чатик снова вскидывается.",
+      "gaps": [
+        9,
+        9,
+        19,
+        11,
+        7,
+        10,
+        43,
+        35
+      ],
+      "use_when": "Второй панч, если первый ответ уже годится для финала.",
+      "guardrail": "В паузе должно продолжаться действие. Не закончить звук и не поставить настоящую заставку.",
+      "frames": 582,
+      "seconds": 19.4,
+      "cuts": 7,
+      "beats": [
+        {
+          "name": "Завал",
+          "frame": 0
+        },
+        {
+          "name": "Команда",
+          "frame": 110
+        },
+        {
+          "name": "Улика",
+          "frame": 167
+        },
+        {
+          "name": "Признание",
+          "frame": 283
+        },
+        {
+          "name": "Допрос",
+          "frame": 307
+        },
+        {
+          "name": "Причина",
+          "frame": 364
+        },
+        {
+          "name": "Новый круг",
+          "frame": 489
+        }
+      ],
+      "events": {
+        "motor": 167,
+        "proof": 187,
+        "turn": 260,
+        "reset": 562
+      },
+      "lines": [
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "Чатик, кто у нас тратит столько бумаги?",
+          "start": 9,
+          "end": 101,
+          "take": "source/takes/T/1.wav",
+          "sha256": "1022aa20ca199318eaec06af546784beefc6d8ee2fbb7f376b0b9f6b9899da08"
+        },
+        {
+          "role": "Чатик",
+          "voice": "Will",
+          "text": "Секунду. Распечатаю отчёт.",
+          "start": 110,
+          "end": 172,
+          "take": "source/takes/T/2.wav",
+          "sha256": "b14930a24de2ae8f449bf51c5d4da38c0720cda399f6210627f66b9592340f00"
+        },
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "Девяносто девять процентов… Ты?!",
+          "start": 191,
+          "end": 272,
+          "take": "source/takes/T/3.wav",
+          "sha256": "712a6eeb10fb18fa2d06fceb2a2b22ea2bc20fd9f91d5aa412c9b587c465f3bf"
+        },
+        {
+          "role": "Чатик",
+          "voice": "Will",
+          "text": "Я.",
+          "start": 283,
+          "end": 300,
+          "take": "source/takes/T/4.wav",
+          "sha256": "a217f360caf81df0df86c4595c53a2e133965bdfab56d10d0707a032fe427469"
+        },
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "И что ты печатаешь?",
+          "start": 307,
+          "end": 354,
+          "take": "source/takes/T/5.wav",
+          "sha256": "18cb860fbcf784bf5b1925d9c35780c51d5acc8b9ab33b59341f6826acf2be82"
+        },
+        {
+          "role": "Чатик",
+          "voice": "Will",
+          "text": "Отчёты об экономии бумаги.",
+          "start": 364,
+          "end": 446,
+          "take": "source/takes/T/6.wav",
+          "sha256": "adf7e38897c9b3590252fa9be577e2073bb2ac29885b38bd9dbb7ac062bb772d"
+        },
+        {
+          "role": "Вера",
+          "voice": "Sarah",
+          "text": "А можно подробнее?",
+          "start": 489,
+          "end": 547,
+          "take": "source/takes/T/7.wav",
+          "sha256": "a747578c9c8176795dd501b45d90eb5ce22469acd57dd4c6b4835fbc5fb97080"
+        }
+      ],
+      "studio": {
+        "id": "t-89fa01bef380",
+        "revision": 1,
+        "roundTrip": true
+      },
+      "files": {
+        "animation.json": "T-curtain/animation.json",
+        "final.mp4": "T-curtain/final.mp4",
+        "source/editor.json": "T-curtain/source/editor.json",
+        "source/timing.json": "T-curtain/source/timing.json",
+        "source/mouth.json": "T-curtain/source/mouth.json",
+        "source/mix.json": "T-curtain/source/mix.json",
+        "source/board.json": "T-curtain/source/board.json",
+        "source/animatic.mp4": "T-curtain/source/animatic.mp4",
+        "source/storyboard.jpg": "T-curtain/source/storyboard.jpg",
+        "source/shots.json": "T-curtain/source/shots.json",
+        "source/final-shots.json": "T-curtain/source/final-shots.json",
+        "source/edit.lottie": "T-curtain/source/edit.lottie",
+        "source/poster.jpg": "T-curtain/source/poster.jpg"
+      },
+      "stems": {
+        "chatik": "T-curtain/stems/chatik.wav",
+        "vera": "T-curtain/stems/vera.wav",
+        "vo": "T-curtain/stems/vo.wav",
+        "sfx": "T-curtain/stems/sfx.wav",
+        "music": "T-curtain/stems/music.wav",
+        "mix": "T-curtain/stems/mix.wav"
+      },
+      "checks": {
+        "checks.json": "qa/T/checks.json",
+        "playback.json": "qa/T/playback.json",
+        "levels.txt": "qa/T/levels.txt",
+        "whole.jpg": "qa/T/whole.jpg",
+        "speech.jpg": "qa/T/speech.jpg",
+        "seam.jpg": "qa/T/seam.jpg",
+        "loop.mp4": "qa/T/loop.mp4"
+      },
+      "metrics": {
+        "id": "T",
+        "file": "T-curtain/final.mp4",
+        "sha256": "92800dd8d449b688f49dae86d8689e405c5379ae6ad3b0e552d837dbd40bbc1f",
+        "frames": 582,
+        "seconds": 19.4,
+        "image": "1080 × 1920 · H.264 · 30 fps",
+        "audio": "AAC · 44.1 kHz · stereo",
+        "lufs": -16.4,
+        "truePeak": -1.6,
+        "sourceCorrelation": 0.99918,
+        "editFrames": [
+          101,
+          167,
+          260,
+          358,
+          424,
+          483,
+          558
+        ],
+        "seam": {
+          "rgbMAE": 5.45,
+          "lastSteps": [
+            6.548,
+            6.897,
+            5.95
+          ],
+          "firstSteps": [
+            5.284,
+            5.984,
+            6.652
+          ],
+          "audioStep": 0.01708810031414032,
+          "last50ms": -24.48,
+          "first50ms": -24.67
+        },
+        "lips": [
+          {
+            "role": "vera",
+            "line": 1,
+            "range": [
+              9,
+              101
+            ],
+            "active": [
+              9,
+              97
+            ],
+            "peak": 41
+          },
+          {
+            "role": "chatik",
+            "line": 2,
+            "range": [
+              110,
+              172
+            ],
+            "active": [
+              111,
+              168
+            ],
+            "peak": 114
+          },
+          {
+            "role": "vera",
+            "line": 3,
+            "range": [
+              191,
+              272
+            ],
+            "active": [
+              191,
+              269
+            ],
+            "peak": 199
+          },
+          {
+            "role": "chatik",
+            "line": 4,
+            "range": [
+              283,
+              300
+            ],
+            "active": [
+              283,
+              295
+            ],
+            "peak": 287
+          },
+          {
+            "role": "vera",
+            "line": 5,
+            "range": [
+              307,
+              354
+            ],
+            "active": [
+              307,
+              350
+            ],
+            "peak": 309
+          },
+          {
+            "role": "chatik",
+            "line": 6,
+            "range": [
+              364,
+              446
+            ],
+            "active": [
+              365,
+              442
+            ],
+            "peak": 377
+          },
+          {
+            "role": "vera",
+            "line": 7,
+            "range": [
+              489,
+              547
+            ],
+            "active": [
+              490,
+              543
+            ],
+            "peak": 491
+          }
+        ],
+        "mouthCurveVerified": true
+      },
+      "playback": [
+        {
+          "muted": false,
+          "ended": true,
+          "time": 19.4,
+          "decoded": 582,
+          "dropped": 20
+        },
+        {
+          "muted": true,
+          "ended": true,
+          "time": 19.4,
+          "decoded": 582,
+          "dropped": 16
         }
       ],
       "status": "checked"

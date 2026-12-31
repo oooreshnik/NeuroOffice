@@ -1,0 +1,131 @@
+{
+  "id": "P",
+  "file": "P-suspension/final.mp4",
+  "sha256": "b92caacc5c287d620532a56f69dfbdbc02c171e035183c297a0c884d89a309a4",
+  "frames": 530,
+  "seconds": 17.6667,
+  "image": "1080 × 1920 · H.264 · 30 fps",
+  "audio": "AAC · 44.1 kHz · stereo",
+  "lufs": -16.3,
+  "truePeak": -1.1,
+  "sourceCorrelation": 0.99929,
+  "editFrames": [
+    27,
+    100,
+    156,
+    186,
+    299,
+    317,
+    337
+  ],
+  "seam": {
+    "rgbMAE": 5.469,
+    "lastSteps": [
+      6.761,
+      7.043,
+      6.124
+    ],
+    "firstSteps": [
+      5.406,
+      6.246,
+      7.062
+    ],
+    "audioStep": 0.015776198357343674,
+    "last50ms": -25.89,
+    "first50ms": -25.19
+  },
+  "lips": [
+    {
+      "role": "vera",
+      "line": 1,
+      "range": [
+        6,
+        100
+      ],
+      "active": [
+        6,
+        96
+      ],
+      "peak": 10
+    },
+    {
+      "role": "chatik",
+      "line": 2,
+      "range": [
+        104,
+        164
+      ],
+      "active": [
+        105,
+        160
+      ],
+      "peak": 108
+    },
+    {
+      "role": "vera",
+      "line": 3,
+      "range": [
+        182,
+        311
+      ],
+      "active": [
+        182,
+        308
+      ],
+      "peak": 187
+    },
+    {
+      "role": "chatik",
+      "line": 4,
+      "range": [
+        317,
+        334
+      ],
+      "active": [
+        317,
+        329
+      ],
+      "peak": 320
+    },
+    {
+      "role": "vera",
+      "line": 5,
+      "range": [
+        337,
+        383
+      ],
+      "active": [
+        337,
+        379
+      ],
+      "peak": 339
+    },
+    {
+      "role": "chatik",
+      "line": 6,
+      "range": [
+        389,
+        453
+      ],
+      "active": [
+        390,
+        449
+      ],
+      "peak": 400
+    },
+    {
+      "role": "vera",
+      "line": 7,
+      "range": [
+        463,
+        504
+      ],
+      "active": [
+        465,
+        500
+      ],
+      "peak": 468
+    }
+  ],
+  "mouthCurveVerified": true
+}

@@ -19,7 +19,7 @@
 <div class="transport"><button id="play" aria-label="Воспроизвести все">▶ Смотреть</button><button id="home" title="В начало" aria-label="В начало">|◀</button><button id="speed" title="Скорость">1×</button></div>
 <div class="time"><output id="time">0:00</output><input type="range" min="0" max="7000" step="1" id="seek" value="0" aria-label="Смысловая позиция"><span id="duration"></span></div>
 <div id="marks"></div>
-<p class="hint">Нажмите на ролик, чтобы передать ему звук. Остальные следуют за ним по событиям сцены.</p>
+<p class="hint">Нажмите на ролик, чтобы передать ему звук. Повторное нажатие ставит все окна на паузу. Ролики синхронизируются по событиям сцены.</p>
 <output id="notice" role="status"></output>
 </aside>
 </div>
@@ -38,7 +38,7 @@
 <section class="notes" id="notes"></section>
 <section class="section" id="catalog"><div class="eyebrow">01 / Режиссура</div><div class="bar"><h2>Все постановки</h2><button id="filter" aria-pressed="false">Только избранные</button></div><p>Выберите, в каком окне открыть версию. Если она уже на экране, окна поменяются местами.</p><div id="list"></div></section>
 <section class="section" id="clips"><div class="eyebrow">02 / Библиотека движений</div><h2>Шесть коротких эталонов</h2><p>Фрагменты постановок без звука. Каждый можно открыть отдельно в Lottie Studio.</p><div id="examples"></div></section>
-<section class="section" id="source"><div class="eyebrow">03 / Передача</div><h2>Исходники и проверка</h2><div class="links">
-<a href="source/script.md">Сценарий v2</a><a href="source/handoff.json">Writers Room</a><a href="RESEARCH.md">Исследование</a><a href="BRIEF.md">Бриф</a><a href="manifest.json">Манифест</a><a href="source/stage.mjs">Код сцены</a><a href="source/camera.mjs">Монтаж</a><a href="source/acting.mjs">Актёрская игра</a><a href="source/sound.py">Сведение</a><a href="references/visual-style/README.md">Образцы владельца</a><a href="qa/rough.jpg">Сравнение аниматиков</a><a href="qa/README.md">QA</a><a href="README.md">Сборка</a></div></section>
+<section class="section" id="source"><div class="eyebrow">03 / Передача</div><h2>Исходники и проверка</h2><div class="links"><a href="PROFILE-LIBRARY.md">Правила профилей</a><a href="profile-library.json">Контекст для агента (JSON)</a>
+<a href="source/script.md">Сценарий v2</a><a href="source/handoff.json">Writers Room</a><a href="RESEARCH.md">Исследование</a><a href="BRIEF.md">Бриф</a><a href="manifest.json">Манифест</a><a href="source/stage.mjs">Код сцены</a><a href="source/camera.mjs">Монтаж</a><a href="source/acting.mjs">Актёрская игра</a><a href="source/sound.py">Сведение</a><a href="references/visual-style/README.md">Образцы владельца</a><a href="qa/rough.jpg">Аниматики A–J</a><a href="qa/KT.md">Проверка K–T</a><a href="qa/voices-kt.md">Дубли K–T</a><a href="qa/README.md">QA</a><a href="README.md">Сборка</a></div></section>
 <footer>НЕЙРООФИС &nbsp; / &nbsp; ТЕСТ 01 &nbsp; · &nbsp; 1080 × 1920 &nbsp; · &nbsp; 30 КАДР/С</footer>
 </main><script src="source/catalog.js"></script><script src="source/site.js"></script></body></html>

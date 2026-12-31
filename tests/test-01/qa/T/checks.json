@@ -1,0 +1,131 @@
+{
+  "id": "T",
+  "file": "T-curtain/final.mp4",
+  "sha256": "92800dd8d449b688f49dae86d8689e405c5379ae6ad3b0e552d837dbd40bbc1f",
+  "frames": 582,
+  "seconds": 19.4,
+  "image": "1080 × 1920 · H.264 · 30 fps",
+  "audio": "AAC · 44.1 kHz · stereo",
+  "lufs": -16.4,
+  "truePeak": -1.6,
+  "sourceCorrelation": 0.99918,
+  "editFrames": [
+    101,
+    167,
+    260,
+    358,
+    424,
+    483,
+    558
+  ],
+  "seam": {
+    "rgbMAE": 5.45,
+    "lastSteps": [
+      6.548,
+      6.897,
+      5.95
+    ],
+    "firstSteps": [
+      5.284,
+      5.984,
+      6.652
+    ],
+    "audioStep": 0.01708810031414032,
+    "last50ms": -24.48,
+    "first50ms": -24.67
+  },
+  "lips": [
+    {
+      "role": "vera",
+      "line": 1,
+      "range": [
+        9,
+        101
+      ],
+      "active": [
+        9,
+        97
+      ],
+      "peak": 41
+    },
+    {
+      "role": "chatik",
+      "line": 2,
+      "range": [
+        110,
+        172
+      ],
+      "active": [
+        111,
+        168
+      ],
+      "peak": 114
+    },
+    {
+      "role": "vera",
+      "line": 3,
+      "range": [
+        191,
+        272
+      ],
+      "active": [
+        191,
+        269
+      ],
+      "peak": 199
+    },
+    {
+      "role": "chatik",
+      "line": 4,
+      "range": [
+        283,
+        300
+      ],
+      "active": [
+        283,
+        295
+      ],
+      "peak": 287
+    },
+    {
+      "role": "vera",
+      "line": 5,
+      "range": [
+        307,
+        354
+      ],
+      "active": [
+        307,
+        350
+      ],
+      "peak": 309
+    },
+    {
+      "role": "chatik",
+      "line": 6,
+      "range": [
+        364,
+        446
+      ],
+      "active": [
+        365,
+        442
+      ],
+      "peak": 377
+    },
+    {
+      "role": "vera",
+      "line": 7,
+      "range": [
+        489,
+        547
+      ],
+      "active": [
+        490,
+        543
+      ],
+      "peak": 491
+    }
+  ],
+  "mouthCurveVerified": true
+}
