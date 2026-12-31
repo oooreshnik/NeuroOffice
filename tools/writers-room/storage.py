@@ -25,8 +25,9 @@ def exclusive(path):
 
 
 def check_candidate(state, idea, options, pending):
-    if not 15 <= idea["duration"] <= 30 or not idea["hook"].strip() or not idea.get("mechanism"):
-        raise ValueError("Нужны hook, mechanism и длительность 15–30 с")
+    spec = core.format_spec(idea["format"])
+    if not spec["duration_min"] <= idea["duration"] <= spec["duration_max"] or not idea["hook"].strip() or not idea.get("mechanism"):
+        raise ValueError("Нужны hook, mechanism и длительность %s–%s с" % (spec["duration_min"], spec["duration_max"]))
     if set(idea["draft_characters"]) - set(options.get("allow", [])):
         raise ValueError("Черновой герой требует явного выбора автора: " + str(idea["draft_characters"]))
     parent = options.get("parent")
@@ -75,7 +76,7 @@ class StateStore:
                     raise ValueError("Выбери не более восьми персонажей.")
                 if mode != "demo":
                     raise ValueError("В MVP доступен только явно обозначенный демо-режим.")
-                candidates = core.generate(state, brief.strip(), chars, mode=mode)
+                candidates = core.generate(state, brief.strip(), chars, mode=mode, format=payload.get("format", core.DEFAULT_FORMAT))
                 if not isinstance(candidates, list) or not candidates:
                     raise ValueError("Нет сюжетов.")
                 # Core appends candidates to state; verify it returned usable ideas.
@@ -101,21 +102,35 @@ class StateStore:
                     beats = item.get("beats")
                     chars = item.get("characters", [])
                     duration = item.get("duration")
-                    if not isinstance(beats, list) or not 1 <= len(beats) <= 12 or any(not isinstance(x,str) or not x.strip() or len(x)>2000 for x in beats):
-                        raise ValueError("Нужны 1–12 этапов сюжета.")
-                    if not isinstance(chars, list) or not 1 <= len(chars) <= 8 or any(not isinstance(x,str) or not x.strip() or len(x)>120 for x in chars):
-                        raise ValueError("Укажи 1–8 имён героев.")
-                    if type(duration) is not int or not 5 <= duration <= 90:
-                        raise ValueError("Нужна целая длительность 5–90 секунд.")
+                    kind = item.get("format", payload.get("format", core.DEFAULT_FORMAT))
+                    spec = core.format_spec(kind)
+                    aspect = item.get("aspect_ratio", spec["aspect_ratio"])
+                    if aspect != spec["aspect_ratio"]: raise ValueError("Неверное соотношение сторон формата")
+                    if not isinstance(beats, list) or not 1 <= len(beats) <= spec["max_beats"] or any(not isinstance(x,str) or not x.strip() or len(x)>2000 for x in beats):
+                        raise ValueError("Нужно 1–%s этапов сюжета." % spec["max_beats"])
+                    if not isinstance(chars, list) or not 1 <= len(chars) <= spec["max_cast"] or any(not isinstance(x,str) or not x.strip() or len(x)>120 for x in chars):
+                        raise ValueError("Укажи 1–%s имён героев." % spec["max_cast"])
+                    # Legacy non-agent imports without format retain their old 5–90s compatibility.
+                    legacy = "format" not in item and "format" not in payload and not payload.get("agent")
+                    lo, hi = (5, 90) if legacy else (spec["duration_min"], spec["duration_max"])
+                    if type(duration) is not int or not lo <= duration <= hi:
+                        raise ValueError("Нужна целая длительность %s–%s секунд." % (lo, hi))
                     known = {c["name"]: c for c in state.get("characters", [])}
                     if any(c not in known for c in chars):
                         raise ValueError("Неизвестный персонаж. Выбери героя из каталога, не меняя канон.")
+                    guest_names = [c for c in chars if core.is_guest(known[c])]
+                    allowed = payload.get("allow_guests", [])
+                    if not isinstance(allowed, list) or any(not isinstance(c, str) for c in allowed):
+                        raise ValueError("allow_guests must be a list of IDs or names")
+                    if any(c not in allowed and known[c]["id"] not in allowed for c in guest_names):
+                        raise ValueError("Гость требует явного выбора автора: " + str(guest_names))
                     hook = item.get("hook", "")
                     if not isinstance(hook, str) or len(hook)>2000:
                         raise ValueError("Некорректный хук.")
                     validated.append({"id":uuid4().hex,"title":title,"setup":setup,"premise":setup,"hook":hook,
                         "brief": str(item.get("brief") or setup)[:4000], "characters":chars,"character_ids":[known[c]["id"] for c in chars],"draft_characters":[c for c in chars if known[c]["status"]!="canon"],"beats":beats,
                         "visual_gag":gag,"punchline":punchline,"duration":duration,"duration_seconds":duration,
+                        "format":kind,"aspect_ratio":aspect,"guest_characters":guest_names,
                         "mode":"agent-import","status":"proposed","review":None,"feedback":[],
                         "created_at":datetime.now(timezone.utc).isoformat()})
                     candidate = validated[-1]

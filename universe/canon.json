@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "decision_date": "2026-12-31",
+  "status": "approved_foundation",
+  "source": "universe/CANON.md",
+  "premise": "Нейроофис — технологическая фирма, оптимизирующая и автоматизирующая человеческую жизнь и работу с помощью ИИ; Чатик помогает, но результат иногда неожиданный.",
+  "permanent_cast_ids": [
+    "chatik",
+    "vera",
+    "pasha",
+    "liza",
+    "grisha",
+    "misha",
+    "albina",
+    "artem",
+    "kira",
+    "semyon",
+    "nina"
+  ],
+  "reserved_guest_ids": [
+    "planchik",
+    "fact",
+    "iskra",
+    "bukva",
+    "buffer",
+    "econom",
+    "tick",
+    "zen"
+  ],
+  "guest_policy": "episodic_only_explicit_approval",
+  "formats": {
+    "main_episode": {
+      "aspect_ratio": "16:9",
+      "duration_seconds": {
+        "min": 180,
+        "max": 300
+      },
+      "loop_required": false,
+      "main_story": true
+    },
+    "short_sketch": {
+      "aspect_ratio": "9:16",
+      "duration_seconds": {
+        "min": 15,
+        "max": 30
+      },
+      "loop_guidance": "plan_semantic_loop_without_weakening_joke",
+      "standalone": true,
+      "main_episode_number": false
+    }
+  },
+  "previous_short_paths_preserved": true,
+  "archive": [
+    "tests/test-02",
+    "editorial/shorts-66"
+  ],
+  "development_draft": "universe/LORE-DEVELOPMENT.md",
+  "production_engine": "Lottie Studio / Lottie Engine",
+  "legacy_short_ids": [
+    "01-ya-za",
+    "02-quiet-exit",
+    "03-not-a-robot",
+    "04-five-stars",
+    "05-rollback"
+  ]
+}

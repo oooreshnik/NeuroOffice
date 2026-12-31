@@ -27,30 +27,32 @@
         </ol>
         <p class="eyebrow">02 / ПЕРСОНАЖИ <span id="char-count">0</span></p>
         <div class="segmented" id="char-tabs" role="group" aria-label="Каталог персонажей">
-          <button type="button" class="selected" data-character-filter="canon" aria-pressed="true">Канон</button>
+          <button type="button" class="selected" data-character-filter="canon" aria-pressed="true">Основные</button>
+          <button type="button" data-character-filter="guest" aria-pressed="false">Гости</button>
           <button type="button" data-character-filter="draft" aria-pressed="false">Черновик</button>
           <button type="button" data-character-filter="all" aria-pressed="false">Все</button>
         </div>
         <div id="character-list" class="character-list"><p class="muted">Загрузка каталога…</p></div>
-        <p class="small-muted">Черновики не становятся каноном при выборе. Роли обозначают этапы работы, а не запущенных агентов.</p>
+        <p class="small-muted">Гости входят в канон, но выбираются явно. Черновики не становятся каноном при выборе. Роли обозначают этапы работы, а не запущенных агентов.</p>
       </div>
       <div class="sidebar-footer"><span class="signal" aria-hidden="true"></span> Локальная демо-среда</div>
     </aside>
     <main id="top" class="main">
       <header class="topbar"><div class="breadcrumb">NEUROOFFICE <span>/</span> СЦЕНАРНАЯ МАСТЕРСКАЯ</div><span class="badge demo">DEMO · БЕЗ API</span></header>
       <section class="hero">
-        <div><p class="eyebrow">ТВОРЧЕСКАЯ ЛАБОРАТОРИЯ</p><h1>Истории, которые<br> <span>работают.</span></h1><p class="hero-copy">От абсурдной офисной ситуации до короткого скетча: выбор героев, варианты сюжета, оценка и решение автора.</p></div>
+        <div><p class="eyebrow">ТВОРЧЕСКАЯ ЛАБОРАТОРИЯ</p><h1>Истории, которые<br> <span>работают.</span></h1><p class="hero-copy">От короткого скетча до основной горизонтальной серии: выбор героев, варианты сюжета, оценка и решение автора.</p></div>
         <div class="hero-stat" aria-label="Сводка"><div><strong id="stat-ideas">0</strong><small>идей</small></div><div><strong id="stat-approved">0</strong><small>одобрено</small></div><div><strong id="stat-reviews">0</strong><small>оценено</small></div></div>
       </section>
       <section class="workbench panel" aria-labelledby="create-title">
-        <div class="section-header"><div><p class="eyebrow">03 / ГЕНЕРАТОР</p><h2 id="create-title">Новая история</h2></div><span class="badge">15–30 СЕК</span></div>
+        <div class="section-header"><div><p class="eyebrow">03 / ГЕНЕРАТОР</p><h2 id="create-title">Новая история</h2></div><span class="badge" id="format-badge">15–30 СЕК · 9:16</span></div>
         <form id="generate-form">
+          <label for="story-format">Формат</label><select id="story-format"><option value="short_sketch">Самостоятельный скетч · 15–30 сек · 9:16</option><option value="main_episode">Основная серия · 3–5 мин · 16:9</option></select>
           <label for="brief">Наблюдение, тема или ситуация<span class="required">*</span></label>
           <textarea id="brief" name="brief" rows="3" required maxlength="2000" placeholder="Например: команда пытается делегировать ИИ скучную планёрку, но результат оказывается неожиданным."></textarea>
           <div class="prompt-row"><span id="brief-length" class="muted">0 / 2000</span><button class="text-button" type="button" id="sample-button">Вставить пример</button></div>
-          <div class="selected-label"><span>Герои сцены (2–3)</span><span class="muted" id="selection-count">0 выбрано</span></div>
+          <div class="selected-label"><span id="cast-label">Герои скетча (2–3 для DEMO)</span><span class="muted" id="selection-count">0 выбрано</span></div>
           <div id="selected-characters" class="selected-characters"><span class="muted">Не выбраны — демо подберёт доступных героев.</span></div>
-          <div class="generate-row"><p class="small-muted">Локальная генерация по шаблонам. Настоящие модели не подключены.</p><button class="primary" type="submit" id="generate-button">Создать варианты <span aria-hidden="true">↗</span></button></div>
+          <div class="generate-row"><p class="small-muted" id="format-note">Локальная генерация по коротким шаблонам. Настоящие модели не подключены.</p><button class="primary" type="submit" id="generate-button">Создать варианты <span aria-hidden="true">↗</span></button></div>
         </form>
         <details class="agent-tools">
           <summary>Живой сценарный агент / без API</summary>
