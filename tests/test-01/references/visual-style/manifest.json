@@ -31,6 +31,16 @@
           "path": "c02/cover.png",
           "bytes": 483296,
           "sha256": "c36c2d9e0fc363aa5d71af6aaaaeffad1d1cc64adf8d518bb7b63b35ce03a537"
+        },
+        {
+          "path": "c02/brief.json",
+          "bytes": 786,
+          "sha256": "bfc2b0e4a80cf10e514763b6cddf09802ae5260f2726ea512007730cca8858ce"
+        },
+        {
+          "path": "c02/mouth.json",
+          "bytes": 8298,
+          "sha256": "f0c0cd7d1a7b2cf1945ed1565bc666011163013c9364870266a07159c46d5b3a"
         }
       ]
     },
@@ -62,6 +72,16 @@
           "path": "c13/cover.png",
           "bytes": 396220,
           "sha256": "35d981193cdaf9d889c8fbaa49b22acb640c84d8290c2f90c29f90af50180c41"
+        },
+        {
+          "path": "c13/brief.json",
+          "bytes": 701,
+          "sha256": "72e1558576d94ae831b06a52185c315af23de8bff21d99818774474f4b332151"
+        },
+        {
+          "path": "c13/mouth.json",
+          "bytes": 7386,
+          "sha256": "daf77aecc2da0a9a9c644d7061dd80c749673202825e12acaaca11a17c589170"
         }
       ]
     },
@@ -93,8 +113,40 @@
           "path": "c66/cover.png",
           "bytes": 341142,
           "sha256": "d20aa0276a75e150df3d84f49d3c7323654a061e863e25163917f96d37b42dcd"
+        },
+        {
+          "path": "c66/brief.json",
+          "bytes": 735,
+          "sha256": "b91e356bbec1d597be5d2f4da3ae79ba9c5a835d8b13a4591575ca8bf4d607d9"
+        },
+        {
+          "path": "c66/mouth.json",
+          "bytes": 5506,
+          "sha256": "4aa2208a45cd2eb18b4ddb2714d5d2f79c9f77c7c6727f7f11e4114ab39cdd0e"
         }
       ]
+    }
+  ],
+  "shared_source_helpers": [
+    {
+      "path": "stage.mjs",
+      "bytes": 6587,
+      "sha256": "a3b81bed53b8c977993c17e12078be261048dc480a546bfc3c9817e0451b1e00"
+    },
+    {
+      "path": "lottie/vector.mjs",
+      "bytes": 3618,
+      "sha256": "3f66acf27d2a10e11ae9f8cbb7f63e1962285351906feabf6e4765bd093985db"
+    },
+    {
+      "path": "lottie/adapter.mjs",
+      "bytes": 6469,
+      "sha256": "b5a3b830eda5689585547969a9f96dc390d03525fb4d2e5a4c76675b0228ddfb"
+    },
+    {
+      "path": "lottie/office.mjs",
+      "bytes": 6129,
+      "sha256": "faf8974d89d16205e57a4577301ef66ad5473b43f2f70b3a35de88a833c61770"
     }
   ]
 }
