@@ -1,0 +1,100 @@
+{
+  "kind": "owner_selected_visual_references",
+  "not_test_outputs": true,
+  "audio_included": false,
+  "items": [
+    {
+      "id": "C02",
+      "title": "Ёлка на удалёнке",
+      "purpose": "Выразительная пластика и живой визуальный гэг, читаемый без звука.",
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "duration_s": 18.0,
+      "files": [
+        {
+          "path": "c02/C02.json",
+          "bytes": 438289,
+          "sha256": "9576c600667b92dd3e9e61b5ecf1c3168336236564ae1c1e4469ba315543c539"
+        },
+        {
+          "path": "c02/C02.lottie",
+          "bytes": 42534,
+          "sha256": "6368a7442b0543680d89d48feea60d7bd420c158cdfe1961301efdcbdbff3cd8"
+        },
+        {
+          "path": "c02/scene.mjs",
+          "bytes": 12355,
+          "sha256": "95f9eda69fea0fd6e8aec172ca6450b39e3ae07da573c0891165b3648f0e9951"
+        },
+        {
+          "path": "c02/cover.png",
+          "bytes": 483296,
+          "sha256": "c36c2d9e0fc363aa5d71af6aaaaeffad1d1cc64adf8d518bb7b63b35ce03a537"
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "title": "Можно голосом?",
+      "purpose": "Диалог, реакции, предметные акценты и визуальная иерархия; отдельный монтажный эксперимент использовал эту сцену.",
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "duration_s": 16.0,
+      "files": [
+        {
+          "path": "c13/C13.json",
+          "bytes": 374725,
+          "sha256": "0ba8e489ab830f3e4742fe043aaa5061d799cde43bd77f63487011b1a9275bce"
+        },
+        {
+          "path": "c13/C13.lottie",
+          "bytes": 34400,
+          "sha256": "ee53274c4be0cf0a17cd9c1e7be1de669e13960c078c53346428caf4a7acb088"
+        },
+        {
+          "path": "c13/scene.mjs",
+          "bytes": 8102,
+          "sha256": "139c24a700dd9360d0a2fe2401fe0f9d1a77e7a17e51b0fa01dc2f46fcd57c6b"
+        },
+        {
+          "path": "c13/cover.png",
+          "bytes": 396220,
+          "sha256": "35d981193cdaf9d889c8fbaa49b22acb640c84d8290c2f90c29f90af50180c41"
+        }
+      ]
+    },
+    {
+      "id": "C66",
+      "title": "Можешь не отвечать",
+      "purpose": "Тихая актёрская игра, выразительный Чатик; Нина спит на его галстуке. Удержание позы и контраст движения.",
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "duration_s": 18.0,
+      "files": [
+        {
+          "path": "c66/C66.json",
+          "bytes": 251882,
+          "sha256": "7494040fee0ca634b560176023433fc1601af7ca5642e84da0aa45c555acdc77"
+        },
+        {
+          "path": "c66/C66.lottie",
+          "bytes": 22264,
+          "sha256": "48636298ffb98fc0e870f5b4c02e145bfbd61c3a86874d85fe1c99097d3230b7"
+        },
+        {
+          "path": "c66/scene.mjs",
+          "bytes": 10351,
+          "sha256": "dc502094f4431d4748184fb8696ae31d32e6bb04d1802a2e211012ddcd5d70c9"
+        },
+        {
+          "path": "c66/cover.png",
+          "bytes": 341142,
+          "sha256": "d20aa0276a75e150df3d84f49d3c7323654a061e863e25163917f96d37b42dcd"
+        }
+      ]
+    }
+  ]
+}
