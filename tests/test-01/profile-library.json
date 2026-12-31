@@ -800,6 +800,746 @@
         "qa": "tests/test-01/qa/J/checks.json",
         "stems": "tests/test-01/J-carbon/stems/"
       }
+    },
+    {
+      "id": "test01/K",
+      "short_id": "K",
+      "name": "Не моргни",
+      "source_folder": "tests/test-01/K-stone/",
+      "montage": "Замерли оба. Широкий неподвижный кадр держит даже признание. Единственная вспышка крупного плана — запоздалая реакция на «Я».",
+      "acting": "Почти служебное чтение с внезапным нажимом на «ты». Глаза уходят первыми, очки догоняют рывок головы.",
+      "use_when": "Неловкость между знакомыми, когда зрителю дают рассмотреть паузу.",
+      "guardrail": "Не глушить микродвижение взгляда и артикуляцию. Выдержка без точки взрыва потеряет смысл.",
+      "test_metrics": {
+        "frames": 603,
+        "seconds": 20.1,
+        "hard_cuts": 2,
+        "fps": 30,
+        "gaps_frames": [
+          10,
+          18,
+          23,
+          24,
+          27,
+          15,
+          21,
+          32
+        ]
+      },
+      "beats": [
+        {
+          "name": "Завал",
+          "frame": 0
+        },
+        {
+          "name": "Команда",
+          "frame": 125
+        },
+        {
+          "name": "Улика",
+          "frame": 184
+        },
+        {
+          "name": "Признание",
+          "frame": 319
+        },
+        {
+          "name": "Допрос",
+          "frame": 362
+        },
+        {
+          "name": "Причина",
+          "frame": 422
+        },
+        {
+          "name": "Новый круг",
+          "frame": 506
+        }
+      ],
+      "events": {
+        "motor": 184,
+        "proof": 208,
+        "turn": 283,
+        "reset": 583
+      },
+      "assets": {
+        "video": "tests/test-01/K-stone/final.mp4",
+        "animation": "tests/test-01/K-stone/animation.json",
+        "editor": "tests/test-01/K-stone/source/editor.json",
+        "timing": "tests/test-01/K-stone/source/timing.json",
+        "shots": "tests/test-01/K-stone/source/final-shots.json",
+        "mouth": "tests/test-01/K-stone/source/mouth.json",
+        "dotlottie": "tests/test-01/K-stone/source/edit.lottie",
+        "animatic": "tests/test-01/K-stone/source/animatic.mp4",
+        "qa": "tests/test-01/qa/K/checks.json",
+        "stems": "tests/test-01/K-stone/stems/"
+      }
+    },
+    {
+      "id": "test01/L",
+      "short_id": "L",
+      "name": "На два голоса",
+      "source_folder": "tests/test-01/L-duet/",
+      "montage": "Верхняя и нижняя половины кадра дают видеть обоих в разных крупностях. Лист разрывает дуэт, просьба снова собирает пару за столом.",
+      "acting": "Фразы подхватывают ритм друг друга. Почти синхронные встречные наклоны и общий морг с разницей в два кадра.",
+      "use_when": "Перебранка или сговор, где важны сразу две несовместимые реакции.",
+      "guardrail": "Не заставлять читать сразу две строки. Разделитель не должен задевать глаза.",
+      "test_metrics": {
+        "frames": 470,
+        "seconds": 15.6667,
+        "hard_cuts": 4,
+        "fps": 30,
+        "gaps_frames": [
+          8,
+          3,
+          14,
+          4,
+          4,
+          5,
+          8,
+          27
+        ]
+      },
+      "beats": [
+        {
+          "name": "Завал",
+          "frame": 0
+        },
+        {
+          "name": "Команда",
+          "frame": 101
+        },
+        {
+          "name": "Улика",
+          "frame": 156
+        },
+        {
+          "name": "Признание",
+          "frame": 258
+        },
+        {
+          "name": "Допрос",
+          "frame": 279
+        },
+        {
+          "name": "Причина",
+          "frame": 332
+        },
+        {
+          "name": "Новый круг",
+          "frame": 404
+        }
+      ],
+      "events": {
+        "motor": 156,
+        "proof": 171,
+        "turn": 242,
+        "reset": 450
+      },
+      "assets": {
+        "video": "tests/test-01/L-duet/final.mp4",
+        "animation": "tests/test-01/L-duet/animation.json",
+        "editor": "tests/test-01/L-duet/source/editor.json",
+        "timing": "tests/test-01/L-duet/source/timing.json",
+        "shots": "tests/test-01/L-duet/source/final-shots.json",
+        "mouth": "tests/test-01/L-duet/source/mouth.json",
+        "dotlottie": "tests/test-01/L-duet/source/edit.lottie",
+        "animatic": "tests/test-01/L-duet/source/animatic.mp4",
+        "qa": "tests/test-01/qa/L/checks.json",
+        "stems": "tests/test-01/L-duet/stems/"
+      }
+    },
+    {
+      "id": "test01/M",
+      "short_id": "M",
+      "name": "Загнутый угол",
+      "source_folder": "tests/test-01/M-fold/",
+      "montage": "Цифра уже видна. Портрет под загибом. Склейку на лицо робота разрешает только расправившаяся бумага.",
+      "acting": "Заминка Веры до обвинения. Чатик съёживается и признаётся вполголоса.",
+      "use_when": "Улика с двумя уровнями информации, когда зритель может сам закончить догадку.",
+      "guardrail": "Прикрывать только ответ, оставлять читаемым вопрос. Дать время увидеть открывшееся лицо.",
+      "test_metrics": {
+        "frames": 641,
+        "seconds": 21.3667,
+        "hard_cuts": 6,
+        "fps": 30,
+        "gaps_frames": [
+          11,
+          13,
+          22,
+          17,
+          13,
+          11,
+          17,
+          33
+        ]
+      },
+      "beats": [
+        {
+          "name": "Завал",
+          "frame": 0
+        },
+        {
+          "name": "Команда",
+          "frame": 122
+        },
+        {
+          "name": "Улика",
+          "frame": 186
+        },
+        {
+          "name": "Признание",
+          "frame": 320
+        },
+        {
+          "name": "Допрос",
+          "frame": 362
+        },
+        {
+          "name": "Причина",
+          "frame": 445
+        },
+        {
+          "name": "Новый круг",
+          "frame": 551
+        }
+      ],
+      "events": {
+        "motor": 186,
+        "proof": 209,
+        "turn": 291,
+        "reset": 621
+      },
+      "assets": {
+        "video": "tests/test-01/M-fold/final.mp4",
+        "animation": "tests/test-01/M-fold/animation.json",
+        "editor": "tests/test-01/M-fold/source/editor.json",
+        "timing": "tests/test-01/M-fold/source/timing.json",
+        "shots": "tests/test-01/M-fold/source/final-shots.json",
+        "mouth": "tests/test-01/M-fold/source/mouth.json",
+        "dotlottie": "tests/test-01/M-fold/source/edit.lottie",
+        "animatic": "tests/test-01/M-fold/source/animatic.mp4",
+        "qa": "tests/test-01/qa/M/checks.json",
+        "stems": "tests/test-01/M-fold/stems/"
+      }
+    },
+    {
+      "id": "test01/N",
+      "short_id": "N",
+      "name": "Три щелчка",
+      "source_folder": "tests/test-01/N-ratchet/",
+      "montage": "Каждый вопрос подтягивает кадр к Вере ступенями. Ответ про экономию одним ударом сбрасывает накопленный масштаб.",
+      "acting": "Вопросы всё настойчивее. Чатик наращивает амплитуду, потом застывает. В финале Вера внезапно вежлива.",
+      "use_when": "Серия уточнений с резкой сменой статуса собеседников.",
+      "guardrail": "Следить за краями очков. Сохранять точку фиксации взгляда при наездах.",
+      "test_metrics": {
+        "frames": 574,
+        "seconds": 19.1333,
+        "hard_cuts": 6,
+        "fps": 30,
+        "gaps_frames": [
+          8,
+          10,
+          19,
+          7,
+          9,
+          16,
+          24,
+          32
+        ]
+      },
+      "beats": [
+        {
+          "name": "Завал",
+          "frame": 0
+        },
+        {
+          "name": "Команда",
+          "frame": 107
+        },
+        {
+          "name": "Улика",
+          "frame": 167
+        },
+        {
+          "name": "Признание",
+          "frame": 287
+        },
+        {
+          "name": "Допрос",
+          "frame": 313
+        },
+        {
+          "name": "Причина",
+          "frame": 379
+        },
+        {
+          "name": "Новый круг",
+          "frame": 481
+        }
+      ],
+      "events": {
+        "motor": 167,
+        "proof": 187,
+        "turn": 268,
+        "reset": 554
+      },
+      "assets": {
+        "video": "tests/test-01/N-ratchet/final.mp4",
+        "animation": "tests/test-01/N-ratchet/animation.json",
+        "editor": "tests/test-01/N-ratchet/source/editor.json",
+        "timing": "tests/test-01/N-ratchet/source/timing.json",
+        "shots": "tests/test-01/N-ratchet/source/final-shots.json",
+        "mouth": "tests/test-01/N-ratchet/source/mouth.json",
+        "dotlottie": "tests/test-01/N-ratchet/source/edit.lottie",
+        "animatic": "tests/test-01/N-ratchet/source/animatic.mp4",
+        "qa": "tests/test-01/qa/N/checks.json",
+        "stems": "tests/test-01/N-ratchet/stems/"
+      }
+    },
+    {
+      "id": "test01/O",
+      "short_id": "O",
+      "name": "Изнутри лотка",
+      "source_folder": "tests/test-01/O-slot/",
+      "montage": "Смотрим из щели принтера. Валик открывает разговор и захлопывает его. На выходе листа впервые переходим на внешнюю сторону.",
+      "acting": "Быстрая речь за стенкой аппарата, близкая протяжка. Просьба как будто на ухо машине.",
+      "use_when": "Машина невольно участвует в разговоре о ней самой.",
+      "guardrail": "Фильтрация не должна съедать согласные. Не перекрывать шторкой рот говорящего.",
+      "test_metrics": {
+        "frames": 538,
+        "seconds": 17.9333,
+        "hard_cuts": 4,
+        "fps": 30,
+        "gaps_frames": [
+          13,
+          6,
+          26,
+          8,
+          6,
+          7,
+          20,
+          37
+        ]
+      },
+      "beats": [
+        {
+          "name": "Завал",
+          "frame": 0
+        },
+        {
+          "name": "Команда",
+          "frame": 109
+        },
+        {
+          "name": "Улика",
+          "frame": 166
+        },
+        {
+          "name": "Признание",
+          "frame": 279
+        },
+        {
+          "name": "Допрос",
+          "frame": 303
+        },
+        {
+          "name": "Причина",
+          "frame": 357
+        },
+        {
+          "name": "Новый круг",
+          "frame": 438
+        }
+      ],
+      "events": {
+        "motor": 166,
+        "proof": 193,
+        "turn": 259,
+        "reset": 518
+      },
+      "assets": {
+        "video": "tests/test-01/O-slot/final.mp4",
+        "animation": "tests/test-01/O-slot/animation.json",
+        "editor": "tests/test-01/O-slot/source/editor.json",
+        "timing": "tests/test-01/O-slot/source/timing.json",
+        "shots": "tests/test-01/O-slot/source/final-shots.json",
+        "mouth": "tests/test-01/O-slot/source/mouth.json",
+        "dotlottie": "tests/test-01/O-slot/source/edit.lottie",
+        "animatic": "tests/test-01/O-slot/source/animatic.mp4",
+        "qa": "tests/test-01/qa/O/checks.json",
+        "stems": "tests/test-01/O-slot/stems/"
+      }
+    },
+    {
+      "id": "test01/P",
+      "short_id": "P",
+      "name": "Невесомость",
+      "source_folder": "tests/test-01/P-suspension/",
+      "montage": "Резкий разгон останавливается в воздухе. Держим парящие листы на всей цифре, отпускаем их на «ты».",
+      "acting": "Протяжное чтение между короткими фразами. Движение головы и очков растянуто до срыва.",
+      "use_when": "Короткий момент осознания, который герой переживает как целую вечность.",
+      "guardrail": "Субъективное замедление относится к предметам. Речь и губы идут в реальном времени.",
+      "test_metrics": {
+        "frames": 530,
+        "seconds": 17.6667,
+        "hard_cuts": 7,
+        "fps": 30,
+        "gaps_frames": [
+          6,
+          4,
+          18,
+          6,
+          3,
+          6,
+          10,
+          26
+        ]
+      },
+      "beats": [
+        {
+          "name": "Завал",
+          "frame": 0
+        },
+        {
+          "name": "Команда",
+          "frame": 104
+        },
+        {
+          "name": "Улика",
+          "frame": 159
+        },
+        {
+          "name": "Признание",
+          "frame": 317
+        },
+        {
+          "name": "Допрос",
+          "frame": 337
+        },
+        {
+          "name": "Причина",
+          "frame": 389
+        },
+        {
+          "name": "Новый круг",
+          "frame": 463
+        }
+      ],
+      "events": {
+        "motor": 159,
+        "proof": 190,
+        "turn": 299,
+        "reset": 510
+      },
+      "assets": {
+        "video": "tests/test-01/P-suspension/final.mp4",
+        "animation": "tests/test-01/P-suspension/animation.json",
+        "editor": "tests/test-01/P-suspension/source/editor.json",
+        "timing": "tests/test-01/P-suspension/source/timing.json",
+        "shots": "tests/test-01/P-suspension/source/final-shots.json",
+        "mouth": "tests/test-01/P-suspension/source/mouth.json",
+        "dotlottie": "tests/test-01/P-suspension/source/edit.lottie",
+        "animatic": "tests/test-01/P-suspension/source/animatic.mp4",
+        "qa": "tests/test-01/qa/P/checks.json",
+        "stems": "tests/test-01/P-suspension/stems/"
+      }
+    },
+    {
+      "id": "test01/Q",
+      "short_id": "Q",
+      "name": "Смена листа",
+      "source_folder": "tests/test-01/Q-fan/",
+      "montage": "Каждый пролёт бумаги вплотную к объективу уносит прежний план. После признания впервые даём чистую склейку.",
+      "acting": "Раздражённые вопросы Веры, бодрые деловые ответы. Шорохи прерывают жесты, но оставляют фразы целыми.",
+      "use_when": "Рабочий конвейер и растущий беспорядок, если сам предмет мотивирует переход.",
+      "guardrail": "Не отнимать у зрителя середину фразы и время на чтение цифры.",
+      "test_metrics": {
+        "frames": 536,
+        "seconds": 17.8667,
+        "hard_cuts": 6,
+        "fps": 30,
+        "gaps_frames": [
+          9,
+          11,
+          20,
+          13,
+          10,
+          9,
+          16,
+          32
+        ]
+      },
+      "beats": [
+        {
+          "name": "Завал",
+          "frame": 0
+        },
+        {
+          "name": "Команда",
+          "frame": 119
+        },
+        {
+          "name": "Улика",
+          "frame": 176
+        },
+        {
+          "name": "Признание",
+          "frame": 301
+        },
+        {
+          "name": "Допрос",
+          "frame": 329
+        },
+        {
+          "name": "Причина",
+          "frame": 385
+        },
+        {
+          "name": "Новый круг",
+          "frame": 464
+        }
+      ],
+      "events": {
+        "motor": 176,
+        "proof": 197,
+        "turn": 276,
+        "reset": 516
+      },
+      "assets": {
+        "video": "tests/test-01/Q-fan/final.mp4",
+        "animation": "tests/test-01/Q-fan/animation.json",
+        "editor": "tests/test-01/Q-fan/source/editor.json",
+        "timing": "tests/test-01/Q-fan/source/timing.json",
+        "shots": "tests/test-01/Q-fan/source/final-shots.json",
+        "mouth": "tests/test-01/Q-fan/source/mouth.json",
+        "dotlottie": "tests/test-01/Q-fan/source/edit.lottie",
+        "animatic": "tests/test-01/Q-fan/source/animatic.mp4",
+        "qa": "tests/test-01/qa/Q/checks.json",
+        "stems": "tests/test-01/Q-fan/stems/"
+      }
+    },
+    {
+      "id": "test01/R",
+      "short_id": "R",
+      "name": "Фальстарт",
+      "source_folder": "tests/test-01/R-ahead/",
+      "montage": "Показываем запуск до обещания. Зритель уже прочёл отчёт, а Вера всё ещё смотрит на Чатика. Держим её ошибку.",
+      "acting": "Чатик спешит услужить и кивает ещё до конца просьбы. Вера сбивается, взгляд догоняет смысл.",
+      "use_when": "Зритель раньше героя понимает, чем кончится услуга.",
+      "guardrail": "Мотор должен иметь видимую причину. Не менять порядок слов ради форы.",
+      "test_metrics": {
+        "frames": 554,
+        "seconds": 18.4667,
+        "hard_cuts": 6,
+        "fps": 30,
+        "gaps_frames": [
+          7,
+          4,
+          34,
+          8,
+          6,
+          4,
+          14,
+          27
+        ]
+      },
+      "beats": [
+        {
+          "name": "Завал",
+          "frame": 0
+        },
+        {
+          "name": "Команда",
+          "frame": 127
+        },
+        {
+          "name": "Улика",
+          "frame": 129
+        },
+        {
+          "name": "Признание",
+          "frame": 317
+        },
+        {
+          "name": "Допрос",
+          "frame": 340
+        },
+        {
+          "name": "Причина",
+          "frame": 407
+        },
+        {
+          "name": "Новый круг",
+          "frame": 486
+        }
+      ],
+      "events": {
+        "motor": 129,
+        "proof": 153,
+        "turn": 297,
+        "reset": 534
+      },
+      "assets": {
+        "video": "tests/test-01/R-ahead/final.mp4",
+        "animation": "tests/test-01/R-ahead/animation.json",
+        "editor": "tests/test-01/R-ahead/source/editor.json",
+        "timing": "tests/test-01/R-ahead/source/timing.json",
+        "shots": "tests/test-01/R-ahead/source/final-shots.json",
+        "mouth": "tests/test-01/R-ahead/source/mouth.json",
+        "dotlottie": "tests/test-01/R-ahead/source/edit.lottie",
+        "animatic": "tests/test-01/R-ahead/source/animatic.mp4",
+        "qa": "tests/test-01/qa/R/checks.json",
+        "stems": "tests/test-01/R-ahead/stems/"
+      }
+    },
+    {
+      "id": "test01/S",
+      "short_id": "S",
+      "name": "Один в один",
+      "source_folder": "tests/test-01/S-rhyme/",
+      "montage": "Печатный и настоящий портрет занимают одну точку. Несколько подмен листа лицом, затем отъезд к обоим оригиналам.",
+      "acting": "Вопрос и ответ зеркалят мелодику. Чатик позирует неподвижно, затем повторяет наклон Веры.",
+      "use_when": "Гэг про сходство, копию или подмену, которую можно увидеть без звука.",
+      "guardrail": "Совмещать глаза и размер портретов. Не резать на моргании.",
+      "test_metrics": {
+        "frames": 584,
+        "seconds": 19.4667,
+        "hard_cuts": 9,
+        "fps": 30,
+        "gaps_frames": [
+          11,
+          10,
+          23,
+          11,
+          10,
+          10,
+          18,
+          30
+        ]
+      },
+      "beats": [
+        {
+          "name": "Завал",
+          "frame": 0
+        },
+        {
+          "name": "Команда",
+          "frame": 117
+        },
+        {
+          "name": "Улика",
+          "frame": 180
+        },
+        {
+          "name": "Признание",
+          "frame": 300
+        },
+        {
+          "name": "Допрос",
+          "frame": 328
+        },
+        {
+          "name": "Причина",
+          "frame": 387
+        },
+        {
+          "name": "Новый круг",
+          "frame": 491
+        }
+      ],
+      "events": {
+        "motor": 180,
+        "proof": 204,
+        "turn": 277,
+        "reset": 564
+      },
+      "assets": {
+        "video": "tests/test-01/S-rhyme/final.mp4",
+        "animation": "tests/test-01/S-rhyme/animation.json",
+        "editor": "tests/test-01/S-rhyme/source/editor.json",
+        "timing": "tests/test-01/S-rhyme/source/timing.json",
+        "shots": "tests/test-01/S-rhyme/source/final-shots.json",
+        "mouth": "tests/test-01/S-rhyme/source/mouth.json",
+        "dotlottie": "tests/test-01/S-rhyme/source/edit.lottie",
+        "animatic": "tests/test-01/S-rhyme/source/animatic.mp4",
+        "qa": "tests/test-01/qa/S/checks.json",
+        "stems": "tests/test-01/S-rhyme/stems/"
+      }
+    },
+    {
+      "id": "test01/T",
+      "short_id": "T",
+      "name": "Уже всё",
+      "source_folder": "tests/test-01/T-curtain/",
+      "montage": "После объяснения отъезжаем и закрываем сцену бумагой. Вера останавливает мнимый финал новой просьбой, лист соскальзывает.",
+      "acting": "Категорический ответ. Длинный выдох в тишине, потом у Веры возникает оптимистичная мысль. Чатик снова вскидывается.",
+      "use_when": "Второй панч, если первый ответ уже годится для финала.",
+      "guardrail": "В паузе должно продолжаться действие. Не закончить звук и не поставить настоящую заставку.",
+      "test_metrics": {
+        "frames": 582,
+        "seconds": 19.4,
+        "hard_cuts": 7,
+        "fps": 30,
+        "gaps_frames": [
+          9,
+          9,
+          19,
+          11,
+          7,
+          10,
+          43,
+          35
+        ]
+      },
+      "beats": [
+        {
+          "name": "Завал",
+          "frame": 0
+        },
+        {
+          "name": "Команда",
+          "frame": 110
+        },
+        {
+          "name": "Улика",
+          "frame": 167
+        },
+        {
+          "name": "Признание",
+          "frame": 283
+        },
+        {
+          "name": "Допрос",
+          "frame": 307
+        },
+        {
+          "name": "Причина",
+          "frame": 364
+        },
+        {
+          "name": "Новый круг",
+          "frame": 489
+        }
+      ],
+      "events": {
+        "motor": 167,
+        "proof": 187,
+        "turn": 260,
+        "reset": 562
+      },
+      "assets": {
+        "video": "tests/test-01/T-curtain/final.mp4",
+        "animation": "tests/test-01/T-curtain/animation.json",
+        "editor": "tests/test-01/T-curtain/source/editor.json",
+        "timing": "tests/test-01/T-curtain/source/timing.json",
+        "shots": "tests/test-01/T-curtain/source/final-shots.json",
+        "mouth": "tests/test-01/T-curtain/source/mouth.json",
+        "dotlottie": "tests/test-01/T-curtain/source/edit.lottie",
+        "animatic": "tests/test-01/T-curtain/source/animatic.mp4",
+        "qa": "tests/test-01/qa/T/checks.json",
+        "stems": "tests/test-01/T-curtain/stems/"
+      }
     }
   ]
 }

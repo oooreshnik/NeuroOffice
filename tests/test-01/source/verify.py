@@ -6,7 +6,8 @@ def level(buf):return round(float(db(rms(buf))),2)
 def proof(p):
     d=P(p['folder'])
     src=d/'source'
-    out=P('qa')/p['id'];out.mkdir(exist_ok=True,parents=True)
+    audit='--audit' in sys.argv
+    out=P('.cache/audit' if audit else 'qa')/p['id'];out.mkdir(exist_ok=True,parents=True)
     t=read(src/'timing.json')
     file=d/'final.mp4'
     n=t['frames']
@@ -68,7 +69,7 @@ def proof(p):
     assert edges==[m['tm'] for m in movie['markers']]
     silent=round(float(np.corrcoef(snd[:,0],mix[:,0])[0,1]),5)
     # Poster from the decoded master, no unrelated stills.
-    sp.run(['ffmpeg','-y','-v','error','-i',str(file),'-frames:v','1','-vf','scale=450:800','-q:v','2',str(src/'poster.jpg')],check=True)
+    sp.run(['ffmpeg','-y','-v','error','-i',str(file),'-frames:v','1','-vf','scale=450:800','-q:v','2',str((out if audit else src)/'poster.jpg')],check=True)
     k=75
     chain=np.concatenate((snd[-k*F:],snd[:k*F],snd[-k*F:],snd[:k*F]))
     tmp=P('.cache')/(p['id']+'-loop.wav')
@@ -77,11 +78,18 @@ def proof(p):
     sp.run(['ffmpeg','-y','-v','error','-threads','2','-i',str(file),'-i',str(tmp),'-filter_complex',filt,'-map','[v]','-map','1:a','-c:v','libx264','-threads','2','-crf','19','-preset','veryfast','-c:a','aac','-b:a','160k','-movflags','+faststart',str(out/'loop.mp4')],check=True)
     report=dict(id=p['id'],file=file.as_posix(),sha256=hashlib.sha256(file.read_bytes()).hexdigest(),frames=n,seconds=round(n/30,4),image='1080 × 1920 · H.264 · 30 fps',audio='AAC · 44.1 kHz · stereo',lufs=integrated,truePeak=peak,sourceCorrelation=silent,editFrames=edges[1:],seam=dict(rgbMAE=round(delta[0],3),lastSteps=delta[-3:].round(3).tolist(),firstSteps=delta[1:4].round(3).tolist(),audioStep=float(abs(snd[0]-snd[-1]).max()),last50ms=level(snd[-2205:]),first50ms=level(snd[:2205])),lips=speech,mouthCurveVerified=True)
     save(out/'checks.json',report)
+    assert silent>.96
+    if audit:
+        assert report['sha256']==read(P('qa')/p['id']/'checks.json')['sha256']
+    else:
+        ids=sorted({f for m in edges+[t['events']['turn'],t['events']['proof'],t['events']['reset']] for f in range(m-3,m+5) if 0<=f<n})
+        board(ids,'cuts',8)
     print(p['id'],integrated,peak,report['seam']['rgbMAE'],silent,flush=True)
 if __name__=='__main__':
     import time
+    which=sys.argv[1] if len(sys.argv)>1 else 'KLMNOPQRST'
     for p in profiles:
-        if len(sys.argv)>1 and p['id'] not in sys.argv[1]:continue
+        if p['id'] not in which:continue
         f=P(p['folder'])/'final.mp4'
         for _ in range(500):
             if f.exists() and sp.run(['ffprobe','-v','quiet',str(f)]).returncode==0:break

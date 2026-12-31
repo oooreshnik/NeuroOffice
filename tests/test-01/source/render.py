@@ -38,4 +38,5 @@ def run(p):
         video(d/'animation.json',d/'final.mp4',1080,1,d/'stems/mix.wav')
     print(p['id'],flush=True)
 if __name__=='__main__':
-    with ThreadPoolExecutor(2) as pool:list(pool.map(run,[p for p in profiles if len(sys.argv)<3 or p['id'] in sys.argv[2]]))
+    which=sys.argv[2] if len(sys.argv)>2 else 'KLMNOPQRST'
+    with ThreadPoolExecutor(2) as pool:list(pool.map(run,[p for p in profiles if p['id'] in which]))

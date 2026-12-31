@@ -49,3 +49,7 @@
 [Эксперимент · Виброрежим](episodes/exp-vibro/) · [Тест Lottie](TEST-REPORT.md) · 10 с, 60 fps, вне нумерации.
 
 [**Lottie Engine**](tools/lottie-studio/docs/ENGINE.md) · [Запуск Центра и Studio](Start-Lottie.cmd) · [Эталоны героев](tools/lottie-studio/public/library/office-cast.json). Lottie — основной движок новых серий. Motion Studio сохраняется для истории и явного резерва.
+
+## Режиссёрские профили
+
+[Центр → Lottie](http://127.0.0.1:8808/#lottie) · [Тест 01, двадцать постановок](tests/test-01/) · [Выбор по названию и ID](tests/test-01/PROFILE-LIBRARY.md) · [Контекст для агента](tests/test-01/profile-library.json) · [Приёмка](tests/test-01/qa/KT.md). Сравнение от двух до шести окон. Решение о стилистике остаётся за авторами.

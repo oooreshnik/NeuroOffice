@@ -10,7 +10,13 @@ const resolveIds=ids=>[...new Set((ids||[]).map(id=>pool.find(p=>p.id===id)).fil
 try{
  const state=JSON.parse(localStorage.getItem(key)||'{}')
  const restored=resolveIds(state.windows), shuffled=resolveIds(state.order)
- if(shuffled.length===pool.length){order=shuffled;blind=!!state.blind}
+ if(shuffled.length){
+  blind=!!state.blind
+  // Keep the original blind numbers when new profiles join the library.
+  const extra=pool.filter(p=>!shuffled.includes(p))
+  if(blind)shuffle(extra)
+  order=[...shuffled,...extra]
+ }
  if(modes.includes(restored.length))chosen=restored
  if(chosen[state.active])active=state.active
  cards=state.cards||{}
@@ -21,21 +27,37 @@ function persist(){
   localStorage.setItem(key,JSON.stringify({order:order.map(p=>p.id),windows:chosen.map(p=>p.id),active,blind,cards,only}))
  }catch{$('#message').textContent='Не удалось сохранить выбор в браузере.'}
 }
+function shuffle(items){
+ for(let i=items.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[items[i],items[j]]=[items[j],items[i]]}
+}
 const card=p=>cards[p.id]??={scores:['','',''],comment:'',notes:[],fav:false}
 const favorites=()=>order.filter(p=>card(p).fav)
+// Every batch must fit a real layout. Seven picks become 4+3, eleven become 6+3+2.
+function batches(list){
+ const result=[]
+ for(let start=0;start<list.length;){
+  const left=list.length-start
+  const n=left===7?4:left===5&&start>0?3:Math.min(6,left)
+  result.push(list.slice(start,start+n))
+  start+=n
+ }
+ return result
+}
 const fill=(list,n)=>[...new Set([...list,...order])].slice(0,n)
 const heart=p=>'<button class="heart" data-heart="'+order.indexOf(p)+'"></button>'
 const reviewButton=p=>'<button data-review="'+order.indexOf(p)+'">Оценить</button>'
 const label=p=>blind?title(p):p.id+' · '+title(p)
 const score=p=>card(p).scores.map(v=>v||'–').join(' / ')
-function refresh(){
+function refresh(save=true){
  const fav=favorites()
+ const pages=batches(fav).length
+ if(page>=pages)page=0
  $('#manual').hidden=true;$('#manual').value=''
  $('#message').textContent=''
  $('#total').textContent=fav.length
  $('#copy').disabled=!fav.length
  $('#compare').disabled=fav.length<2
- $('#compare').textContent=fav.length>6?'Сравнить · '+(page+1)+'/2':'Сравнить'
+ $('#compare').textContent=pages>1?'Сравнить · '+(page+1)+'/'+pages:'Сравнить'
  $('#filter').setAttribute('aria-pressed',only)
  $$('.heart').forEach(b=>{
   const p=order[b.dataset.heart],on=card(p).fav
@@ -48,14 +70,25 @@ function refresh(){
  $('#picks').innerHTML=fav.map(p=>'<button data-review="'+order.indexOf(p)+'">'+label(p)+' · '+score(p)+'</button>').join('')
  $('#picks').title=criteria.join(' / ')
  if(only&&!fav.length)$('#message').textContent='Отметьте профили сердечком или отключите фильтр.'
- persist()
+ if(save)persist()
 }
+// A standalone tab and the embedded comparison share one origin.
+window.addEventListener('storage',e=>{
+ if(e.key!==key||!e.newValue)return
+ const next=JSON.parse(e.newValue).cards
+ if(!next)return
+ for(const [id,value] of Object.entries(next)){
+  if(cards[id])Object.assign(cards[id],value)
+  else cards[id]=value
+ }
+ refresh(false)
+})
 $('#filter').onclick=()=>{only=!only;refresh()}
 $('#compare').onclick=()=>{
- const fav=favorites(), group=fav.length>6?fav.slice(page*5,page*5+5):fav
+ const groups=batches(favorites()), group=groups[page]
  const n=modes.find(n=>n>=group.length)
  chosen=fill(group,n)
- page=fav.length>6?1-page:0
+ page=(page+1)%groups.length
  pause();position=active=0;render()
  if(group.length<n)$('#message').textContent='Последнее окно добавлено для сравнения с пятёркой.'
  $('#screen').scrollIntoView()
@@ -88,7 +121,7 @@ function historyList(){
 function openReview(p){
  pause();editing=p
  const c=card(p),i=chosen.indexOf(p)
- stamp=i<0?null:vs[i].currentTime
+ stamp=i<0?null:vs[i].seeking||vs[i].readyState<2?local(p,position):vs[i].currentTime
  $('#reviewName').textContent=label(p)
  $('#ratings').innerHTML=criteria.map((s,j)=>'<label>'+s+'<select><option value="">Без оценки</option>'+[1,2,3,4,5].map(x=>'<option>'+x+'</option>').join('')+'</select></label>').join('')
  $$('#ratings select').forEach((el,j)=>{
@@ -143,7 +176,13 @@ function align(force){
   if(i===active&&!force)return
   const b=bounds(chosen[i]),to=Math.min(b[7]-1/60,local(chosen[i],position))
   const diff=to-v.currentTime
-  if(force||(!v.seeking&&Math.abs(diff)>.17))v.currentTime=Math.max(0,to)
+  // Give a decoder time to resume after seeking. Otherwise a slow six-up
+  // comparison can repeatedly discard the very frames it just decoded.
+  const now=performance.now()
+  if(force||(!v.seeking&&Math.abs(diff)>.17&&now>=(v.nextCorrection||0))){
+   v.currentTime=Math.max(0,to)
+   v.nextCorrection=now+800
+  }
   const speed=i===active?rate:Math.min(3,Math.max(.35,rate*(b[k+1]-b[k])/(a[k+1]-a[k])+diff*.34))
   if(Math.abs(speed-v.playbackRate)>.025)v.playbackRate=speed
   if(playing&&i!==active&&v.paused&&!v.ended&&!v.seeking)v.play().catch(()=>{})
@@ -191,7 +230,8 @@ function transfer(i){
  })
  $('#active').textContent=blind?title(p):p.id+' · '+p.name
  $('#marks').innerHTML=names.map((n,j)=>'<button class="beat" data-jump="'+j+'"><b>'+pad(j+1)+'</b>'+beatName(j)+'<span>'+clock(local(p,j))+'</span></button>').join('')
- align(true);paint()
+ // Changing the audible player should not trigger six simultaneous seeks.
+ align(!playing);paint()
  if(playing&&vs[i].paused)play()
 }
 function choose(p,i){
@@ -213,14 +253,15 @@ function render(){
  document.documentElement.style.setProperty('--count',chosen.length===6?3:chosen.length)
  document.body.dataset.windows=chosen.length
  $$('.pair button').forEach(b=>b.classList.toggle('on',+b.dataset.count===chosen.length))
- $('#players').innerHTML=chosen.map((p,i)=>'<article class="panel"><div class="caption"><b class="index">'+id(p)+'</b><select aria-label="Окно '+(i+1)+'">'+order.map((x,j)=>'<option value="'+j+'" '+(x===p?'selected':'')+'>'+title(x)+'</option>').join('')+'</select>'+heart(p)+'</div><video playsinline muted preload="auto" tabindex="0" aria-label="Слушать '+title(p)+'" poster="'+p.folder+'/source/poster.jpg" src="'+p.folder+'/final.mp4"></video><div class="meta"><button>Слушать</button>'+reviewButton(p)+'<span class="elapsed"></span>'+(blind?'':'<a target="_blank" href="'+p.folder+'/final.mp4">MP4 ↗</a>')+'</div></article>').join('')
+ $('#players').innerHTML=chosen.map((p,i)=>'<article class="panel"><div class="caption"><b class="index">'+id(p)+'</b><select aria-label="Окно '+(i+1)+'">'+order.map((x,j)=>'<option value="'+j+'" '+(x===p?'selected':'')+'>'+(x===p?title(x):label(x))+'</option>').join('')+'</select>'+heart(p)+'</div><video playsinline muted preload="auto" tabindex="0" aria-label="Слушать '+title(p)+'" poster="'+p.folder+'/source/poster.jpg" src="'+p.folder+'/final.mp4"></video><div class="meta"><button>Слушать</button>'+reviewButton(p)+'<span class="elapsed"></span>'+(blind?'':'<a target="_blank" href="'+p.folder+'/final.mp4">MP4 ↗</a>')+'</div></article>').join('')
  vs=$$('.panel video')
  vs.forEach((v,i)=>{
   const panel=v.closest('.panel')
   panel.querySelector('select').onchange=e=>choose(order[+e.target.value],i)
   panel.querySelector('.meta button').onclick=()=>transfer(i)
-  v.onclick=()=>{transfer(i);if(!playing)play()}
+  v.onclick=()=>{if(playing&&i===active){pause();return}transfer(i);if(!playing)play()}
   v.onkeydown=e=>{if(e.key==='Enter')v.click()}
+  v.onseeked=()=>{v.nextCorrection=performance.now()+450}
   v.onended=()=>{if(v===vs[active]&&playing){pause();seek(loop?0:7);if(loop)play()}}
   v.onloadedmetadata=()=>{if(vs.includes(v))v.currentTime=Math.max(0,Math.min(v.duration-.02,local(chosen[i],position)))}
  })
@@ -245,7 +286,7 @@ $('.pair').onclick=e=>{
 $('#blind').onclick=()=>{
  page=0;blind=!blind
  if(blind){
-  for(let i=order.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]]}
+  shuffle(order)
   chosen=order.slice(0,chosen.length);active=0;position=0
  }else order=[...pool]
  blindUI()
@@ -254,7 +295,17 @@ function blindUI(){
  $('#blind').setAttribute('aria-pressed',blind)
  $('#blind').textContent=blind?'Открыть названия':'Скрыть названия'
  render()
+ document.dispatchEvent(new CustomEvent('test01:blind',{detail:blind}))
 }
+// The Center sends only a stable ID. Keep the rest of the selection intact.
+document.addEventListener('test01:select',event=>{
+ const p=pool.find(p=>'test01/'+p.id===event.detail)
+ if(blind||!p)return
+ pause()
+ position=0
+ if(chosen.includes(p))transfer(chosen.indexOf(p))
+ else choose(p,active)
+})
 $('#examples').innerHTML=TEST.references.map(c=>{
  const f='references/'+c.id+'/'
  return '<article class="clip"><video controls playsinline loop muted preload="none" poster="'+f+'preview.jpg" src="'+f+'preview.mp4"></video><h3>'+c.name+'</h3><p>'+c.purpose+'</p><small>'+c.key+' · '+c.frames+' кадров</small><p>'+c.params+'</p>'+links([[f+'animation.json','JSON'],[f+'build.mjs','Код'],[f+'source/clip.json','Параметры'],[f+'preview.mp4','MP4']])+'</article>'
@@ -266,4 +317,4 @@ document.addEventListener('keydown',e=>{
  if(e.code==='ArrowRight')seek(Math.min(6,Math.floor(position)+1))
  if(e.code==='ArrowLeft')seek(Math.max(0,Math.floor(position)-1))
 })
-blindUI();render();requestAnimationFrame(tick)
+blindUI();requestAnimationFrame(tick)

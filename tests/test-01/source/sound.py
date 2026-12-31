@@ -79,6 +79,10 @@ def score(p):
     a,b,c,h,q,r,s=[l['start'] for l in lines]
     print_at=lines[1]['end']-5
     reveal=c-4
+    if key=='R':
+        print_at=b+2
+        reveal=print_at+24
+    if key=='P': reveal=c+8
     title=['Завал','Команда','Улика','Признание','Допрос','Причина','Новый круг']
     beats=[dict(name=t,frame=v) for t,v in zip(title,[0,b,print_at,h,q,r,s])]
     events=dict(motor=print_at,proof=reveal,turn=lines[2]['end']-12,reset=n-20)
@@ -109,6 +113,25 @@ def score(p):
     for t in (n-18,n-6,6,18):feed(t)
     for j in range(7):sheet(n-14+j*6,.42-j*.12)
     sheet(b-7,.1)
+    if key=='Q':
+        for u in [b-6,reveal-7,events['turn']-3,r-4,s-6]:
+            sheet(u-5,-.4);sheet(u-1,.55)
+    if key=='N':
+        for u in [a+26,events['turn'],q+10]:
+            cue(u,.083,lambda x,w:np.sin(2*np.pi*305*x)+smooth(w,3),.06)
+    if key=='O':
+        # A second, close set of rollers frames the scene from inside the paper slot.
+        for u in [a+5,print_at-6,s-8]:feed(u)
+        mask=np.interp(np.arange(T)/F,[0,print_at-6,print_at,h,h+6,s-8,s,T/F],[1,1,0,0,1,1,0,0])
+        for ch in range(2):
+            vo[:,ch]+=mask*.55*(smooth(vo[:,ch],12)-vo[:,ch])
+        wav(st/'vo.wav',vo)
+    if key=='P':
+        cue(print_at,.8,lambda u,w:np.sin(2*np.pi*(280*u-130*u*u)),.031)
+        sheet(events['turn']-3,-.4)
+    if key=='M':sheet(events['turn']-11,-.16)
+    if key=='T':
+        sheet(lines[5]['end']+4,.22);sheet(s-8,-.25)
     musicfile='../../studio/quiet-exit/audio/music-22s-0a74b2b2daad.wav'
     music=np.frombuffer(sp.check_output(['ffmpeg','-v','error','-i',musicfile,'-ac','2','-ar',str(R),'-f','f32le','-']),'<f4').reshape(-1,2).astype(float)
     # Use one complete phrase from the same existing score. Preserve pitch with atempo.
@@ -125,7 +148,17 @@ def score(p):
         # A breath around the evidence, never drop the bed at the boundary.
         gap={'C':reveal,'B':s,'E':print_at,'J':r}[key]
         music*=np.interp(np.arange(T)/F,[gap-4,gap,gap+10,gap+15],[1,.22,.22,1])[:,None]
+    if key in 'KLMNOPQRST':
+        lo,hi={'K':(h-10,q-10),'L':(print_at,reveal),'M':(reveal,events['turn']),
+               'N':(r,r+23),'O':(a,print_at),'P':(reveal,events['turn']),
+               'Q':(h,h+12),'R':(reveal,c),'S':(events['turn'],h+9),'T':(lines[5]['end'],s)}[key]
+        music*=np.interp(np.arange(T)/F,[lo-5,lo,hi,hi+5],[1,.06 if key in 'KPT' else .32,.14,1])[:,None]
     mix=music+vo+fx
+    if key in 'KLMNOPQRST' and abs(mix).max()>.87:
+        gain=.87/abs(mix).max()
+        mix*=gain
+        vo*=gain;fx*=gain;music*=gain
+        wav(st/'vo.wav',vo)
     assert abs(mix).max()<1
     for name,val in [('music',music),('sfx',fx),('mix',mix)]:wav(st/(name+'.wav'),val)
     save(src/'mix.json',dict(tempo=speed,rmsDB={k:round(db(rms(v)),2) for k,v in zip(['vo','music','sfx','mix'],[vo,music,fx,mix])},peakDB=round(db(abs(mix).max()),2)))
@@ -133,4 +166,6 @@ if __name__=='__main__':
     P('.cache').mkdir(exist_ok=True)
     if 'ingest' in sys.argv:ingest()
     else:
-        for p in profiles:score(p)
+        which=next((x for x in sys.argv[1:] if x.isupper()),'KLMNOPQRST')
+        for p in profiles:
+            if p['id'] in which:score(p)
