@@ -31,6 +31,10 @@ await chromium(async(call,ev)=>{
  await size(1366)
  await call('Page.navigate',{url:center+'/#lottie'})
  await wait("document.querySelectorAll('.lt-canvas svg').length==="+cast.length)
+ for(const c of cast){
+   const actual=await ev(`document.querySelector('.lt-card.${c.id} svg').getAttribute('viewBox')`)
+   assert.equal(actual,(c.previewViewBox||[0,0,724,724]).join(' '),'Preview frame '+c.id)
+ }
  await ev("document.querySelector('.chatik [data-action=surprise]').click()")
  const url=await ev("document.querySelector('.chatik .lt-open').href")
  assert.equal(url,studio+'/#cast=chatik.surprise')

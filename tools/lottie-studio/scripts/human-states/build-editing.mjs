@@ -167,9 +167,15 @@ function part(name,items,id,t,c){
  const morphs={
    'left-arm':['M30 187Q20 184 9 170Q2 162 12 151Q29 144 54 139Q60 126 78 130L102 134L112 232H74L84 204L66 169L42 173L38 187Z',null,null,'M21 160Q27 163 32 175L60 158M70 138Q76 142 79 154M85 210L77 231'],
    'left-hand':['M29 186L40 176L33 174Q21 172 14 164Q4 154 1 159Q-4 156 -8 162Q-9 169 -3 174L8 181Q18 185 23 190Q26 191 29 186Z','M1 159L11 169M-3 174L8 177']};
- const targets=id==='kira'&&t.openHand?morphs[name]:null;
+ const targets=id==='kira'&&t.openHand&&name==='left-arm'?morphs[name]:null;
  const arr=items.flatMap((item,i)=>primitive(item,targets?.[i])).reverse();
- const k=name==='brows'?clean({p:offset(t.brow)}):name==='mouth'?pivot(c.mouthPivot,clean({s:key(t.mouth)})):{};
+ if(id==='kira'&&t.openHand&&name==='left-hand'){
+    const wrist=[60,212];
+    const travel=[[0,60,212],[13,60,212],[32,33,178],[92,33,178],[125,60,212],[179,60,212]];
+    const turn=[[0,0],[13,0],[32,-106],[92,-106],[125,0],[179,0]];
+    return group(name,arr,pivot(wrist,{p:keys(travel),r:keys(turn)}));
+  }
+  const k=name==='brows'?clean({p:offset(t.brow)}):name==='mouth'?pivot(c.mouthPivot,clean({s:key(t.mouth)})):{};
  if(name==='mouth'&&t.gasp){
    const [x,y]=c.mouthPivot,col=id==='kira'?'#bd3d4c':'#c7494b',tongue=id==='kira'?'#ff7072':'#ff7374';
    const gasp=vector(api=>{api.e(x,y,5.1,7.1,col,'#1c1022',2.2);api.e(x,y+3.1,3.2,2.1,tongue,null,0)}).shapes;
