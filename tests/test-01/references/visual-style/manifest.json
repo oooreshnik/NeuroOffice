@@ -25,7 +25,10 @@
         {
           "path": "c02/scene.mjs",
           "bytes": 12355,
-          "sha256": "95f9eda69fea0fd6e8aec172ca6450b39e3ae07da573c0891165b3648f0e9951"
+          "sha256": "95f9eda69fea0fd6e8aec172ca6450b39e3ae07da573c0891165b3648f0e9951",
+          "git_blob_sha256": "222487de85bc05e2c7e73e7d8e398e9a564056efb0055cbba228191ff567e270",
+          "git_blob_bytes": 12354,
+          "normalization": "Git normalized CRLF to LF; code unchanged"
         },
         {
           "path": "c02/cover.png",
@@ -66,7 +69,10 @@
         {
           "path": "c13/scene.mjs",
           "bytes": 8102,
-          "sha256": "139c24a700dd9360d0a2fe2401fe0f9d1a77e7a17e51b0fa01dc2f46fcd57c6b"
+          "sha256": "139c24a700dd9360d0a2fe2401fe0f9d1a77e7a17e51b0fa01dc2f46fcd57c6b",
+          "git_blob_sha256": "d93493e3afd77a428c75635377ae45472e45ac3335c6db644d349636ef81a52b",
+          "git_blob_bytes": 8101,
+          "normalization": "Git normalized CRLF to LF; code unchanged"
         },
         {
           "path": "c13/cover.png",
@@ -107,7 +113,10 @@
         {
           "path": "c66/scene.mjs",
           "bytes": 10351,
-          "sha256": "dc502094f4431d4748184fb8696ae31d32e6bb04d1802a2e211012ddcd5d70c9"
+          "sha256": "dc502094f4431d4748184fb8696ae31d32e6bb04d1802a2e211012ddcd5d70c9",
+          "git_blob_sha256": "0f0cdee92eacc442fe37a633eb5e9c7f69463f45aaff12ddd90e5686a15da99c",
+          "git_blob_bytes": 10350,
+          "normalization": "Git normalized CRLF to LF; code unchanged"
         },
         {
           "path": "c66/cover.png",
@@ -131,7 +140,10 @@
     {
       "path": "stage.mjs",
       "bytes": 6587,
-      "sha256": "a3b81bed53b8c977993c17e12078be261048dc480a546bfc3c9817e0451b1e00"
+      "sha256": "a3b81bed53b8c977993c17e12078be261048dc480a546bfc3c9817e0451b1e00",
+      "git_blob_sha256": "bf0deac9a8eae5fcc555a486323332e8f7bbd8b14666d1bd508c1bb494aede34",
+      "git_blob_bytes": 6586,
+      "normalization": "Git normalized CRLF to LF; code unchanged"
     },
     {
       "path": "lottie/vector.mjs",
@@ -148,5 +160,6 @@
       "bytes": 6129,
       "sha256": "faf8974d89d16205e57a4577301ef66ad5473b43f2f70b3a35de88a833c61770"
     }
-  ]
+  ],
+  "hash_note": "sha256 is the exact original local file; git_blob_sha256, when present, records Git LF-normalized committed bytes."
 }
