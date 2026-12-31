@@ -8,7 +8,7 @@ PACK = "neurooffice.context-pack.v1"
 EPISODE_SCHEMA = "neurooffice.episode.v1"
 ENGINE = Path(__file__).resolve().parent
 DEFAULT_REPO = Path(os.environ.get("NEUROOFFICE_ROOT", str(ENGINE.parents[2])))
-CANON_REFS = ["universe/CANON.md", "universe/canon.json"]
+CANON_REFS = ["universe/CANON.md", "universe/canon.json", "editorial/TONE.md"]
 BASELINE = ["AGENTS.md","memory/CURRENT.md","cast/README.md","cast/manifest.json",*CANON_REFS]
 MODES = {
  "scripting": ("Сценарий","scripting.md",["tools/writers-room/README.md",".agents/skills/neurooffice-writers-room/SKILL.md"]),
@@ -73,7 +73,7 @@ def canon(repo):
     if d.get("status")!="approved_foundation":
         return None
     fields=("schema_version","decision_date","status","source","premise","permanent_cast_ids",
-            "reserved_guest_ids","guest_policy","formats","legacy_short_ids","development_draft","production_engine")
+            "reserved_guest_ids","guest_policy","formats","legacy_short_ids","development_draft","production_engine","editorial_tone")
     result={k:d[k] for k in fields if k in d}
     result["references"]=[repo.ref(p) for p in CANON_REFS]
     return result
@@ -270,6 +270,8 @@ def render_context(manifest, chars, problems):
         lines.append("## Current approved universe (not story approval)")
         lines.append("Canon: universe/CANON.md; machine-readable rules: universe/canon.json")
         lines.append("Premise: "+str(current.get("premise","")))
+        if current.get("editorial_tone"):
+            lines.append("Editorial tone: "+json.dumps(current["editorial_tone"],ensure_ascii=False,separators=(",",":")))
         lines.append("Formats: "+json.dumps(current.get("formats",{}),ensure_ascii=False,separators=(",",":")))
         lines.append("Permanent cast IDs: "+", ".join(current.get("permanent_cast_ids",[])))
         lines.append("Reserved guests, episodic only and requiring explicit approval: "+", ".join(current.get("reserved_guest_ids",[])))

@@ -69,6 +69,13 @@ class TestCore(unittest.TestCase):
             save_feedback(self.state, "missing", "approve")
         self.assertEqual(before, self.state)
 
+    def test_editorial_tone_both_formats(self):
+        import json
+        from pathlib import Path
+        expected = json.loads((Path(__file__).resolve().parents[2] / "universe" / "canon.json").read_text(encoding="utf-8"))["editorial_tone"]
+        for kind in ("short_sketch", "main_episode"):
+            self.assertEqual(build_generation_prompt(self.state, "Test", [], kind)["editorial_tone"], expected)
+
     def test_adapter_contract(self):
         prompt = build_generation_prompt(self.state, "Файл", ["vera","chatik"])
         self.assertEqual(prompt["allowed_character_ids"], ["chatik","vera"])

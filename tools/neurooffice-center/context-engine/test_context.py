@@ -19,6 +19,7 @@ class ContextTests(unittest.TestCase):
         d=c.catalog(self.repo)
         approved=d['canon']
         self.assertEqual(approved['status'],'approved_foundation')
+        self.assertEqual(approved['editorial_tone']['source'],'editorial/TONE.md')
         self.assertEqual(approved['formats']['main_episode']['aspect_ratio'],'16:9')
         self.assertEqual(approved['formats']['main_episode']['duration_seconds'],{'min':180,'max':300})
         self.assertEqual(approved['formats']['short_sketch']['aspect_ratio'],'9:16')
@@ -46,6 +47,7 @@ class ContextTests(unittest.TestCase):
         self.assertEqual(m['canon']['premise'],approved['premise'])
         self.assertTrue(set(c.CANON_REFS)<=set(r['path'] for r in m['sources']))
         text=c.render_context(m,chars,problems)
+        self.assertIn(approved['editorial_tone']['direction'],text)
         for value in (approved['premise'],'16:9','9:16','short_sketch','"participation":"guest"','"participation":"regular"','Selection is not approval'):
             self.assertIn(value,text)
 
