@@ -1,0 +1,31 @@
+{
+  "frames": 720,
+  "fps": 30,
+  "seconds": 24,
+  "runtime": "@hyperframes/core 0.10.84",
+  "studio_revision": "83e07669cb17424b8d2664034c3ee90d",
+  "sha256": {
+    "final.mp4": "bc839b35e31dfd0692a5024ea083fdd61e64a9547d87e010bc3479b2ac825078",
+    "native/ColdCalls.json": "c22eac5dd22d4491d5d23870be317c62c6178ba7c3f65472a19cd42f2b3c2539",
+    "audio/bed.wav": "c8603a677a664a595570a451d1ae5a518831d51e363ee18a83527b86c000879a",
+    "audio/chatik.wav": "0dff3d2cda6fa658c073f1d181dc57131e3b75f45f607eafb52f359a809c64fb",
+    "audio/dialogue.wav": "ec09e5359072733ca60a7fbe5ccd56069bc671260f6b3504fe23f01779be69d0",
+    "audio/fridge.wav": "bfb7e8531f4fd593044d0e2637600f6f2008921ddf281f0a6a7639f725a6febe",
+    "audio/fx.wav": "4335ce8ded91695b2d9ef22d09ccde89b32f1e703b64d9ff24eefa6cfafb1992",
+    "audio/kira.wav": "d49f2bd291f07b07c47b3deb2198ba4e4d2aa91e1962c64e2c903ba3352dbd7e",
+    "audio/mix.wav": "0a51025425f64fc783a0a99638eb7fb19cb9fee2d14d2cddeaa1c792fd020e2b",
+    "audio/score.wav": "517eeb6d917fa00cc11b1f49345cf71e810889b1f432d0fb9499a7f9858dd5e6",
+    "source/art.mjs": "5ebc0d5eff7e151628ba17b2a6c793c6dba8342f6e44ae476270a5b9cc720909",
+    "source/camera.json": "2dfbb167c9f200c084accc123cb091cfb4e717b58f8c09532e81ffa244577072",
+    "source/composition.html": "7e4b2525da18eb72159244a06857b93032c011000f0cb4958ae102ef769f306e",
+    "source/cues.json": "e28ed821addb7a64c779b06920106178848fda7480172182deb9dbb24cc966b2",
+    "source/mouth.json": "948458332121120cdd8b31d84c8ffca2d800c7f2bb00215ba22fb8b5cc00773d",
+    "source/movie.py": "c013d388542052a01d3dea38baf381fcd8fb2381ff3e146d2ef62e3b1bf1343e",
+    "source/plan.json": "d240e40b436100fa6eb950ae0d431c7da253023b9a1b145eee6ecdd759155d12",
+    "source/render.mjs": "4fc6c082847b9b494eda28c722e96cb5cdcfbd154b0d5fe169ac0e1b5856f801",
+    "source/revision.py": "ef3a0b82077bdb0cc10cbb5460168fc9fcfffdc4ef08df696cca3ce5a2c11f6e",
+    "source/scene.mjs": "f13f902b084b647817bbd2d3cd8d7f8a6047d6668e4d2bd5f52b4dafacd06f89",
+    "source/score.py": "60affe78f7504643dc2a93ae7169d93746846fd6e67dc9181f974e1b15a55480",
+    "cold-calls.ru.srt": "23408e24a439388e00d338159bfa799d934f6f53d2c00d15f86397ca14dae73a"
+  }
+}
