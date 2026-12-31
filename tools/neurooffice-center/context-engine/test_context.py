@@ -8,7 +8,10 @@ class ContextTests(unittest.TestCase):
     def test_catalog(self):
         d=c.catalog(self.repo)
         self.assertEqual(d['schema'],c.SCHEMA)
-        self.assertEqual((len(d['episodes']),len(d['stories']),len(d['characters']),len(d['stages'])),(5,13,19,5))
+        shared=[s for s in d['stories'] if s['source'].startswith('editorial/shorts-66/')]
+        local=list((self.repo.root/'tools/writers-room/data/scripts-13').glob('[0-9][0-9].json'))
+        self.assertEqual(len(shared),66)
+        self.assertEqual((len(d['episodes']),len(d['stories']),len(d['characters']),len(d['stages'])),(5,66+len(local),19,5))
         for key in ['episodes','stories','characters','stages']:
             self.assertEqual(len({x['id'] for x in d[key]}),len(d[key]))
         self.assertTrue(all(s['status']=='proposed' for s in d['stories']))
@@ -42,10 +45,21 @@ class ContextTests(unittest.TestCase):
         self.assertTrue(any('No editable project' in s for s in b))
         self.assertTrue(any('reference' in s for s in b))
     def test_proposed_story(self):
-        m,chars,b=c.selected(self.repo,None,'01','scene',[],None)
+        m,chars,b=c.selected(self.repo,None,'С01','scene',[],None)
         self.assertIsNone(m['approved_story_id'])
         self.assertTrue(any('not approved' in s for s in b))
+        self.assertIn('editorial/shorts-66/theme-01.json',self.repo.reads)
+        self.assertNotIn('editorial/shorts-66/theme-02.json',self.repo.reads)
+        if self.repo.exists('tools/writers-room/data/scripts-13/01.json'):
+            c.selected(self.repo,None,'01','scene',[],None)
+            self.assertIn('tools/writers-room/data/scripts-13/01.json',self.repo.reads)
         self.assertNotIn('tools/writers-room/data/scripts-13/02.json',self.repo.reads)
+    def test_select_individual_packet(self):
+        for key in ('С02','C02','abd211a2ec8f44539d01e60a1d9964a0','story:abd211a2ec8f44539d01e60a1d9964a0:v1'):
+            m,_,_=c.selected(self.repo,None,key,'scripting',[],None)
+            self.assertEqual(m['story']['title'],'Ёлка на удалёнке')
+        with self.assertRaises(ValueError):
+            c.selected(self.repo,None,'C67','scripting',[],None)
     def test_no_canonical_writes(self):
         before=self.repo.revision()
         c.selected(self.repo,'04-five-stars',None,'motion',['vera'],'cut-01')

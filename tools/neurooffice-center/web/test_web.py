@@ -12,7 +12,36 @@ class Test(unittest.TestCase):
  def open(self,path):return urllib.request.urlopen(self.base+path)
  def test_catalog(self):
   with self.open('/api/index') as r:d=json.load(r)
-  self.assertEqual(len(d['stories']),13);self.assertEqual(len(d['episodes']),5);self.assertEqual(len(d['cast']),19)
+  new=[s for s in d['stories'] if s.get('collection')=='shorts-66']
+  self.assertEqual(len(new),66)
+  self.assertEqual(len(d['episodes']),5);self.assertEqual(len(d['cast']),19)
+  self.assertIn('YouTube',d['research'])
+  self.assertEqual({name for s in new for name in s['characters']},{c['name'] for c in d['cast']})
+  self.assertEqual(sorted(s['pick']['rank'] for s in new if s['pick']),list(range(1,13)))
+  self.assertEqual(len({s['category'] for s in new}),11)
+  self.assertEqual(len({s['source'] for s in new}),11)
+  reading=server.read(server.REPO/'editorial/shorts-66/READING.md')
+  for field in ('id','title','hook','punchline','number'):
+   self.assertEqual(len({s[field] for s in new}),66)
+  for s in new:
+   self.assertEqual(s['packet']['origin']['id'],s['id'])
+   self.assertEqual(s['packet']['ideas'][0]['beats'],s['beats'])
+   self.assertIn(s['id'],reading)
+   self.assertIn(s['punchline'],reading)
+   self.assertIn('Чатик',s['characters'])
+   self.assertTrue(s['notes'] and s['visual_gag'] and s['mechanism'])
+   self.assertEqual(s['status'],'proposed')
+   self.assertIn(s['hook'],s['beats'][0]);self.assertIn(s['punchline'],s['beats'][-2])
+   cursor=0
+   for beat in s['beats']:
+    start,end=map(int,beat.split(' с. ')[0].split('–'))
+    self.assertEqual(start,cursor);self.assertGreater(end,start)
+    cursor=end
+   self.assertEqual(cursor,s['duration']);self.assertTrue(15<=cursor<=30)
+   for field in ('source','script'):
+    self.assertIsNotNone(server.safe_file(server.REPO,s[field],server.REPO_ROOTS))
+  for path in ('/stories.js','/repo/'+new[0]['source'],'/repo/'+new[0]['script']):
+   with self.open(path) as r:self.assertEqual(r.status,200)
   self.assertTrue(all(x.get('status') for x in d['stories']))
   self.assertTrue(all(x.get('publication') for x in d['episodes']))
   self.assertTrue(all(x.get('asset_state') for x in d['cast']))
@@ -26,7 +55,12 @@ class Test(unittest.TestCase):
   for p in ['/repo/tools/tembr/.env.local','/repo/cast/../../.git/config','/repo/cast/%2e%2e/%2e%2e/.git/config','/center/../web/server.py','/audio/../../foo','/repo/studio/media/nofoley.wav','/repo/cast/manifest.json:stream','/repo/cast/..%5c..%5c.env']:
    self.blocked(p)
  def test_audio(self):
-  with self.open('/audio/sfx.printer') as r:self.assertEqual(r.status,200)
+  # The printer belongs to the optional local two-words probe.
+  with self.open('/audio/mix.office') as r:self.assertEqual(r.status,200)
+  if (server.REPO/'studio/two-words/audio/printer.wav').is_file():
+   with self.open('/audio/sfx.printer') as r:self.assertEqual(r.status,200)
+  else:
+   self.blocked('/audio/sfx.printer')
   self.blocked('/audio/invalid-cue')
  def test_range(self):
   req=urllib.request.Request(self.base+'/repo/episodes/01-ya-za/office.mp4',headers={'Range':'bytes=0-99'})
