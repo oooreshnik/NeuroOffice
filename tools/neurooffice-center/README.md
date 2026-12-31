@@ -15,6 +15,7 @@ Open http://127.0.0.1:8799/ (local only). Python 3.10+ and existing repository a
 - audio-library/ — catalog and rights/availability metadata; no local copyrighted audio is copied. Optional NEUROOFFICE_MEDIA_ROOT points to authorized external project media. Missing external files remain unavailable.
 - integration-qa/ — compatibility manifest, preflight, tests and silent contact sheet.
 - CENTER-PLAN.md — center plan.
+- [DIRECTION-PROFILES.md](DIRECTION-PROFILES.md) — proposed directing profiles, reusable agent brief, A/B protocol and QA. In the web dashboard open `#direction`.
 
 ## Optional local integrations
 Set NEUROOFFICE_MEDIA_DB to the path of the authorized Media Control Center SQLite database; YouTube analytics read it only, without Google API calls. If absent, the analytics shows unavailable. No database, credentials, browser profile, cache, logs, or analytics screenshots are included. Audio records referencing external media require the owner to supply that media locally; do not claim remote assets are accessible.
