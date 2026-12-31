@@ -1,6 +1,10 @@
-# Motion Studio 1.0
+# Производство NeuroOffice
 
-Установка и команды приведены в [HANDOFF.md](../HANDOFF.md). Запуск после установки через Motion Studio.cmd или командой из руководства.
+Для новых серий действует [Lottie Engine](../tools/lottie-studio/docs/HANDOFF.md). Пример полного выпуска находится в [vibro](vibro/README.md).
+
+## Motion Studio 1.0 · архив и явный резерв
+
+Установка и команды приведены в [HANDOFF.md](../HANDOFF.md). Запуск после установки командой из руководства.
 
 ## Монтаж
 

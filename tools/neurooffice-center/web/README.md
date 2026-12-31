@@ -15,3 +15,9 @@ API: GET /api/index; GET /repo/<explicit source path>; GET /center/<manifest/pre
 Direction Lab: http://127.0.0.1:8799/#direction . The interactive example is a silent shot map for visual-only A/B control, not a finished rendered episode. Полный тест №1 включает отдельно срежиссированные озвучки с тем же диалогом и каноническими голосами. See [DIRECTION-PROFILES.md](../DIRECTION-PROFILES.md).
 
 Browser QA: start an isolated instance with `python server.py --port 8899`, then run `node qa-direction.mjs` (Node 22+ and Chrome; optional `CHROME_PATH` and `DIRECTION_QA_URL`, loopback only).
+
+## Lottie
+
+[Страница библиотеки](http://127.0.0.1:8808/#lottie) · [Lottie Engine и запуск двух сервисов](../../lottie-studio/docs/ENGINE.md). Для совместного запуска используйте Start-Lottie.cmd в корне. Новая страница использует те же векторные эталоны Веры и Чатика, что и Lottie Studio, без отдельной базы копий. Обработчики Центра отдают только разрешённые статические файлы. Изменения делаются в проектах редактора на порту 8809.
+
+Test 01: `/tests/test-01/index.html` (link on Direction Lab). Ten finished variants with up to six synchronized comparison slots, favorites and notes. The original source folder stays unchanged.

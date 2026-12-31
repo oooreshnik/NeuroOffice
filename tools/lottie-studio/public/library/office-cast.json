@@ -1,0 +1,164 @@
+{
+  "version": 2,
+  "characters": [
+    {
+      "id": "vera",
+      "name": "Вера",
+      "role": "Руководитель",
+      "note": "Медный боб, тёмные очки и бирюзовый жакет. Рука с папкой остаётся опорой жеста.",
+      "source": "studio/src/cast/trio/vera.cjs",
+      "actions": {
+        "gesture": "Указать",
+        "nod": "Кивок",
+        "surprise": "Удивление"
+      }
+    },
+    {
+      "id": "chatik",
+      "name": "Чатик",
+      "role": "ИИ-ассистент",
+      "note": "Мятный корпус, экран-реплика и красный галстук. Антенна догоняет наклон головы.",
+      "source": "studio/src/cast/trio/chatik.cjs",
+      "actions": {
+        "gesture": "Помахать",
+        "nod": "Кивок",
+        "surprise": "Удивление"
+      }
+    },
+    {
+      "id": "pasha",
+      "name": "Паша",
+      "role": "Курьер",
+      "note": "Говорит коротко и по существу.",
+      "source": "studio/src/cast/trio/pasha.cjs",
+      "native": true,
+      "actions": {
+        "gesture": "Поднять пиццу",
+        "nod": "Деловой кивок",
+        "surprise": "Удивление"
+      }
+    },
+    {
+      "id": "liza",
+      "name": "Лиза",
+      "role": "HR / культура команды",
+      "note": "Оптимистка: превращает всё в тимбилдинг, даже конфликт двух ботов.",
+      "source": "studio/src/cast/liza.cjs",
+      "native": true,
+      "actions": {
+        "gesture": "Воодушевить",
+        "nod": "Двойной кивок",
+        "surprise": "Радостное удивление"
+      },
+      "previewViewBox": [
+        55,
+        43,
+        598,
+        598
+      ]
+    },
+    {
+      "id": "grisha",
+      "name": "Гриша",
+      "role": "Системный администратор",
+      "note": "Усталый невозмутимый спасатель.",
+      "source": "studio/src/cast/grisha.cjs",
+      "native": true,
+      "actions": {
+        "gesture": "Показать кабель",
+        "nod": "Сдержанный кивок",
+        "surprise": "Недоумение"
+      }
+    },
+    {
+      "id": "misha",
+      "name": "Миша",
+      "role": "Стажёр",
+      "note": "Всё воспринимает с восторгом и всегда задаёт самый очевидный вопрос слишком поздно.",
+      "source": "studio/src/cast/misha.cjs",
+      "native": true,
+      "actions": {
+        "gesture": "Поднять стикеры",
+        "nod": "Торопливый кивок",
+        "surprise": "Растерянность"
+      },
+      "previewViewBox": [
+        55,
+        43,
+        598,
+        598
+      ]
+    },
+    {
+      "id": "albina",
+      "name": "Альбина",
+      "role": "Бухгалтер",
+      "note": "Бюджет, порядок, цифры.",
+      "source": "studio/src/cast/albina.cjs",
+      "native": true,
+      "actions": {
+        "gesture": "Предъявить чек",
+        "nod": "Точный кивок",
+        "surprise": "Строгое удивление"
+      }
+    },
+    {
+      "id": "artem",
+      "name": "Артём",
+      "role": "Дизайнер",
+      "note": "Сдвигает всё на один пиксель.",
+      "source": "studio/src/cast/artem.cjs",
+      "native": true,
+      "actions": {
+        "gesture": "Жест стилусом",
+        "nod": "Задумчивый кивок",
+        "surprise": "Приподнять бровь"
+      }
+    },
+    {
+      "id": "kira",
+      "name": "Кира",
+      "role": "Менеджер по продажам",
+      "note": "Всегда находит презентацию даже в бытовом разговоре, общительна и безумно уверена.",
+      "source": "studio/src/cast/kira.cjs",
+      "native": true,
+      "actions": {
+        "gesture": "Презентационный жест",
+        "nod": "Уверенный кивок",
+        "surprise": "Внезапное удивление"
+      },
+      "previewViewBox": [
+        15,
+        16,
+        625,
+        625
+      ]
+    },
+    {
+      "id": "semyon",
+      "name": "Семён",
+      "role": "QA / тестировщик",
+      "note": "Проверяет всё в жизни, всегда находит редкий сценарий сбоя.",
+      "source": "studio/src/cast/semyon.cjs",
+      "native": true,
+      "actions": {
+        "gesture": "Предъявить жука",
+        "nod": "Утвердительный кивок",
+        "surprise": "Удивление находке"
+      }
+    },
+    {
+      "id": "nina",
+      "name": "Нина",
+      "role": "Офис-менеджер",
+      "note": "Знает, где что лежит и кто действительно виноват.",
+      "source": "studio/src/cast/nina.cjs",
+      "native": true,
+      "actions": {
+        "gesture": "Звякнуть ключами",
+        "nod": "Спокойный кивок",
+        "surprise": "Сухое удивление"
+      }
+    }
+  ]
+}

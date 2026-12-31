@@ -1,0 +1,27 @@
+{
+  "id": "vibro-archive-cut-v1",
+  "provider": "starimg",
+  "model": "elevenlabs-tts-v4-turbo",
+  "characters": {
+    "Вера": {
+      "voice": "Sarah"
+    },
+    "Чатик": {
+      "voice": "Will"
+    }
+  },
+  "lines": [
+    {
+      "speaker": "Вера",
+      "text": "Чатик, убери уже!"
+    },
+    {
+      "speaker": "Вера",
+      "text": "Гениально!"
+    },
+    {
+      "speaker": "Чатик",
+      "text": "Ой!"
+    }
+  ]
+}

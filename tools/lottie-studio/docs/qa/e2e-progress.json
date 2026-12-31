@@ -1,0 +1,41 @@
+{
+  "passed": false,
+  "checks": [
+    "actual local UI entry and API control",
+    "real local Lottie renderer loaded",
+    "real design reference visual modal",
+    "original exact dimensions fps duration preserved",
+    "frame scrub actual original",
+    "real playback advances frames",
+    "original saved as separate project revision 1",
+    "incompatible original not exported as false TGS",
+    "browser file import parses and renders JSON",
+    "library sample 512×512 60fps 180 frames",
+    "actual UI JSON download",
+    "actual UI TGS download valid gzip JSON",
+    "actual UI dotLottie download ZIP",
+    "mobile 390px no horizontal overflow, real canvas/transport retained",
+    "real title/JSON/export controls enabled",
+    "real added ellipse and position transform applied to JSON",
+    "undo reverts transformation",
+    "redo restores transformation",
+    "saved exact transform via real API",
+    "direct CLI update safely refreshes actual browser project",
+    "no external browser network requests"
+  ],
+  "screenshots": [
+    "docs/qa/original-chatik-desktop.png",
+    "docs/qa/superhero-desktop.png",
+    "docs/qa/superhero-mobile.png",
+    "docs/qa/editable-scene-desktop.png"
+  ],
+  "externalRequests": [],
+  "consoleErrors": [],
+  "progress": "waiting UI controls",
+  "mobile": {
+    "w": 390,
+    "scroll": 373,
+    "canvas": 208,
+    "button": 36
+  }
+}

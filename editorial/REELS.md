@@ -19,3 +19,5 @@
 | 05 | [Shorts](https://youtube.com/shorts/77h8u3r0CgA) | [Клип](https://vk.ru/clip-244621294_456239021) | [На модерации](https://rutube.ru/shorts/cfe6766ec3d0aac0b8f89a45eacaaf7d/) |
 
 [Telegram-канал](https://t.me/neuro_office_tg), серии 2–5 опубликованы. Для 01–02 точные ссылки здесь пока не записаны.
+
+30.12.2026 · [Виброрежим](../episodes/exp-vibro/) · эксперимент вне нумерации, мастер для авторского просмотра. Публикации нет.

@@ -57,7 +57,7 @@
     ],
     "provider": "Тембр · AI STAR · elevenlabs-tts-v4-turbo · Will, Sarah",
     "music": "../../studio/quiet-exit/audio/music-22s-0a74b2b2daad.wav",
-    "musicSha256": "f80db6c24acd6ad3678bfc16a8e2c89c687cdade19760e5eb1d373d6009e9a2e",
+    "musicSha256": "f80db6c24acd6ad367a8bfcb16a8e2c89c687cda19760e5eb1d373d6009e9a2e",
     "sfx": "source/sound.py",
     "studio": "NeuroOffice Lottie Studio 1.0 + Engine @ 87d5e07",
     "art": "references/visual-style/manifest.json",

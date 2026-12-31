@@ -1,0 +1,33 @@
+{
+  "references": [
+    {
+      "id": "chatik-launch-original",
+      "name": "Чатик: исходный супергерой / голосовое окно",
+      "file": "/references/chatik-launch-original.json",
+      "preview": "/references/chatik-launch-contact-sheet.png",
+      "kind": "benchmark",
+      "description": "Оригинальный пользовательский Lottie 600×480, 120 fps, 6 с. Голосовое окно использует тот же слой с отдельным интерактивным SVG/JS-ригом; не TGS."
+    },
+    {
+      "id": "chatik-wave-original",
+      "name": "Чатик: оригинальное приветствие",
+      "file": "/references/chatik-wave-original.json",
+      "kind": "benchmark",
+      "description": "Оригинальная дополнительная анимация из пользовательского проекта, не новый экспорт."
+    },
+    {
+      "id": "chatik-robot-original",
+      "name": "Чатик: оригинальная рабочая анимация",
+      "file": "/references/chatik-robot-original.json",
+      "kind": "benchmark",
+      "description": "Оригинальная дополнительная анимация из пользовательского проекта."
+    },
+    {
+      "id": "chatik-design",
+      "name": "Чатик: первоначальный дизайн-макет",
+      "file": "/references/chatik-design-reference.png",
+      "kind": "design",
+      "description": "Локальный исходный дизайн-макет, не снимок настоящей учётной записи."
+    }
+  ]
+}
