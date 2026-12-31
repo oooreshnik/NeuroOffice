@@ -29,13 +29,44 @@ def read(p,limit=300000):
     try:return p.read_text(encoding='utf-8-sig')[:limit]
     except (OSError,UnicodeError):return ''
 def rel(p,root=REPO):return p.relative_to(root).as_posix()
+def read_sketches():
+    folder = 'editorial/shorts-66'
+    index_path = safe_file(REPO, f'{folder}/index.json', REPO_ROOTS)
+    index = jread(index_path, {}) if index_path else {}
+    picks = {item['id']: {**item, 'rank': rank}
+             for rank, item in enumerate(index.get('picks', []), 1)}
+    stories = []
+    for block in index.get('blocks', []):
+        name = block.get('file', '')
+        if not re.fullmatch(r'theme-[0-9]{2}\.json', name):
+            continue
+        path = safe_file(REPO, f'{folder}/{name}', REPO_ROOTS)
+        if not path:
+            continue
+        packets = jread(path, {})
+        for code in block['items']:
+            entry = packets.get(code, {})
+            origin = entry.get('origin', {})
+            for idea in entry.get('ideas', []):
+                stories.append({
+                    **idea, 'collection': 'shorts-66', 'number': 'С' + code,
+                    'category': block['category'], 'id': origin.get('id'),
+                    'version': origin.get('version'), 'status': origin.get('status', 'unknown'),
+                    'source': rel(path, REPO), 'script': f'{folder}/READING.md',
+                    'packet': entry,
+                    'pick': picks.get(code), 'reference': index.get('references', {}).get(code),
+                    'notes': [c['note'] for c in entry.get('critiques', []) if c.get('role') == 'self']
+                })
+    research_path = safe_file(REPO, f'{folder}/RESEARCH.md', REPO_ROOTS)
+    return stories, read(research_path) if research_path else ''
+
 def records():
     d=REPO/'tools/writers-room/data/scripts-13'
     categories={}
     for f,label in [('office.json','Офис'),('ages.json','Сквозь века'),('summer.json','Ностальгия')]:
         group=jread(d/f,{})
         for idea in group.get('ideas',[]):categories[idea.get('title')]=label
-    stories=[]
+    stories, research = read_sketches()
     for p in sorted(d.glob('[0-9][0-9].json')):
         entry=jread(p,{})
         orig=entry.get('origin',{})
@@ -83,7 +114,7 @@ def records():
     revision='не определён'
     try:revision=subprocess.check_output(['git','-C',str(REPO),'rev-parse','--short','HEAD'],text=True,timeout=3,stderr=subprocess.DEVNULL).strip()
     except Exception:pass
-    return {'title':'Нейроофис Центр','source_revision':revision,'source':'Локальный checkout NeuroOffice · чтение','stories':stories,'episodes':episodes,'cast':cast,'extensions':extensions,'artifacts':artifacts,'voices':voices,'audio':audio,'publication_log':cat,'bible':[{'title':title,'path':path,'text':read(REPO/path)} for title,path in [('Вселенная и канон','universe/README.md'),('Руководство каста','cast/README.md'),('Паспорт главных героев','studio/NEUROOFFICE.md')]],'branding':['branding/avatar.png','branding/banner.jpg','universe/office-cast.png']}
+    return {'title':'Нейроофис Центр','source_revision':revision,'source':'Локальный checkout NeuroOffice · чтение','stories':stories,'research':research,'episodes':episodes,'cast':cast,'extensions':extensions,'artifacts':artifacts,'voices':voices,'audio':audio,'publication_log':cat,'bible':[{'title':title,'path':path,'text':read(REPO/path)} for title,path in [('Вселенная и канон','universe/README.md'),('Руководство каста','cast/README.md'),('Паспорт главных героев','studio/NEUROOFFICE.md')]],'branding':['branding/avatar.png','branding/banner.jpg','universe/office-cast.png']}
 # HEAD/GET only. Local UI doesn't mutate repository.
 class Handler(BaseHTTPRequestHandler):
     def do_HEAD(self):self.serve(True)
@@ -104,7 +135,7 @@ class Handler(BaseHTTPRequestHandler):
             self.send_response(200);self.send_header('Content-Type','application/json; charset=utf-8');self.send_header('Content-Length',str(len(data)));self.send_header('Cache-Control','no-store');self.end_headers()
             if not head:self.wfile.write(data)
             return
-        if route in ('/','/index.html','/app.js','/style.css'):
+        if route in ('/','/index.html','/app.js','/stories.js','/style.css'):
             p=BASE/('index.html' if route=='/' else route.lstrip('/'))
         elif route.startswith('/repo/'):
             p=safe_file(REPO,route[6:],REPO_ROOTS)

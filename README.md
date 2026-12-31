@@ -8,6 +8,8 @@
 
 ## Выпуски
 
+В разработке · [66 сценариев, 12 для первой читки](editorial/shorts-66/README.md) · [Нейроофис Центр](tools/neurooffice-center/web/README.md)
+
 | Серия | Обложка | Материалы |
 | :--- | :---: | :--- |
 | [01 · Я за!](episodes/01-ya-za/) | [<img src="episodes/01-ya-za/cover-ya-za.png" width="100" alt="Я за!">](episodes/01-ya-za/) | [MP4 · 30 с](episodes/01-ya-za/office.mp4?raw=true) |

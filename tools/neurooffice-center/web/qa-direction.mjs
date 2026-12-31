@@ -37,11 +37,22 @@ try{
  if(!qa.startsWith('1/6')||prompts.some(p=>!p.containsName||p.length<500))throw Error('QA or instruction error');
  const other=await js("(()=>{document.querySelector('[data-page=stories]').click();const h=document.querySelector('#view h1').textContent;document.querySelector('[data-page=direction]').click();return {other:h,returned:document.querySelector('#view h1').textContent}})()");
  if(other.returned!=='NeuroOffice Direction Lab')throw Error('router regression');
+ const count=await js("(()=>{document.querySelector('[data-page=stories]').click();const n=document.querySelectorAll('.story-shelf .card').length;const s=document.querySelector('.story-shelf input[type=search]');s.value='C02';s.dispatchEvent(new Event('input'));return {total:n,found:document.querySelectorAll('.story-shelf .card').length}})()");
+ if(count.total!==66||count.found!==1)throw Error('scenario list/search regression '+JSON.stringify(count));
+ const scenario=await js("(()=>{document.querySelector('.story-shelf .card button').click();return {open:document.querySelector('#detail').open,title:document.querySelector('#detail-content h2').textContent,downloads:document.querySelectorAll('#detail-content a[download]').length,hash:location.hash}})()");
+ if(!scenario.open||scenario.hash!=='#stories/02'||scenario.downloads!==2)throw Error('scenario dialog regression');
+ await js("location.hash='stories/03'");await wait(150);
+ const deep=await js("({title:document.querySelector('#detail-content h2')?.textContent,expected:data.stories.find(s=>s.collection==='shorts-66'&&s.number.endsWith('03')).title,open:document.querySelector('#detail').open,hash:location.hash})");
+ if(!deep.open||deep.title!==deep.expected||deep.hash!=='#stories/03')throw Error('same-tab deep-link regression '+JSON.stringify(deep));
+ await js("location.hash='direction'");await wait(150);
+ if(await js("document.querySelector('#detail').open||!document.querySelector('.dir-lab')"))throw Error('story modal retained across navigation');
  await call('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true});
  await wait(250);
  const mobile=await js("({innerWidth,scrollWidth:document.documentElement.scrollWidth,columns:getComputedStyle(document.querySelector('.dir-profiles')).gridTemplateColumns,tab:document.querySelector('[data-page=direction]').getAttribute('aria-current')})");
  if(mobile.scrollWidth>mobile.innerWidth)throw Error('mobile overflow '+JSON.stringify(mobile));
+ const storyMobile=await js("(()=>{document.querySelector('[data-page=stories]').click();return {innerWidth,scrollWidth:document.documentElement.scrollWidth,count:document.querySelectorAll('.story-shelf .card').length}})()");
+ if(storyMobile.scrollWidth>storyMobile.innerWidth||storyMobile.count!==66)throw Error('scenario mobile regression '+JSON.stringify(storyMobile));
  if(errors.length)throw Error('runtime exceptions '+JSON.stringify(errors));
- console.log(JSON.stringify({summary,frames,seek,play,later,qa,prompts,other,mobile,errors}));
+ console.log(JSON.stringify({summary,frames,seek,play,later,qa,prompts,other,mobile,count,scenario,deep,storyMobile,errors}));
  await call('Browser.close').catch(()=>{});
 } finally {try{ws?.close()}catch{};if(chrome.exitCode===null)chrome.kill()}

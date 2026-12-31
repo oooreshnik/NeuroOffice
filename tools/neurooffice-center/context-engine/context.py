@@ -98,14 +98,33 @@ def episodes(repo):
         result.append(row)
     return result
 
+def packets(repo, code=None):
+    if code is None:
+        for path in sorted((repo.root/"tools/writers-room/data/scripts-13").glob("[0-9][0-9].json")):
+            rel = path.relative_to(repo.root).as_posix()
+            yield rel, rel[:-5]+".md", repo.data(rel)
+    folder = "editorial/shorts-66"
+    index = f"{folder}/index.json"
+    if not repo.exists(index):
+        return
+    for block in repo.data(index)["blocks"]:
+        if code is not None and code not in block["items"]:
+            continue
+        if not re.fullmatch(r"theme-[0-9]{2}\.json", block["file"]):
+            raise ValueError("Invalid story file")
+        rel = f"{folder}/{block['file']}"
+        group = repo.data(rel)
+        for key in block["items"]:
+            if code is None or key == code:
+                yield rel, f"{folder}/READING.md", group[key]
+
 def stories(repo):
     out=[]
-    for p in sorted((repo.root/"tools/writers-room/data/scripts-13").glob("[0-9][0-9].json")):
-        rel=p.relative_to(repo.root).as_posix()
-        d=repo.data(rel); origin=d.get("origin",{}); ideas=d.get("ideas",[])
+    for rel, markdown, d in packets(repo):
+        origin=d.get("origin",{}); ideas=d.get("ideas",[])
         if not origin.get("id") or not isinstance(origin.get("version"),int) or len(ideas)!=1:raise ValueError("Invalid story envelope: "+rel)
         i=ideas[0]; sid=origin["id"]; v=origin["version"]
-        out.append({"id":f"story:{sid}:v{v}","origin_id":sid,"version":v,"title":i.get("title"),"duration_seconds":i.get("duration"),"status":origin.get("status","unknown"),"characters":i.get("characters",[]),"source":rel,"markdown":repo.ref(rel[:-5]+".md"),"feedback_count":len(d.get("feedback",[])),"needs_completion":d.get("needs_completion",[])})
+        out.append({"id":f"story:{sid}:v{v}","origin_id":sid,"version":v,"title":i.get("title"),"duration_seconds":i.get("duration"),"status":origin.get("status","unknown"),"characters":i.get("characters",[]),"source":rel,"markdown":repo.ref(markdown),"feedback_count":len(d.get("feedback",[])),"needs_completion":d.get("needs_completion",[])})
     return out
 
 def characters(repo):
@@ -134,7 +153,7 @@ def catalog(repo):
 
 def selected(repo, episode, story, stage, char_ids, shot):
     if not (episode or story or char_ids):raise ValueError("Choose --episode, --story, or --character")
-    # Don't load all story bodies in build: look up only chosen entry by explicit numeric file or full immutable ID.
+    # A numeric scene code reads only the archive file or the matching thematic block.
     ep=next((e for e in episodes(repo) if episode in {e["slug"],e["id"]}),None) if episode else None
     if episode and not ep:raise ValueError("Unknown episode; use catalog")
     chars=characters(repo)
@@ -149,10 +168,13 @@ def selected(repo, episode, story, stage, char_ids, shot):
             rel=f"tools/writers-room/data/scripts-13/{story}.json"
             d=repo.data(rel)
         else:
-            # Scan only tiny origin metadata via bounded reads, not emitted to context.
-            match=next((x for x in stories(repo) if story in {x["origin_id"],x["id"]}),None)
-            if not match:raise ValueError("Unknown story")
-            rel=match["source"];d=repo.data(rel)
+            code = story[1:] if re.fullmatch(r"[СC][0-9]{2}",story) else None
+            for rel, _, d in packets(repo, code):
+                origin = d["origin"]
+                if code or story in (origin["id"], f"story:{origin['id']}:v{origin['version']}"):
+                    break
+            else:
+                raise ValueError("Unknown story")
         o=d["origin"];i=d["ideas"][0]
         story_row={"id":f"story:{o['id']}:v{o['version']}","status":o.get("status"),"source":rel,"title":i.get("title"),"duration":i.get("duration"),"hook":i.get("hook"),"beats":i.get("beats"),"punchline":i.get("punchline")}
     project=None;cuts=[];clip_refs=[];refs=[]
