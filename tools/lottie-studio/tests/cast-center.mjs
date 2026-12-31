@@ -8,11 +8,16 @@ const out=new URL('../../../studio/work/vibro/',import.meta.url)
 fs.mkdirSync(out,{recursive:true})
 const library=new URL('../public/library/',import.meta.url)
 const read=name=>JSON.parse(fs.readFileSync(new URL(name,library)))
-for(const c of read('office-cast.json').characters){
+const center=process.env.QA_CENTER||'http://127.0.0.1:8808'
+const studio=process.env.QA_STUDIO||'http://127.0.0.1:8809'
+const cast=read('office-cast.json').characters
+assert.equal(cast.length,11)
+for(const c of cast){
  for(const action of Object.keys(c.actions)){
-   const a=read('office-'+c.id+'.json')
-   perform(a.layers[0],c.id,{action,first:0,last:a.op,fps:a.fr})
+   const a=read('office-'+c.id+(c.native?'-'+action:'')+'.json')
+   if(!c.native)perform(a.layers[0],c.id,{action,first:0,last:a.op,fps:a.fr})
    validateAnimation(a)
+   if(c.native)assert.ok(a.layers.some(l=>l.ty===4))
  }
 }
 await chromium(async(call,ev)=>{
@@ -24,17 +29,21 @@ await chromium(async(call,ev)=>{
  const snap=async name=>fs.writeFileSync(new URL(name+'.png',out),Buffer.from((await call('Page.captureScreenshot',{format:'png'})).data,'base64'))
  const size=width=>call('Emulation.setDeviceMetricsOverride',{width,height:940,deviceScaleFactor:1,mobile:false})
  await size(1366)
- await call('Page.navigate',{url:'http://127.0.0.1:8808/#lottie'})
- await wait("document.querySelectorAll('.lt-canvas svg').length===2")
+ await call('Page.navigate',{url:center+'/#lottie'})
+ await wait("document.querySelectorAll('.lt-canvas svg').length==="+cast.length)
+ for(const c of cast){
+   const actual=await ev(`document.querySelector('.lt-card.${c.id} svg').getAttribute('viewBox')`)
+   assert.equal(actual,(c.previewViewBox||[0,0,724,724]).join(' '),'Preview frame '+c.id)
+ }
  await ev("document.querySelector('.chatik [data-action=surprise]').click()")
  const url=await ev("document.querySelector('.chatik .lt-open').href")
- assert.equal(url,'http://127.0.0.1:8809/#cast=chatik.surprise')
+ assert.equal(url,studio+'/#cast=chatik.surprise')
  await pause(850);await snap('center')
  await size(390);await snap('center-mobile')
  assert.ok(await ev('document.body.scrollWidth<=innerWidth'))
  await size(1366)
  const clip=await ev("Array.from(document.links).find(a=>a.hash==='#clip=vera-v1-gesture-nod')?.href")
- assert.equal(clip,'http://127.0.0.1:8809/#clip=vera-v1-gesture-nod')
+ assert.equal(clip,studio+'/#clip=vera-v1-gesture-nod')
  await call('Page.navigate',{url:clip})
  await wait("!!document.querySelector('#canvasHost svg path')&&document.querySelector('#castAction')?.value==='nod'")
  assert.deepEqual(JSON.parse(await ev("document.querySelector('#jsonEditor').value")),read('vera-v1-gesture-nod.json'))
@@ -56,5 +65,5 @@ await chromium(async(call,ev)=>{
  assert.ok(JSON.stringify(doc.layers[0]).includes('"speech"'))
  assert.equal(doc.layers[0].studioAction,'nod');assert.equal(doc.layers[1].studioAction,'surprise');assert.equal(doc.layers[1].ks.s.k[0],49);validateAnimation(doc)
  await snap('cast-editor')
- console.log('Six moves, mobile, editor handoff, insertion, and two-layer validation OK')
+ console.log('33 moves validated, mobile, editor handoff, legacy insertion and voice, two-layer validation OK')
 })

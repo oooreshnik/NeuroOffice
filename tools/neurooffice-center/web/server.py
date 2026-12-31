@@ -110,7 +110,16 @@ class Handler(BaseHTTPRequestHandler):
             p=safe_file(REPO,'studio/vibro/Vibro.json',('studio/vibro/Vibro.json',))
         elif route.startswith('/lottie/'):
             allowed=('library/index.json','perform.mjs','vendor/lottie_light.min.js','library/office-cast.json',
-                     'library/office-vera.json','library/office-chatik.json')
+                     'library/office-vera.json','library/office-chatik.json',
+                     'library/office-albina.json', 'library/office-albina-gesture.json', 'library/office-albina-nod.json', 'library/office-albina-surprise.json',
+                     'library/office-artem.json', 'library/office-artem-gesture.json', 'library/office-artem-nod.json', 'library/office-artem-surprise.json',
+                     'library/office-grisha.json', 'library/office-grisha-gesture.json', 'library/office-grisha-nod.json', 'library/office-grisha-surprise.json',
+                     'library/office-kira.json', 'library/office-kira-gesture.json', 'library/office-kira-nod.json', 'library/office-kira-surprise.json',
+                     'library/office-liza.json', 'library/office-liza-gesture.json', 'library/office-liza-nod.json', 'library/office-liza-surprise.json',
+                     'library/office-misha.json', 'library/office-misha-gesture.json', 'library/office-misha-nod.json', 'library/office-misha-surprise.json',
+                     'library/office-nina.json', 'library/office-nina-gesture.json', 'library/office-nina-nod.json', 'library/office-nina-surprise.json',
+                     'library/office-semyon.json', 'library/office-semyon-gesture.json', 'library/office-semyon-nod.json', 'library/office-semyon-surprise.json',
+                     'library/office-pasha.json', 'library/office-pasha-gesture.json', 'library/office-pasha-nod.json', 'library/office-pasha-surprise.json')
             key=route[len('/lottie/'):]
             p=safe_file(CENTER.parent/'lottie-studio'/'public',key,allowed) if key in allowed else None
         elif route.startswith('/repo/'):
