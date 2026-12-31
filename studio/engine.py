@@ -16,7 +16,7 @@ episode=studio/args.episode
 compiled=(episode/'scene.mjs').is_file() and (episode/'film.py').is_file()
 if args.engine=='lottie':
     if not compiled:cli.error('Provide a vector scene.mjs and film.py, or use tools/lottie-studio/engine/render.py for JSON')
-    if not set(args.steps)<={'compile','sheet','proxy','studio','movie','preview'}:cli.error('Unsupported Lottie stage')
+    if not all(s in {'compile','sheet','proxy','studio','studio-smoke','movie','preview'} or s.startswith('edit=') and len(s)>5 for s in args.steps):cli.error('Unsupported Lottie stage')
     plan=[(episode,['film.py',*args.steps])]
 elif compiled:
     cli.error('This scene has no Motion drawing module. No automatic substitution.')

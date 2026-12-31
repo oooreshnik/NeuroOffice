@@ -4,6 +4,8 @@ import chatik from '../src/cast/trio/chatik.cjs'
 import vera from '../src/cast/trio/vera.cjs'
 import {compose} from '../../tools/lottie-studio/public/recipes.mjs'
 import {validateAnimation} from '../../tools/lottie-studio/lib/exports.mjs'
+import {nativeActor, nativeActorIds} from './actor-rig.mjs'
+export {actorCapabilities} from './actor-rig.mjs'
 
 const read=name=>JSON.parse(fs.readFileSync(new URL('../../tools/lottie-studio/public/'+name,import.meta.url)))
 export function libraryStar(){
@@ -25,6 +27,7 @@ export function recipe(preset,part,channel,start,end,energy=100){
 }
 const neutral={talk:0,gesture:0,look:0,lift:0,blink:0,bob:0,tilt:0,brow:0}
 export function actor(id,pose,speech){
+ if(nativeActorIds.includes(id))return nativeActor(id,pose,speech)
  const bot=id==='chatik',art={chatik,vera}[id]
  if(!art)throw Error('No vector adapter for '+id)
  const rig=vector(api=>art(api,neutral)),ctrl=rig.control

@@ -1,0 +1,26 @@
+{
+  "schema": "neurooffice.longform.v1",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "scene-01",
+      "animation": "scenes/scene-01.json",
+      "frames": 1800
+    },
+    {
+      "id": "scene-02",
+      "animation": "scenes/scene-02.json",
+      "frames": 1800
+    },
+    {
+      "id": "scene-03",
+      "animation": "scenes/scene-03.json",
+      "frames": 1800
+    }
+  ],
+  "audio": {
+    "file": "audio/approved-master.wav"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NeuroOffice horizontal longform manifest",
+  "type": "object",
+  "required": [
+    "schema",
+    "width",
+    "height",
+    "fps",
+    "scenes",
+    "audio"
+  ],
+  "properties": {
+    "schema": {
+      "const": "neurooffice.longform.v1"
+    },
+    "width": {
+      "type": "integer"
+    },
+    "height": {
+      "type": "integer"
+    },
+    "fps": {
+      "enum": [
+        24,
+        25,
+        30,
+        50,
+        60
+      ]
+    },
+    "scenes": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 120,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "animation",
+          "frames"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]{0,63}$"
+          },
+          "animation": {
+            "type": "string"
+          },
+          "frames": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 3600
+          },
+          "video": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "animation_sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "video_sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        }
+      }
+    },
+    "audio": {
+      "oneOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "required": [
+            "file"
+          ],
+          "properties": {
+            "file": {
+              "type": "string"
+            },
+            "sha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,6 +1,8 @@
 // Owned off-screen Chromium instance. No npm dependencies, port or existing browser profile.
 import {once} from 'node:events'
 import fs from 'node:fs'
+import os from 'node:os'
+import path from 'node:path'
 import {validateAnimation} from '../lib/exports.mjs'
 import {createServer} from '../server.mjs'
 import {run} from '../cli.mjs'
@@ -10,30 +12,51 @@ const [file,mode,...args]=process.argv.slice(2)
 const a=JSON.parse(fs.readFileSync(file,'utf8').replace(/^\uFEFF/,''))
 console.error(validateAnimation(a))
 if(mode==='studio'){
- const server=createServer()
- server.listen(0,'127.0.0.1');await once(server,'listening')
+ // Production is a validated CLI import/export roundtrip. UI QA is an explicit opt-in.
+ const [output,flag]=args
+ if(!output||output==='-'||output.startsWith('--')||args.length>2||(flag!==undefined&&flag!=='--editor-smoke'))throw Error('Usage: player.mjs input.json studio output.json [--editor-smoke]')
+ const editorSmoke=flag==='--editor-smoke'
+ if(fs.lstatSync(output,{throwIfNoEntry:false}))throw Error('Output exists; choose a fresh path')
+ // This owned server must never use the live Studio project store.
+ const tmpRoot=fs.realpathSync.native(os.tmpdir())
+ const scratch=fs.mkdtempSync(path.join(tmpRoot,'no-lottie-roundtrip-'))
+ let server
  try{
+   server=createServer({dataDir:path.join(scratch,'projects')})
+   server.listen(0,'127.0.0.1');await once(server,'listening')
    const port=server.address().port
    const cli=(...x)=>run(x,{env:{LOTTIE_STUDIO_PORT:String(port)}})
    const doc=await cli('import','--name',a.nm||'Studio','--file',file)
    console.error(doc)
-   await chromium(async(call,ev)=>{
-     await call('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:false})
-     await call('Page.navigate',{url:'http://127.0.0.1:'+port+'/#project='+doc.id})
-     let ready=false
-     for(let i=0;i<100&&!ready;i++){await pause(100);ready=await ev("!!document.querySelector('#canvasHost svg path')")}
-     if(!ready)throw Error('No SVG in editor')
-     for(const frame of [0,Math.floor(a.op*.75),a.op-1]){
-       await ev("var s=document.getElementById('frameScrubber'); s.value="+frame+";s.dispatchEvent(new Event('input'));true")
-       await pause(120)
-       const shot=await call('Page.captureScreenshot',{format:'png'})
-       fs.writeFileSync('editor-'+frame+'.png',Buffer.from(shot.data,'base64'))
-     }
-   })
-   await cli('export',doc.id,'--format','json','--out',args[0])
-   if(JSON.stringify(a)!==JSON.stringify(JSON.parse(fs.readFileSync(args[0]))))throw Error('Export changed')
-   fs.writeFileSync('editor.json',JSON.stringify(doc,null,2))
- }finally{server.close()}
+   const imported=await cli('get',doc.id)
+   if(JSON.stringify(a)!==JSON.stringify(imported.animation))throw Error('Import changed')
+   if(editorSmoke){
+     await chromium(async(call,ev)=>{
+       await call('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:false})
+       await call('Page.navigate',{url:'http://127.0.0.1:'+port+'/#project='+doc.id})
+       let ready=false
+       for(let i=0;i<100&&!ready;i++){await pause(100);ready=await ev("!!document.querySelector('#canvasHost svg path')")}
+       if(!ready)throw Error('No SVG in editor')
+       const count=Math.ceil(a.op-a.ip)
+       for(const frame of new Set([0,Math.floor(count*.75),count-1])){
+         await ev("var s=document.getElementById('frameScrubber'); s.value="+frame+";s.dispatchEvent(new Event('input'));true")
+         await pause(120)
+         const shot=await call('Page.captureScreenshot',{format:'png'})
+         fs.writeFileSync('editor-'+frame+'.png',Buffer.from(shot.data,'base64'))
+       }
+     })
+   }
+   await cli('export',doc.id,'--format','json','--out',output)
+   if(JSON.stringify(a)!==JSON.stringify(JSON.parse(fs.readFileSync(output,'utf8'))))throw Error('Export changed')
+   // Preserve the lightweight existing report, not a persistent project or implicit UI proof.
+   const reportPath=path.resolve('editor.json')===path.resolve(output)?path.resolve(output+'.roundtrip.json'):'editor.json'
+   fs.writeFileSync(reportPath,JSON.stringify({...doc,roundTrip:true,editorSmoke,transient:true},null,2))
+ }finally{
+   if(server?.listening){server.closeAllConnections?.();await new Promise((ok,no)=>server.close(err=>err?no(err):ok()))}
+   // Delete only the newly created owned scratch directory, never a caller-provided path.
+   const dir=fs.realpathSync.native(scratch)
+   if(path.dirname(dir)===tmpRoot&&path.basename(dir).startsWith('no-lottie-roundtrip-'))fs.rmSync(dir,{recursive:true,force:true,maxRetries:5,retryDelay:200})
+ }
 }else {
  const width=Number(mode),height=width*a.h/a.w
  const frames=args.length?args.map(Number):Array.from({length:a.op},(_,i)=>i)
