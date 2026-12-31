@@ -1,0 +1,130 @@
+{
+  "id": "Q",
+  "file": "Q-fan/final.mp4",
+  "sha256": "621e3540026de853eeaa438adbf7d2713400a10c7ec608336763527f416a8f0f",
+  "frames": 536,
+  "seconds": 17.8667,
+  "image": "1080 × 1920 · H.264 · 30 fps",
+  "audio": "AAC · 44.1 kHz · stereo",
+  "lufs": -16.0,
+  "truePeak": -1.6,
+  "sourceCorrelation": 0.99902,
+  "editFrames": [
+    113,
+    190,
+    273,
+    301,
+    381,
+    458
+  ],
+  "seam": {
+    "rgbMAE": 5.545,
+    "lastSteps": [
+      6.814,
+      7.126,
+      6.252
+    ],
+    "firstSteps": [
+      5.347,
+      6.02,
+      6.739
+    ],
+    "audioStep": 0.015519887208938599,
+    "last50ms": -25.84,
+    "first50ms": -24.87
+  },
+  "lips": [
+    {
+      "role": "vera",
+      "line": 1,
+      "range": [
+        9,
+        108
+      ],
+      "active": [
+        9,
+        104
+      ],
+      "peak": 11
+    },
+    {
+      "role": "chatik",
+      "line": 2,
+      "range": [
+        119,
+        181
+      ],
+      "active": [
+        120,
+        177
+      ],
+      "peak": 123
+    },
+    {
+      "role": "vera",
+      "line": 3,
+      "range": [
+        201,
+        288
+      ],
+      "active": [
+        201,
+        285
+      ],
+      "peak": 207
+    },
+    {
+      "role": "chatik",
+      "line": 4,
+      "range": [
+        301,
+        319
+      ],
+      "active": [
+        302,
+        314
+      ],
+      "peak": 304
+    },
+    {
+      "role": "vera",
+      "line": 5,
+      "range": [
+        329,
+        376
+      ],
+      "active": [
+        330,
+        372
+      ],
+      "peak": 340
+    },
+    {
+      "role": "chatik",
+      "line": 6,
+      "range": [
+        385,
+        448
+      ],
+      "active": [
+        386,
+        444
+      ],
+      "peak": 396
+    },
+    {
+      "role": "vera",
+      "line": 7,
+      "range": [
+        464,
+        504
+      ],
+      "active": [
+        465,
+        501
+      ],
+      "peak": 466
+    }
+  ],
+  "mouthCurveVerified": true
+}

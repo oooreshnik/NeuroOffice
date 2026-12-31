@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import {finish} from './finish.mjs';
 import path from 'node:path';
 import {pathToFileURL} from 'node:url';
 const [repo,converter,out]=process.argv.slice(2);
@@ -106,6 +107,13 @@ function pasha(action){
  if(action==='gesture')poses=[[0,{}],[17,{lift:.04,tilt:-.45,bob:-.5}],[34,{lift:.82,tilt:.4,bob:.8,brow:.2}],[48,{lift:.67,tilt:.2,bob:.5}],[66,{lift:.74,tilt:.1}],[89,{lift:.65,look:.34}],[119,{lift:.05,bob:-.4}],[140,{}],[179,{}]];
  if(action==='nod')poses=[[0,{}],[22,{tilt:-.6,bob:.5}],[33,{tilt:1.55,bob:-1.6,brow:.2}],[44,{tilt:-.4,bob:.6}],[54,{tilt:1.05,bob:-1.1}],[67,{tilt:-.15,bob:.3}],[85,{}],[179,{}]];
  if(action==='surprise')poses=[[0,{}],[22,{tilt:.28,bob:-.5}],[34,{tilt:-1.65,bob:1.6,lift:.24,brow:1.55,blink:-.16,look:-.12}],[48,{tilt:-1.1,bob:1,lift:.17,brow:1.25,blink:-.12}],[85,{tilt:-.7,bob:.4,lift:.13,brow:.8,blink:-.07}],[118,{tilt:.15,bob:-.3,lift:.03,brow:.2}],[140,{}],[179,{}]];
+ // Keep the eye topology stable through a blink. The cap and box continue
+ // their current movement while the eyelids travel independently.
+ if(action!=='base'){
+  const f={gesture:96,nod:91,surprise:143}[action];
+  if(action==='gesture')poses.splice(6,0,[f,{lift:.55,look:.25}],[f+4,{lift:.45,blink:.88,look:.15}],[f+6,{lift:.39,blink:.88}],[f+12,{lift:.22}]);
+  else poses.splice(-1,0,[f,{}],[f+4,{blink:.88}],[f+6,{blink:.88}],[f+12,{}]);
+ }
  const rigs=poses.map(([t,o])=>vector(api=>actors.pasha(api,{...p0,...o})));
  const base=structuredClone(rigs[0].shapes);
  function bake(dst,vals){
@@ -135,6 +143,7 @@ const labels={nina:'\u041d\u0438\u043d\u0430',pasha:'\u041f\u0430\u0448\u0430',s
 fs.mkdirSync(out,{recursive:true});
 for(const id of Object.keys(labels))for(const action of Object.keys(acts)){
  const shapes=id==='pasha'?pasha(action):human(id,action);
+ finish(shapes,id,action);
  const title=labels[id]+' / '+acts[action];
  const data={v:'5.12.2',fr:60,ip:0,op:180,w:724,h:724,nm:title,ddd:0,assets:[],layers:[{ddd:0,ind:1,ty:4,nm:'office-'+id,mn:'neurooffice.'+id,sr:1,ks:{o:fixed(100),r:fixed(0),p:fixed([362,362,0]),a:fixed([362,362,0]),s:fixed([100,100,100])},ao:0,shapes,ip:0,op:180,st:0,bm:0}]};
  const file=path.join(out,'office-'+id+(action==='base'?'':'-'+action)+'.json');

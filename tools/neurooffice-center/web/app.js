@@ -138,7 +138,7 @@ function direction(){
  const pc=el("div","dir-profiles");
  for(const p of DIRECTION_PROFILES){const status=el("span","small dir-copy-status");status.setAttribute("role","status");const c=add(el("article","dir-profile dir-"+p.id),add(el("div","dir-profile-head"),badge("ПРОФИЛЬ "+p.letter,p.id==="sitcom"?"good":"warn"),el("span","small",p.shots.length+" планов / пример")),el("h2","",p.name),el("p","dir-subtitle",p.subtitle),el("p","dir-promise",p.promise),directionList(p.cues),el("div","dir-avoid","Избегать: "+p.avoid),button("Копировать инструкцию агенту",()=>directionCopy(directionPrompt(p),status)),status);pc.append(c)}
  shell.append(pc);
- const testLink=el("a","button","Тест 01 · сравнить 10 профилей");testLink.href="/tests/test-01/index.html";testLink.target="_blank";testLink.rel="noopener noreferrer";shell.append(testLink);
+ const testLink=el("a","button","Тест 01 · сравнить профили");testLink.href="/tests/test-01/index.html";testLink.target="_blank";testLink.rel="noopener noreferrer";shell.append(testLink);
  shell.append(el("h2","subhead","A/B · Одинаковая реплика, разное зрительское переживание"));
  shell.append(el("p","small","Оригинальная учебная сцена «Срочно: ничего не меняй». 24 секунды · 30 к/с · 720 кадров. Текст VO и границы реплик идентичны; меняются крупности, реакция, визуальный акцент и склейка. Это визуальный контроль A/B с условно одинаковой разметкой VO: монтажная схема без звука, не готовая серия и не Lottie-рендер. Полноценный тест №1 требует двух отдельно срежиссированных голосовых исполнений с тем же текстом и каноническими голосами; тайминг строится по каждому дублю."));
  const compare=el("section","dir-compare"),control=el("div","dir-control"),counter=el("output","dir-time"),caption=el("div","dir-vo");

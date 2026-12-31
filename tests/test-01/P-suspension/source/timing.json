@@ -1,0 +1,122 @@
+{
+  "id": "P",
+  "folder": "P-suspension",
+  "name": "Невесомость",
+  "edit": "Резкий разгон останавливается в воздухе. Держим парящие листы на всей цифре, отпускаем их на «ты».",
+  "acting": "Протяжное чтение между короткими фразами. Движение головы и очков растянуто до срыва.",
+  "gaps": [
+    6,
+    4,
+    18,
+    6,
+    3,
+    6,
+    10,
+    26
+  ],
+  "use_when": "Короткий момент осознания, который герой переживает как целую вечность.",
+  "guardrail": "Субъективное замедление относится к предметам. Речь и губы идут в реальном времени.",
+  "frames": 530,
+  "fps": 30,
+  "beats": [
+    {
+      "name": "Завал",
+      "frame": 0
+    },
+    {
+      "name": "Команда",
+      "frame": 104
+    },
+    {
+      "name": "Улика",
+      "frame": 159
+    },
+    {
+      "name": "Признание",
+      "frame": 317
+    },
+    {
+      "name": "Допрос",
+      "frame": 337
+    },
+    {
+      "name": "Причина",
+      "frame": 389
+    },
+    {
+      "name": "Новый круг",
+      "frame": 463
+    }
+  ],
+  "events": {
+    "motor": 159,
+    "proof": 190,
+    "turn": 299,
+    "reset": 510
+  },
+  "lines": [
+    {
+      "role": "Вера",
+      "voice": "Sarah",
+      "text": "Чатик, кто у нас тратит столько бумаги?",
+      "start": 6,
+      "end": 100,
+      "take": "source/takes/P/1.wav",
+      "sha256": "4a5ca1c83c1d947647e867c6254fd544d27cc09657d5b63e64642e62c3420835"
+    },
+    {
+      "role": "Чатик",
+      "voice": "Will",
+      "text": "Секунду. Распечатаю отчёт.",
+      "start": 104,
+      "end": 164,
+      "take": "source/takes/P/2.wav",
+      "sha256": "dfefed62eb74aa2ddcbf8d337139e5447032eddb66ddd8c61bddebe3f24913a1"
+    },
+    {
+      "role": "Вера",
+      "voice": "Sarah",
+      "text": "Девяносто девять процентов… Ты?!",
+      "start": 182,
+      "end": 311,
+      "take": "source/takes/P/3.wav",
+      "sha256": "b3e58b3a67457edfe318d8ba2602ea7d9b2b6ae828e42c98ae38d4ac1cf25ae4"
+    },
+    {
+      "role": "Чатик",
+      "voice": "Will",
+      "text": "Я.",
+      "start": 317,
+      "end": 334,
+      "take": "source/takes/P/4.wav",
+      "sha256": "a0802c5f55eaa3a14abd31e6f6d204be62694d4f5ce33ee528d91b77e4e18e8d"
+    },
+    {
+      "role": "Вера",
+      "voice": "Sarah",
+      "text": "И что ты печатаешь?",
+      "start": 337,
+      "end": 383,
+      "take": "source/takes/P/5.wav",
+      "sha256": "ef8b4d5055925029f09f46bda10ba5b5ca642e62d13d5a830ecf629b0679f6dd"
+    },
+    {
+      "role": "Чатик",
+      "voice": "Will",
+      "text": "Отчёты об экономии бумаги.",
+      "start": 389,
+      "end": 453,
+      "take": "source/takes/P/6.wav",
+      "sha256": "a34fce48386378169fa2debe7a19279f0329bc406248a25a860ae28650597492"
+    },
+    {
+      "role": "Вера",
+      "voice": "Sarah",
+      "text": "А можно подробнее?",
+      "start": 463,
+      "end": 504,
+      "take": "source/takes/P/7.wav",
+      "sha256": "97ecbd2953bb42edd4ce1a4ad8b5e3c1d7ce579b8175fd5767f8785110cff50e"
+    }
+  ]
+}

@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import {finish} from './finish.mjs';
 import path from 'node:path';
 import os from 'node:os';
 import {createRequire} from 'node:module';
@@ -164,15 +165,16 @@ function eyes(items,id,t,c){
 }
 function part(name,items,id,t,c){
  if(name==='eyes')return eyes(items,id,t,c);
+ // Only the jacket changes topology in projection. The hand stays rigid,
+ // turning at the wrist throughout the outward gesture and on its return.
  const morphs={
-   'left-arm':['M30 187Q20 184 9 170Q2 162 12 151Q29 144 54 139Q60 126 78 130L102 134L112 232H74L84 204L66 169L42 173L38 187Z',null,null,'M21 160Q27 163 32 175L60 158M70 138Q76 142 79 154M85 210L77 231'],
-   'left-hand':['M29 186L40 176L33 174Q21 172 14 164Q4 154 1 159Q-4 156 -8 162Q-9 169 -3 174L8 181Q18 185 23 190Q26 191 29 186Z','M1 159L11 169M-3 174L8 177']};
+   'left-arm':['M29 187Q14 183 9 165Q5 150 20 148Q40 144 54 139Q60 126 78 130L102 134L112 232H74L84 204L66 169L46 176L39 190Z',null,null,'M19 157Q28 157 33 175L60 158M70 138Q76 142 79 154M85 210L77 231']};
  const targets=id==='kira'&&t.openHand&&name==='left-arm'?morphs[name]:null;
  const arr=items.flatMap((item,i)=>primitive(item,targets?.[i])).reverse();
  if(id==='kira'&&t.openHand&&name==='left-hand'){
     const wrist=[60,212];
     const travel=[[0,60,212],[13,60,212],[32,33,178],[92,33,178],[125,60,212],[179,60,212]];
-    const turn=[[0,0],[13,0],[32,-106],[92,-106],[125,0],[179,0]];
+    const turn=[[0,0],[13,0],[32,-121],[45,-114],[77,-117],[92,-114],[125,0],[179,0]];
     return group(name,arr,pivot(wrist,{p:keys(travel),r:keys(turn)}));
   }
   const k=name==='brows'?clean({p:offset(t.brow)}):name==='mouth'?pivot(c.mouthPivot,clean({s:key(t.mouth)})):{};
@@ -222,6 +224,7 @@ for(const [id,c] of Object.entries(cfg)){
   const labels={base:'',gesture:c.action,nod:id==='kira'?'Уверенный кивок':id==='liza'?'Два одобрительных кивка':'Торопливый двойной кивок',surprise:id==='kira'?'Замешательство и уверенное восстановление':id==='liza'?'Радостное удивление':'Запоздалая реакция'};
   const nm='Нейроофис · '+c.title+(labels[action]?' · '+labels[action]:'');
   const a={v:'5.12.2',nm,fr:FPS,ip:0,op:N,w:W,h:H,assets:[],layers:[{ty:4,nm:c.title,mn:'neurooffice.'+id,ind:1,ip:0,op:N,st:0,sr:1,ks:transform({}),shapes}]};
+  finish(shapes,id,action);
   const validation=validateAnimation(a);
   const fn='office-'+id+(action==='base'?'':'-'+action)+'.json';
   const data=JSON.stringify(a);

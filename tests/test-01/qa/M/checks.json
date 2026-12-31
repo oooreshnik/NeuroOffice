@@ -1,0 +1,130 @@
+{
+  "id": "M",
+  "file": "M-fold/final.mp4",
+  "sha256": "7d3dec8b9b067eb25ac8582ae12a3c56b9210e886d01381ec7ecd2d923d5a99c",
+  "frames": 641,
+  "seconds": 21.3667,
+  "image": "1080 × 1920 · H.264 · 30 fps",
+  "audio": "AAC · 44.1 kHz · stereo",
+  "lufs": -16.2,
+  "truePeak": -1.2,
+  "sourceCorrelation": 0.99928,
+  "editFrames": [
+    114,
+    190,
+    294,
+    358,
+    463,
+    551
+  ],
+  "seam": {
+    "rgbMAE": 6.867,
+    "lastSteps": [
+      8.17,
+      8.616,
+      7.856
+    ],
+    "firstSteps": [
+      6.731,
+      7.446,
+      8.186
+    ],
+    "audioStep": 0.014088870957493782,
+    "last50ms": -26.37,
+    "first50ms": -24.04
+  },
+  "lips": [
+    {
+      "role": "vera",
+      "line": 1,
+      "range": [
+        11,
+        109
+      ],
+      "active": [
+        11,
+        105
+      ],
+      "peak": 13
+    },
+    {
+      "role": "chatik",
+      "line": 2,
+      "range": [
+        122,
+        191
+      ],
+      "active": [
+        122,
+        187
+      ],
+      "peak": 126
+    },
+    {
+      "role": "vera",
+      "line": 3,
+      "range": [
+        213,
+        303
+      ],
+      "active": [
+        213,
+        299
+      ],
+      "peak": 217
+    },
+    {
+      "role": "chatik",
+      "line": 4,
+      "range": [
+        320,
+        349
+      ],
+      "active": [
+        321,
+        343
+      ],
+      "peak": 324
+    },
+    {
+      "role": "vera",
+      "line": 5,
+      "range": [
+        362,
+        434
+      ],
+      "active": [
+        362,
+        430
+      ],
+      "peak": 364
+    },
+    {
+      "role": "chatik",
+      "line": 6,
+      "range": [
+        445,
+        534
+      ],
+      "active": [
+        446,
+        529
+      ],
+      "peak": 447
+    },
+    {
+      "role": "vera",
+      "line": 7,
+      "range": [
+        551,
+        608
+      ],
+      "active": [
+        552,
+        605
+      ],
+      "peak": 553
+    }
+  ],
+  "mouthCurveVerified": true
+}

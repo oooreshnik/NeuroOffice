@@ -68,9 +68,40 @@ function build(t,mouth,rough){
  const [a,b,c,h,q,r,s]=t.lines.map(x=>x.start),{motor:m,proof:p,turn:v,reset:z}=t.events
  const project={title:'А можно подробнее? • '+t.id+' • '+t.name,fps:30,hits:[],cuts:cuts.map(c=>({name:c.view+' · '+c.why,length:c.end-c.start}))}
  const movie=compile(project,path,path,({layer:emit})=>{
-  const layer=(name,art,k={},parent=1,ip=0,op=n)=>emit(name,typeof art==='function'?vector(art).shapes:art,k,parent,ip,op)
+  // Two independently timed portraits. The divider occludes the lower body in the upper panel.
+  const duo=t.id==='L', splits=[[b+2,m-3],[v-3,s-8]]
+  const switchAt=(base,alt)=>{
+   const list=[[0,...base]]
+   for(const [lo,hi] of splits)list.push([lo-1,...base],[lo,...alt],[hi-1,...alt],[hi,...base])
+   const tr=keys(list)
+   tr.k.forEach(k=>k.h=1)
+   return tr
+  }
+  let front=false
+  const layer=(name,art,k={},parent=1,ip=0,op=n)=>{
+   if(duo&&front&&ip===0&&op===n&&name.startsWith('Зелёный')===false)k.o=switchAt([k.o??100],[0])
+   if(duo&&front&&(name.startsWith('Зелёный')||name.startsWith('Улика')))k.o=switchAt([100],[0])
+   return emit(name,typeof art==='function'?vector(art).shapes:art,k,parent,ip,op)
+  }
   layer('Переговорная • утро',room())
-  bodies(t,mouth,layer,rough)
+  bodies(t,mouth,(name,shapes,k)=>{
+   if(duo){
+    const vera=name.startsWith('Вера')
+    if(!vera){
+     layer('Две половины разговора',({box,l})=>{
+      box(-5,426,550,550,0,[0,426,0,850,'#ffb89b','#a384a1','#55466c'])
+      l('M41 430V950M498 430V950','#806080',11)
+      l('M0 427H540',ink,12)
+      l('M0 425H540',cream,3)
+     },{o:switchAt([0],[100])})
+    }
+    const anchor=vera?[143,366]:[405,300],pos=vera?[258,237]:[270,631],zoom=vera?153:158
+    const parent=emit('Портрет • '+name,null,{a:switchAt([0,0],anchor),p:switchAt([0,0],pos),s:switchAt([100,100],[zoom,zoom])})
+    return layer(name,shapes,k,parent)
+   }
+   return layer(name,shapes,k)
+  },rough)
+  front=true
   layer('Стол',desk(),{p:[0,14]})
   // Two piles bury the culprit, then disperse when he launches.
   for(let i=0;i<2;i++){
@@ -81,10 +112,16 @@ function build(t,mouth,rough){
   layer('Принтер • крышка и лоток',device,{p:keys([[0,270,623],[4,270,627],[8,270,623],[15,270,627],[21,270,623],[m,270,623],[m+3,270,630],[m+6,270,620],[m+10,270,623],[z,270,623],[z+5,270,629],[z+8,270,623],[n-6,270,628],[n,270,623]])})
   layer('Зелёный • пуск',({e})=>{e(0,0,9,9,mint,ink,3);e(-2,-2,3,3,white)},{p:[411,630],o:keys([[0,100],[24,100],[28,14],[m-4,14],[m,100],[p,100],[p+5,14],[z-4,14],[z,100],[n,100]])})
   const mid=Math.round((m+p)/2)
-  layer('Улика • кто тратит бумагу',proof,{
+  const report=layer('Улика • кто тратит бумагу',proof,{
    a:[0,95],p:keys([[m,270,675],[mid,269,675],[p-1,285,655],[p+5,289,678],[p+10,287,671],[v,287,671],[h+3,289,662],[h+10,287,671],[z-4,287,671],[z+2,285,658],[n-9,92,833],[n-4,-105,1098]]),
    s:keys([[m,75,1],[mid,87,12],[p,102,95],[p+6,100,91],[z,100,91],[n-5,85,79]]),
    r:keys([[m,0],[p,-7],[p+6,4],[p+14,2],[h+5,5],[h+15,2],[z,2],[n-5,-80]])},1,m,n-4)
+  if(t.id==='M'){
+   layer('Загиб • имя пока скрыто',({p,l})=>{
+    p('M-108 -50H-20V39H-108Z',[-110,0,-20,0,'#ffcf91',cream,white],ink,2)
+    l('M-103 -45L-22 35','#d4a47f',2)
+   },{a:[-108,0],p:[-108,0],s:keys([[m,100,100],[v-19,100,100],[v-10,2,100],[v,-6,100]])},report,m,v)
+  }
   // Airborne pages use one periodic trajectory even when a page straddles the edit.
   for(let j=0;j<9;j++){
    const t0=-17+j*5
@@ -99,7 +136,39 @@ function build(t,mouth,rough){
     layer('Копия '+(j+1),sheet,{p:keys(frames.map(([f,x,y])=>[f,x,y]),true),s:keys(frames.map(([f,x,y,k])=>[f,k,k*(.42+.59*Math.abs(Math.sin((f-start)/6)))]),true),r:keys(frames.map(([f,x,y,k,r])=>[f,r]),true)},1,Math.max(0,start),Math.min(n,start+len))
    }
    for(const base of [0,n])fly(t0+base,j%4===0?468:-(443+j%3*40),178+j%4*29)
-   if(j===0||j===4)fly(b-12+j,430,197)
+   if((j===0||j===4)&&!['O','P','L'].includes(t.id))fly(b-12+j,430,197)
+  }
+  front=false
+  if(t.id==='O'){
+   for(const side of [-1,1]){
+    const y=side<0?135:690
+    layer(side<0?'Щель • верх':'Щель • низ',({box,l})=>{
+     box(-10,0,560,380,0,[0,0,0,240,'#7186a1','#312948','#171833'],ink,6)
+     box(3,3,534,35,16,[0,3,0,39,'#2c2142','#917995','#473352'],ink,4)
+     l('M32 13H508',cream,2)
+     l('M80 5V35M91 5V35M452 5V35M463 5V35',ink,4)
+    },{s:[200,side*200],p:keys([[0,0,2*(y-side*63)],[a+12,0,y*2],[m-10,0,y*2],[m,0,side<0?-10:1930],[h-5,0,side<0?-10:1930],[h+3,0,y*2],[s-7,0,y*2],[s+6,0,side<0?-10:1930],[z-5,0,side<0?-10:1930],[n,0,2*(y-side*63)]])},0)
+   }
+  }
+  if(t.id==='P'){
+   for(const sign of [-1,1]){
+    const x=sign<0?47:495
+    layer('Парит '+sign,sheet,{p:keys([[m,272,671],[p,x,565],[v-3,x+sign*8,530],[v+6,x+sign*280,284]]),s:keys([[m,70,2],[m+9,90,56],[p,100,100]]),r:keys([[m,0],[p,sign*27],[v-3,sign*51],[v+6,sign*120]])},1,m,v+7)
+   }
+  }
+  if(t.id==='Q'){
+   const wipes=[b-6,p-7,v-3,r-4,s-6]
+   layer('Лист перед объективом',sheet,{
+    p:keys(wipes.flatMap(f=>[[f-7,540,2580],[f-1,540,1020],[f,540,930],[f+6,540,-1320]]),true),
+    s:[2440,2540],r:-6,o:keys(wipes.flatMap(f=>[[f-7,0],[f-6,100],[f+5,100],[f+6,0]]))
+   },0,wipes[0]-7,wipes.at(-1)+6)
+  }
+  if(t.id==='T'){
+   const e=t.lines[5].end
+   layer('Ложный финал • ещё один лист',sheet,{
+    p:keys([[e,540,1360],[e+19,540,1260],[s-7,540,984],[s+5,-1660,2490]]),
+    r:keys([[e,-5],[s-7,4],[s+5,-44]]),s:keys([[e,125,50],[e+19,1400,1600],[s-7,2230,2230],[s+5,2240,2240]])
+   },0,e,s+5)
   }
   const cap=(lo,hi,label,col)=>{
    const size=Math.min(32,416/font.getAdvanceWidth(label,1)),w=font.getAdvanceWidth(label,size)+39
@@ -112,7 +181,7 @@ function build(t,mouth,rough){
   // Screen-locked captions are parented to the 2x output transform, never to the pan.
   const chunks=[['Чатик, кто у нас','тратит столько бумаги?'],['Секунду.','Распечатаю отчёт.'],['Девяносто девять процентов…','Ты?!'],['Я.'],['И что ты печатаешь?'],['Отчёты','об экономии бумаги.'],['А можно подробнее?']]
   for(const [i,l] of t.lines.entries()){
-   const times=[.46,.4,0,0,0,t.id==='E'?.34:.38,0]
+   const times=[.46,.4,0,0,0,t.id==='E'?.34:'MST'.includes(t.id)?.5:.38,0]
    const split=i===2?v-3:Math.round(l.start+(l.end-l.start)*times[i])
    const stop=Math.min(l.end+2,t.lines[i+1]?.start??z)
    const col=i%2?mint:i===6?gold:cream
@@ -129,7 +198,7 @@ function build(t,mouth,rough){
   for(const k of prop.k)if(cuts.some(c=>c.start===k.t+1))k.h=1
  return {movie,cuts,views}
 }
-const [mode,which='ABCDEFGHIJ']=process.argv.slice(2)
+const [mode,which='KLMNOPQRST']=process.argv.slice(2)
 for(const profile of profiles.filter(p=>which.includes(p.id))){
  const d=profile.folder,t=read(d+'/source/timing.json')
  const {movie,cuts,views}=build(t,read(d+'/source/mouth.json'),mode==='rough')
