@@ -40,7 +40,7 @@ class Workflow(unittest.TestCase):
         self.assertFalse(self.db.exists())
 
     def test_roundtrip(self):
-        self.assertEqual(len(self.cli("context","планёрка")["cast"]),19)
+        self.assertEqual(len(self.cli("context","планёрка")["cast"]),11)
         self.assertFalse(self.db.exists())
         first = self.cli("save","-",items=self.items)[0]["id"]
         self.cli("critique",first,"self","Сократить паузу")
@@ -61,7 +61,8 @@ class Workflow(unittest.TestCase):
         self.cli("save","-",items=self.items,fail=True)
         self.assertFalse(self.db.exists())
         self.items[1]["characters"] = ["Кира","Факт"]
-        self.cli("save","-",items=self.items)
+        self.cli("save","-",items=self.items,fail=True)
+        self.cli("save","-","--allow-guest","Факт",items=self.items)
         before = self.db.read_bytes()
         self.cli("save","-",items=self.items[:1],fail=True)
         self.assertEqual(before,self.db.read_bytes())
@@ -75,14 +76,14 @@ class Workflow(unittest.TestCase):
         item = generate(old,"Праздник",["Кира","Факт"])[0]
         save_feedback(old,item["id"],"revise","Пауза")
         self.db.write_text(json.dumps(old),encoding="utf8")
-        self.assertEqual(len(self.cli("context","Праздник")["cast"]),19)
+        self.assertEqual(len(self.cli("context","Праздник")["cast"]),11)
         scene = self.cli("show",item["id"])
         self.assertEqual(scene["draft_characters"],[])
         self.assertEqual(scene["status"],"revise")
         self.assertEqual(scene["feedback"][0]["note"],"Пауза")
         self.items[0]["characters"] = ["Семён","Альбина"]
         self.cli("save","-",items=self.items[:1])
-        self.assertEqual(len(self.cli("context","Праздник")["cast"]),19)
+        self.assertEqual(len(self.cli("context","Праздник")["cast"]),11)
 
     def test_transfer(self):
         first = self.cli("save","-",items=self.items[:1])[0]["id"]
@@ -93,6 +94,29 @@ class Workflow(unittest.TestCase):
         self.assertNotEqual(first,received["id"])
         self.assertEqual(received["status"],"proposed")
         self.assertEqual(self.cli("show",received["id"])["beats"],self.items[0]["beats"])
+
+    def test_main_episode_and_guests(self):
+        ctx = self.cli("context","История","--format","main_episode")
+        self.assertEqual((ctx["format"],ctx["aspect_ratio"],len(ctx["cast"])),("main_episode","16:9",11))
+        self.assertNotIn("shorts_production_guidance",ctx)
+        self.assertEqual(len(self.cli("context","История","--cast","Вера","Факт")["cast"]),2)
+        self.assertEqual(len(self.cli("cast")),19)
+        item = self.items[0] | {"format":"main_episode","aspect_ratio":"16:9","duration":240,"characters":["Вера","Факт"],"beats":["Сцена %s"%i for i in range(20)]}
+        self.cli("save","-",items=[item],fail=True)
+        self.assertFalse(self.db.exists())
+        saved = self.cli("save","-","--allow-guest","fact",items=[item])[0]
+        self.assertEqual(saved["format"],"main_episode")
+        self.assertEqual(saved["checks"]["scores"]["pacing"],5)
+        self.cli("handoff",saved["id"],"main.json")
+        self.assertEqual(json.loads((self.folder/"main.json").read_text("utf8"))["ideas"][0]["aspect_ratio"],"16:9")
+        self.db = self.folder/"new.json"
+        self.cli("save","main.json",fail=True)
+        self.cli("save","main.json","--allow-guest","Факт")
+        item["duration"] = 179
+        self.cli("save","-","--allow-guest","Факт",items=[item],fail=True)
+        item["duration"] = 300
+        item["aspect_ratio"] = "9:16"
+        self.cli("save","-","--allow-guest","Факт",items=[item],fail=True)
 
     def test_parallel(self):
         with ThreadPoolExecutor(4) as pool:

@@ -1,14 +1,16 @@
 ![Нейроофис](branding/banner.jpg)
 
-**[Начать с AGENTS.md](AGENTS.md)** · [Чистый клон → Lottie Studio → новый клип → PR](tools/lottie-studio/docs/HANDOFF.md)
+**[Начать с AGENTS.md](AGENTS.md) · [Канон, лор и форматы](universe/CANON.md)** · [Чистый клон → Lottie Studio → новый клип → PR](tools/lottie-studio/docs/HANDOFF.md)
 
 # Нейроофис · Студия
 
 Русскоязычный мультсериал о людях и ИИ-агентах. Единая точка входа для двух авторов и их агентов.
 
-**[Все серии](episodes/README.md) · [Каст · 19 персонажей](cast/README.md) · [Инструменты](tools/README.md) · [Память проекта](memory/CURRENT.md) · [Правила агентов](AGENTS.md)**
+**[Основной сериал](series/README.md) · [Короткие зарисовки](shorts/README.md) · [Исторические ролики](episodes/README.md) · [Каст · 11 постоянных + 8 гостей](cast/README.md) · [Инструменты](tools/README.md) · [Память проекта](memory/CURRENT.md) · [Правила агентов](AGENTS.md)**
 
-## Выпуски
+## Исторические короткие выпуски
+
+Основные горизонтальные серии 3–5 мин и короткие вертикальные зарисовки теперь имеют [раздельные форматы](editorial/FORMATS.md). Уже выпущенные 01–05 сохранены без перенумерации. Основной пилот ещё не утверждён.
 
 В разработке · [66 сценариев, 12 для первой читки](editorial/shorts-66/README.md) · [Нейроофис Центр](tools/neurooffice-center/web/README.md)
 
@@ -27,8 +29,10 @@
 | Раздел | Содержание |
 | --- | --- |
 | [episodes/](episodes/README.md) | Готовые мастера, обложки, описания и материалы выпусков |
-| [cast/](cast/README.md) | Единый каст: 19 паспортов, портреты, исходники, голоса, JSON для агента |
-| [universe/](universe/README.md) | Оригиналы портретов и анимационные шаблоны; совместимость со студией |
+| [cast/](cast/README.md) | 11 постоянных героев и 8 гостевых дизайнов, паспорта, исходники и голоса |
+| [universe/](universe/README.md) | [Действующий канон](universe/CANON.md), [машиночитаемый контекст](universe/canon.json), черновики и исходные референсы |
+| [series/](series/README.md) | Будущие основные горизонтальные серии |
+| [shorts/](shorts/README.md) | Будущие самостоятельные вертикальные зарисовки |
 | [studio/](studio/README.md) | Постановка Lottie, звук, исходники и резервный Motion Studio |
 | [tools/](tools/README.md) | Writers Room 0.2.0, Тембр 0.1.2 |
 | [editorial/](editorial/README.md) | Журнал выпусков, сценарный процесс и публикации |
@@ -40,7 +44,7 @@
 
 ## Начать работу
 
-1. Прочитай [Каст](cast/README.md), [AGENTS.md](AGENTS.md), [память](memory/CURRENT.md) и [журнал](editorial/REELS.md).
+1. Прочитай [Канон](universe/CANON.md), [форматы](editorial/FORMATS.md), [Каст](cast/README.md), [AGENTS.md](AGENTS.md), [память](memory/CURRENT.md) и [журнал](editorial/REELS.md).
 2. Для сценария используй [Writers Room](tools/writers-room/README.md), для озвучки — [Тембр](tools/tembr/README.md), для постановки и анимации — [Lottie Studio / Lottie Engine](tools/lottie-studio/docs/HANDOFF.md).
 3. Создай отдельную ветку от свежего main; после проверки передай результат через PR. [Установка и команды](tools/lottie-studio/docs/HANDOFF.md).
 

@@ -25,7 +25,8 @@
         "studio/media/novera.wav",
         "studio/NEUROOFFICE.md"
       ],
-      "voice": "Оригинальная запись Sound из пилота; настройки и реплики — studio/recipes/sound.json."
+      "voice": "Оригинальная запись Sound из пилота; настройки и реплики — studio/recipes/sound.json.",
+      "participation": "regular"
     },
     {
       "id": "chatik",
@@ -46,7 +47,8 @@
         "studio/media/nochatik.wav",
         "studio/NEUROOFFICE.md"
       ],
-      "voice": "Оригинальная запись Sound из пилота; настройки и реплики — studio/recipes/sound.json."
+      "voice": "Оригинальная запись Sound из пилота; настройки и реплики — studio/recipes/sound.json.",
+      "participation": "regular"
     },
     {
       "id": "pasha",
@@ -67,7 +69,8 @@
         "studio/media/nopasha.wav",
         "studio/NEUROOFFICE.md"
       ],
-      "voice": "Оригинальная запись Sound из пилота; настройки и реплики — studio/recipes/sound.json."
+      "voice": "Оригинальная запись Sound из пилота; настройки и реплики — studio/recipes/sound.json.",
+      "participation": "regular"
     },
     {
       "id": "liza",
@@ -88,7 +91,8 @@
         "tools/tembr/exports/casting-v2/Sarah.mp3",
         "universe/humans/README.md#liza"
       ],
-      "voice": "Sarah — начальная утверждённая русская проба Тембра."
+      "voice": "Sarah — начальная утверждённая русская проба Тембра.",
+      "participation": "regular"
     },
     {
       "id": "grisha",
@@ -109,7 +113,8 @@
         "tools/tembr/exports/casting-v2/Brian.mp3",
         "universe/humans/README.md#grisha"
       ],
-      "voice": "Brian — начальная утверждённая русская проба Тембра."
+      "voice": "Brian — начальная утверждённая русская проба Тембра.",
+      "participation": "regular"
     },
     {
       "id": "misha",
@@ -130,7 +135,8 @@
         "tools/tembr/exports/casting-v2/Liam.mp3",
         "universe/humans/README.md#misha"
       ],
-      "voice": "Liam — начальная утверждённая русская проба Тембра."
+      "voice": "Liam — начальная утверждённая русская проба Тембра.",
+      "participation": "regular"
     },
     {
       "id": "albina",
@@ -151,7 +157,8 @@
         "tools/tembr/exports/casting-v2/Alice.mp3",
         "universe/humans/README.md#albina"
       ],
-      "voice": "Alice — начальная утверждённая русская проба Тембра."
+      "voice": "Alice — начальная утверждённая русская проба Тембра.",
+      "participation": "regular"
     },
     {
       "id": "artem",
@@ -172,7 +179,8 @@
         "tools/tembr/exports/casting-v2/Daniel.mp3",
         "universe/humans/README.md#artem"
       ],
-      "voice": "Daniel — начальная утверждённая русская проба Тембра."
+      "voice": "Daniel — начальная утверждённая русская проба Тембра.",
+      "participation": "regular"
     },
     {
       "id": "kira",
@@ -193,7 +201,8 @@
         "tools/tembr/exports/casting-v2/Jessica.mp3",
         "universe/humans/README.md#kira"
       ],
-      "voice": "Jessica — начальная утверждённая русская проба Тембра."
+      "voice": "Jessica — начальная утверждённая русская проба Тембра.",
+      "participation": "regular"
     },
     {
       "id": "semyon",
@@ -214,7 +223,8 @@
         "tools/tembr/exports/casting-v2/Roger.mp3",
         "universe/humans/README.md#semyon"
       ],
-      "voice": "Roger — начальная утверждённая русская проба Тембра."
+      "voice": "Roger — начальная утверждённая русская проба Тембра.",
+      "participation": "regular"
     },
     {
       "id": "nina",
@@ -235,7 +245,8 @@
         "tools/tembr/exports/casting-v2/Lily.mp3",
         "universe/humans/README.md#nina"
       ],
-      "voice": "Lily — начальная утверждённая русская проба Тембра."
+      "voice": "Lily — начальная утверждённая русская проба Тембра.",
+      "participation": "regular"
     },
     {
       "id": "planchik",
@@ -252,7 +263,8 @@
         "ideas/cast-expansion/board-a-bots.png",
         "ideas/cast-expansion/README.md"
       ],
-      "voice": null
+      "voice": null,
+      "participation": "guest"
     },
     {
       "id": "fact",
@@ -269,7 +281,8 @@
         "ideas/cast-expansion/board-a-bots.png",
         "ideas/cast-expansion/README.md"
       ],
-      "voice": null
+      "voice": null,
+      "participation": "guest"
     },
     {
       "id": "iskra",
@@ -286,7 +299,8 @@
         "ideas/cast-expansion/board-a-bots.png",
         "ideas/cast-expansion/README.md"
       ],
-      "voice": null
+      "voice": null,
+      "participation": "guest"
     },
     {
       "id": "bukva",
@@ -303,7 +317,8 @@
         "ideas/cast-expansion/board-a-bots.png",
         "ideas/cast-expansion/README.md"
       ],
-      "voice": null
+      "voice": null,
+      "participation": "guest"
     },
     {
       "id": "buffer",
@@ -320,7 +335,8 @@
         "ideas/cast-expansion/board-a-bots.png",
         "ideas/cast-expansion/README.md"
       ],
-      "voice": null
+      "voice": null,
+      "participation": "guest"
     },
     {
       "id": "econom",
@@ -337,7 +353,8 @@
         "ideas/cast-expansion/board-a-bots.png",
         "ideas/cast-expansion/README.md"
       ],
-      "voice": null
+      "voice": null,
+      "participation": "guest"
     },
     {
       "id": "tick",
@@ -354,7 +371,8 @@
         "ideas/cast-expansion/board-a-bots.png",
         "ideas/cast-expansion/README.md"
       ],
-      "voice": null
+      "voice": null,
+      "participation": "guest"
     },
     {
       "id": "zen",
@@ -371,7 +389,14 @@
         "ideas/cast-expansion/board-a-bots.png",
         "ideas/cast-expansion/README.md"
       ],
-      "voice": null
+      "voice": null,
+      "participation": "guest"
     }
-  ]
+  ],
+  "series_participation": {
+    "canon": "universe/CANON.md",
+    "permanent_count": 11,
+    "guest_count": 8,
+    "guest_policy": "episodic_only_explicit_approval"
+  }
 }

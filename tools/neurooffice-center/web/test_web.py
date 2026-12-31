@@ -45,6 +45,30 @@ class Test(unittest.TestCase):
   self.assertTrue(all(x.get('status') for x in d['stories']))
   self.assertTrue(all(x.get('publication') for x in d['episodes']))
   self.assertTrue(all(x.get('asset_state') for x in d['cast']))
+  self.assertEqual({x['id'] for x in d['episodes'] if x['format']=='short_sketch'},set(d['canon']['legacy_short_ids']))
+  self.assertTrue(all(x['format'] is None for x in d['episodes'] if x['id'] not in d['canon']['legacy_short_ids']))
+  participation={x['id']:x.get('participation') for x in d['cast']}
+  self.assertEqual(sum(v=='regular' for v in participation.values()),11)
+  self.assertEqual(sum(v=='guest' for v in participation.values()),8)
+  self.assertEqual(participation['chatik'],'regular')
+  self.assertEqual({k for k,v in participation.items() if v=='guest'},{'planchik','fact','iskra','bukva','buffer','econom','tick','zen'})
+ def test_canon(self):
+  with self.open('/api/index') as r:d=json.load(r)
+  self.assertEqual(d['bible'][0]['path'],'universe/CANON.md')
+  self.assertTrue(d['bible'][0]['text'])
+  with self.open('/repo/universe/canon.json') as r:
+   self.assertEqual(d['canon'],json.load(r))
+  self.assertEqual(d['canon']['status'],'approved_foundation')
+  self.assertEqual(set(d['canon']['legacy_short_ids']),{'01-ya-za','02-quiet-exit','03-not-a-robot','04-five-stars','05-rollback'})
+  self.assertIsNone(server.episode_format('06-unknown',d['canon']))
+  self.assertIsNone(server.episode_format('01-ya-za',{}))
+  for key,participation in [('permanent_cast_ids','regular'),('reserved_guest_ids','guest')]:
+   self.assertEqual(set(d['canon'][key]),{x['id'] for x in d['cast'] if x.get('participation')==participation})
+  main=d['canon']['formats']['main_episode'];short=d['canon']['formats']['short_sketch']
+  self.assertEqual((main['aspect_ratio'],main['duration_seconds'],main['loop_required']),('16:9',{'min':180,'max':300},False))
+  self.assertEqual((short['aspect_ratio'],short['duration_seconds'],short['main_episode_number']),('9:16',{'min':15,'max':30},False))
+  with self.open('/repo/universe/CANON.md') as r:
+   self.assertEqual(d['bible'][0]['text'],r.read().decode('utf-8-sig').replace('\r\n','\n'))
  def test_assets(self):
   for u in ['/','/app.js','/style.css','/repo/cast/robots/chatik/portrait.png','/repo/episodes/01-ya-za/README.md','/center/motion-library-drafts/robots/manifest.json']:
    with self.open(u) as r:self.assertEqual(r.status,200)

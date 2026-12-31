@@ -15,6 +15,40 @@ class ContextTests(unittest.TestCase):
         for key in ['episodes','stories','characters','stages']:
             self.assertEqual(len({x['id'] for x in d[key]}),len(d[key]))
         self.assertTrue(all(s['status']=='proposed' for s in d['stories']))
+    def test_current_canon_and_explicit_format(self):
+        d=c.catalog(self.repo)
+        approved=d['canon']
+        self.assertEqual(approved['status'],'approved_foundation')
+        self.assertEqual(approved['formats']['main_episode']['aspect_ratio'],'16:9')
+        self.assertEqual(approved['formats']['main_episode']['duration_seconds'],{'min':180,'max':300})
+        self.assertEqual(approved['formats']['short_sketch']['aspect_ratio'],'9:16')
+        self.assertEqual(approved['formats']['short_sketch']['duration_seconds'],{'min':15,'max':30})
+        self.assertEqual(len(approved['permanent_cast_ids']),11)
+        self.assertEqual(len(approved['reserved_guest_ids']),8)
+        rows={c['character_id']:c for c in d['characters']}
+        self.assertEqual(rows['chatik']['participation'],'regular')
+        self.assertEqual(rows['planchik']['participation'],'guest')
+        legacy={'01-ya-za','02-quiet-exit','03-not-a-robot','04-five-stars','05-rollback'}
+        self.assertEqual(set(approved['legacy_short_ids']),legacy)
+        self.assertEqual({e['slug'] for e in d['episodes'] if e['format']=='short_sketch'},legacy)
+        self.assertTrue(all(e['format_source']=='universe/canon.json' for e in d['episodes'] if e['slug'] in legacy))
+        self.assertTrue(all(e['format'] is None for e in d['episodes'] if e['slug'] not in legacy))
+        shared=[s for s in d['stories'] if s['source'].startswith('editorial/shorts-66/')]
+        self.assertEqual(len(shared),66)
+        self.assertTrue(all(s['format']=='short_sketch' and s['status']=='proposed' for s in shared))
+        self.assertIsNone(c.story_format({'duration':25},'tools/writers-room/data/scripts-13/01.json')['format'])
+        self.assertEqual(c.story_format({'format':'main_episode'},'tools/writers-room/data/scripts-13/01.json')['format'],'main_episode')
+        m,chars,problems=c.selected(self.repo,None,'C02','scripting',['chatik','planchik'],None)
+        self.assertEqual(m['format'],'short_sketch')
+        self.assertEqual(m['cast_participation'],{'chatik':'regular','planchik':'guest'})
+        self.assertIsNone(m['approved_story_id'])
+        self.assertEqual(m['story']['status'],'proposed')
+        self.assertEqual(m['canon']['premise'],approved['premise'])
+        self.assertTrue(set(c.CANON_REFS)<=set(r['path'] for r in m['sources']))
+        text=c.render_context(m,chars,problems)
+        for value in (approved['premise'],'16:9','9:16','short_sketch','"participation":"guest"','"participation":"regular"','Selection is not approval'):
+            self.assertIn(value,text)
+
     def test_safe_paths(self):
         for name in ['../foo','studio/../../x','/studio/README.md','C:/studio/a','studio/.env','studio/node_modules/foo','studio\\README.md']:
             with self.subTest(name=name),self.assertRaises(ValueError): c.safe(self.repo.root,name)
@@ -26,6 +60,7 @@ class ContextTests(unittest.TestCase):
         self.assertEqual(b,[])
         self.assertEqual(m['schema'],c.EPISODE_SCHEMA)
         self.assertEqual(m['cast_ids'],['vera'])
+        self.assertEqual(m['format'],'short_sketch')
         self.assertEqual(m['fps'],30)
         self.assertEqual((m['shots'][0]['from'],m['shots'][0]['to']),(0,60))
         self.assertEqual(m['project']['path'],'studio/projects/stars4.json')

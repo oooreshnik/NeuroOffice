@@ -16,11 +16,14 @@ def parser():
     context = commands.add_parser("context")
     context.add_argument("brief")
     context.add_argument("--cast", nargs="+")
+    context.add_argument("--format", choices=core.FORMATS, default=core.DEFAULT_FORMAT)
     commands.add_parser("list")
     save = commands.add_parser("save")
     save.add_argument("file", help="UTF-8 JSON or - for stdin")
     save.add_argument("--parent")
     save.add_argument("--allow-draft", nargs="+", default=[])
+    save.add_argument("--allow-guest", nargs="+", default=[])
+    save.add_argument("--format", choices=core.FORMATS)
     commands.add_parser("cast")
     for name in ("show","critique","feedback","export","handoff"):
         sub = commands.add_parser(name)
@@ -38,7 +41,7 @@ def parser():
 
 
 def summary(i):
-    return {k:i.get(k) for k in ("id","parent_id","title","status","duration","mode")} | {"version":i.get("version",1)}
+    return {k:i.get(k) for k in ("id","parent_id","title","status","duration","mode")} | {"version":i.get("version",1), "format": i.get("format", core.DEFAULT_FORMAT), "aspect_ratio": i.get("aspect_ratio", core.format_spec(i.get("format", core.DEFAULT_FORMAT))["aspect_ratio"])}
 
 
 def run(args):
@@ -49,7 +52,8 @@ def run(args):
         doc = json.loads(raw.decode("utf-8-sig"))
         if not isinstance(doc,dict):
             raise ValueError("Ожидается объект с ключом ideas")
-        payload = dict(ideas=doc.get("ideas"), agent=True, allow=args.allow_draft, parent=args.parent)
+        payload = dict(ideas=doc.get("ideas"), agent=True, allow=args.allow_draft, allow_guests=args.allow_guest, parent=args.parent)
+        if args.format: payload["format"] = args.format
         state = db.update("/api/import",payload)
         return [summary(i) | {"checks":i["review"]} for i in state["ideas"][-len(payload["ideas"]):]]
     state = db.read()
@@ -58,7 +62,7 @@ def run(args):
     if cmd == "cast":
         return state["characters"]
     if cmd == "context":
-        return core.build_generation_prompt(state,args.brief,args.cast)
+        return core.build_generation_prompt(state,args.brief,args.cast,args.format)
     idea = next((i for i in state["ideas"] if i["id"] == args.id),None)
     if not idea:
         raise ValueError("Неизвестный ID. Используй list.")
@@ -67,6 +71,7 @@ def run(args):
     if cmd == "handoff":
         fields = ("title","brief","setup","characters","duration","beats","visual_gag","punchline","hook","mechanism")
         scene = {key:idea.get(key) for key in fields}
+        scene.update(format=summary(idea)["format"], aspect_ratio=summary(idea)["aspect_ratio"])
         missing = [k for k in ("hook","mechanism") if not scene.get(k)]
         packet = {"ideas":[scene], "origin":summary(idea), "needs_completion":missing,
                   "critiques":idea.get("critiques",[]), "feedback":idea.get("feedback",[])}
@@ -74,7 +79,7 @@ def run(args):
             json.dump(packet,out,ensure_ascii=False,indent=2)
         return {"file":str(args.file.resolve()), "needs_completion":missing}
     if cmd == "export":
-        text = [f"# {idea['title']}", f"{idea['id']} · v{idea.get('version',1)} · {idea['status']} · {idea['duration']} с",
+        text = [f"# {idea['title']}", f"{idea['id']} · v{idea.get('version',1)} · {idea['status']} · {idea['duration']} с · {summary(idea)['format']} · {summary(idea)['aspect_ratio']}",
                 ", ".join(idea["characters"]), "Черновые роли — " + (", ".join(idea.get("draft_characters",[])) or "нет"),
                 "## Первый кадр", idea.get("hook") or idea["setup"], "## Сцена",
                 *idea["beats"], "## Визуальный гэг", idea["visual_gag"], "## Финал", idea["punchline"]]

@@ -145,6 +145,28 @@ _TEMPLATES = [
 # Character types for coherent casting. A caller requests a result, B executes;
 # optional C is observer. Selected characters are never silently substituted.
 _BOT_IDS = {row[0] for row in _BOTS} | {"chatik"}
+_REGULAR_IDS = {row[0] for row in _CANON + _HUMANS}
+_GUEST_IDS = {row[0] for row in _BOTS}
+FORMATS = {
+    "short_sketch": {"aspect_ratio": "9:16", "duration_min": 15, "duration_max": 30, "max_cast": 8, "max_beats": 12},
+    "main_episode": {"aspect_ratio": "16:9", "duration_min": 180, "duration_max": 300, "max_cast": 19, "max_beats": 80},
+}
+DEFAULT_FORMAT = "short_sketch"
+
+def format_spec(value=DEFAULT_FORMAT):
+    if not isinstance(value, str) or value not in FORMATS:
+        raise ValueError("Unknown format; use short_sketch or main_episode")
+    return FORMATS[value]
+
+def participation(c):
+    if c.get("id") in _REGULAR_IDS:
+        return "regular"
+    if c.get("id") in _GUEST_IDS:
+        return "guest"
+    return c.get("participation", "guest")
+
+def is_guest(c):
+    return c.get("status") == "canon" and participation(c) == "guest"
 _RATINGS = {
     "approve": "approved", "approved": "approved", "accept": "approved",
     "accepted": "approved", "like": "approved", "ok": "approved", "да": "approved",
@@ -166,7 +188,7 @@ def initial_state() -> dict:
     for status, rows, source in (("canon", _CANON, "main"), ("canon", _HUMANS, "PR #5"),
                                  ("canon", _BOTS, "Cast 2026-12-29")):
         chars.extend({"id": key, "name": name, "role": role, "traits": traits,
-                      "status": status, "source": source}
+                      "status": status, "source": source, "participation": "guest" if key in _GUEST_IDS else "regular"}
                      for key, name, role, traits in rows)
     return {"schema_version": SCHEMA_VERSION, "characters": chars, "ideas": [],
             "feedback": [], "created_at": _stamp()}
@@ -177,6 +199,7 @@ def apply_cast_decision(state: dict) -> dict:
     approved.update({row[0]: "Cast 2026-12-29" for row in _BOTS})
     names = set()
     for c in state["characters"]:
+        c["participation"] = participation(c)
         if c["id"] in approved and c.get("source") == "PR #1" and c["status"] == "draft":
             c.update(status="canon", source=approved[c["id"]])
             names.add(c["name"])
@@ -246,7 +269,8 @@ def _format_template(template: tuple, cast: list[dict], brief: str) -> dict:
             "setup": premise, "premise": premise, "hook": hook,
             "beats": [beat.format(**mapping) for beat in beats],
             "punchline": punch.format(**mapping), "visual_gag": visual,
-            "duration": duration, "duration_seconds": duration,
+            "duration": duration, "duration_seconds": duration, "format": DEFAULT_FORMAT, "aspect_ratio": "9:16",
+            "guest_characters": [x["name"] for x in cast if is_guest(x)],
             "mechanism": key, "mode": "demo", "status": "draft",
             "created_at": _stamp(), "feedback": [],
             "disclaimer": "DEMO — шаблонный локальный пример, без ИИ, не канон."}
@@ -254,8 +278,10 @@ def _format_template(template: tuple, cast: list[dict], brief: str) -> dict:
     return idea
 
 def generate(state: dict, brief: str, characters: list[str] | None,
-             mode: str = "demo") -> list[dict]:
+             mode: str = "demo", format: str = DEFAULT_FORMAT) -> list[dict]:
     """Generate three draft sketches and append them to the session state."""
+    if format != DEFAULT_FORMAT:
+        raise ValueError("DEMO supports short_sketch only; use context and import for main_episode")
     if mode.lower() != "demo":
         raise ValueError("Only offline DEMO is enabled; model adapter not configured")
     brief = _validate_brief(brief)
@@ -274,11 +300,14 @@ def review(idea: dict) -> dict:
     hook = str(idea.get("hook", ""))
     punch = str(idea.get("punchline", ""))
     visual = str(idea.get("visual_gag", ""))
+    kind = idea.get("format", DEFAULT_FORMAT)
+    spec = format_spec(kind)
+    main = kind == "main_episode"
     scores = {
         "hook": 5 if hook else 1,
-        "structure": 5 if isinstance(beats,list) and 2 <= len(beats) <= 4 else 2,
-        "pacing": 5 if 15 <= duration <= 30 else 1,
-        "cast": 5 if isinstance(chars,list) and 2 <= len(chars) <= 3 else 2,
+        "structure": 5 if isinstance(beats,list) and 2 <= len(beats) <= (spec["max_beats"] if main else 4) else 2,
+        "pacing": 5 if spec["duration_min"] <= duration <= spec["duration_max"] else 1,
+        "cast": 5 if isinstance(chars,list) and 1 <= len(chars) <= (spec["max_cast"] if main else 3) else 2,
         "visual": 5 if visual else 1,
         "punchline_present": 5 if punch else 1,
     }
@@ -290,7 +319,9 @@ def review(idea: dict) -> dict:
     if not hook: notes.append("Добавь понятный визуальный хук в первые секунды.")
     if not punch: notes.append("Нужна финальная реплика или действие.")
     if not visual: notes.append("Добавь конкретный визуальный гэг.")
-    if not 15 <= duration <= 30: notes.append("Цель — самостоятельный скетч на 15–30 секунд.")
+    if not spec["duration_min"] <= duration <= spec["duration_max"]:
+        notes.append("Цель — основная серия 180–300 секунд, 16:9." if main else "Цель — самостоятельный скетч на 15–30 секунд.")
+    if main: notes.append("Проверь развитие конфликта и финальную развязку. Петля не обязательна.")
     overall = round(sum(scores.values()) / len(scores), 2)
     return {"scores": scores, "overall": overall, "notes": notes,
             "method": "DEMO: эвристическая проверка структуры, не AI-комедийный критик",
@@ -313,10 +344,11 @@ def save_feedback(state: dict, idea_id: str, rating: str, note: str = "") -> dic
     # Story approval does not grant character canon.
     return entry
 
-def build_generation_prompt(state: dict, brief: str, characters: list[str] | None) -> dict:
+def build_generation_prompt(state: dict, brief: str, characters: list[str] | None, format: str = DEFAULT_FORMAT) -> dict:
     """Portable adapter input; no SDK, keys, HTTP or implicit provider calls."""
     brief = _validate_brief(brief)
-    cast = [c for c in state["characters"] if c["status"] == "canon" or
+    spec = format_spec(format)
+    cast = [c for c in state["characters"] if (c["status"] == "canon" and participation(c) == "regular") or
             c["name"] in (characters or []) or c["id"] in (characters or [])]
     if characters:
         for key in characters:
@@ -324,8 +356,10 @@ def build_generation_prompt(state: dict, brief: str, characters: list[str] | Non
                 raise ValueError("Неизвестный герой: " + key)
         cast = [c for c in cast if c["name"] in characters or c["id"] in characters]
     keys = ("id","title","characters","mechanism","setup","visual_gag","punchline","status")
-    return {
-        "brief": brief,
+    result = {
+        "brief": brief, "format": format, "aspect_ratio": spec["aspect_ratio"],
+        "canonical_rules": "universe/CANON.md",
+        "guest_policy": "Гости только по явному выбору автора; канон и готовность ассетов независимы.",
         "shorts_production_guidance": ["До написания реплик выбери понятный без звука первый кадр: герой, действие и визуальная аномалия или конфликт.","Сразу придумай неожиданный, но логичный финальный панчлайн; проверь, что завязка создаёт ожидание, а развязка его удовлетворяет или переосмысливает.","Спроектируй смысловую петлю: последний кадр и действие естественно возвращают к первому. Сопоставь композицию, позы, направление движения и непрерывность звука; не обрывай реплики и не ослабляй шутку ради петли.","Только после этого напиши короткие реплики и промежуточные события: каждый бит меняет ситуацию или усиливает ожидание. Удали лишнюю экспозицию и пояснение после панча.","Критик проверяет первый кадр без звука, обещание/развязку, провалы темпа и стык конца с началом. Сценарная оценка — гипотеза до реального теста; не выдумывай метрики."],
         "shorts_optional_ideas": ["Открытая петля любопытства: в первом кадре намекни на странность или вопрос, который хочется разрешить. Финал честно отвечает на него; не путай этот приём с техническим зацикливанием.","Скрытый гэг: заложи ненавязчивую визуальную деталь или реплику в начале, смысл которой становится понятен только после панчлайна. На повторном просмотре она даёт второй уровень юмора. Не превращай это в обязательную загадку.","Shorts Series: когда несколько сюжетов естественно связаны, предложи мини-арку, сезоны или эпизоды. Сохраняй самостоятельность каждого скетча и его панчлайн. Возможность последовательного просмотра — направление для проверки при доступности функции на канале, не требование к сценарию.","Актёрская реакция и визуальный монтаж: иногда молчаливый взгляд, микрожест, смена крупности или реакция другого героя смешнее ещё одной реплики. Выбирай момент реакции осмысленно и не перегружай кадр.","Комедийный ритм и контраст звука: попробуй короткую осмысленную паузу, внезапную тишину или резкий монтажный переход перед панчлайном, если это усиливает неожиданность. Сравни варианты темпа на черновике; не добавляй паузу автоматически."],
         "cast": copy.deepcopy(cast),
@@ -336,3 +370,16 @@ def build_generation_prompt(state: dict, brief: str, characters: list[str] | Non
             "idea_fields":["title","characters","mechanism","setup","hook","beats","visual_gag","punchline","duration"],
             "characters":"1–8 имён из cast", "beats":"1–12 строк с действием и репликами", "duration":"15–30 целых секунд"}
     }
+    result["response_schema"]["idea_fields"] += ["format", "aspect_ratio"]
+    result["response_schema"].update(format=format, aspect_ratio=spec["aspect_ratio"])
+    if format == "main_episode":
+        del result["shorts_production_guidance"], result["shorts_optional_ideas"]
+        result["episode_production_guidance"] = [
+            "Основная серия 3–5 минут, горизонтальный кадр 16:9. Создай полноценную завязку, развитие конфликта, поворот и развязку.",
+            "Разбей действие на сцены и последовательные биты с конкретными репликами и предварительными интервалами; учитывай фактическую читку.",
+            "Выбирай персонажей по их мотивам и функции в серии; не включай весь регулярный каст автоматически.",
+            "Финальная развязка важнее отдельного панчлайна; смысловая или техническая петля не обязательна.",
+            "Проверь причинность, темп, читаемость, режиссуру и непротиворечивость канону. Не выдумывай реакцию аудитории."
+        ]
+        result["response_schema"].update(characters="1–19 имён из выбранного cast", beats="1–80 строк сцен/битов с действием и репликами", duration="180–300 целых секунд")
+    return result

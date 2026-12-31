@@ -14,6 +14,12 @@ class TestCore(unittest.TestCase):
         self.assertEqual({x["id"] for x in self.state["characters"] if x["status"] == "draft"},
                          set())
 
+    def test_main_is_not_demo(self):
+        with self.assertRaises(ValueError):
+            generate(self.state,"Main",[],format="main_episode")
+        self.assertEqual(len(build_generation_prompt(self.state,"Main",[],"main_episode")["cast"]),11)
+        self.assertEqual(sum(x["participation"]=="guest" for x in self.state["characters"]),8)
+
     def test_generate_demo_three(self):
         ideas = generate(self.state, "Кофе на кухне", ["Вера", "Чатик", "Паша"])
         self.assertEqual(len(ideas), 3)

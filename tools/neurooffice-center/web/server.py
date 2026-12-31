@@ -63,6 +63,10 @@ def read_sketches():
     research_path = safe_file(REPO, f'{folder}/RESEARCH.md', REPO_ROOTS)
     return stories, read(research_path) if research_path else ''
 
+def episode_format(episode_id,canon):
+    known=canon.get('legacy_short_ids',[]) if isinstance(canon,dict) else []
+    return 'short_sketch' if isinstance(known,list) and episode_id in known else None
+
 def records():
     d=REPO/'tools/writers-room/data/scripts-13'
     categories={}
@@ -80,6 +84,9 @@ def records():
     for line in cat.splitlines():
         match=re.match(r'^\|\s*\[([0-9]{2})\s*·[^\]]+\]\([^)]+\)\s*\|\s*([^|]+)\|\s*([^|]+)\|',line)
         if match:timeline[match[1]]={'duration':match[2].strip(),'publication':match[3].strip()}
+    canon_path=safe_file(REPO,'universe/canon.json',('universe/canon.json',))
+    canon=jread(canon_path,{}) if canon_path else {}
+    if not isinstance(canon,dict):canon={}
     episodes=[]
     for p in sorted((REPO/'episodes').glob('[0-9][0-9]-*')):
         if not p.is_dir():continue
@@ -87,9 +94,9 @@ def records():
         files=[x for x in p.iterdir() if x.is_file()]
         pick=lambda suffix:next((rel(q,REPO) for q in files if q.suffix.lower() in suffix),None)
         cover=next((rel(q,REPO) for q in files if 'cover' in q.name.lower() and q.suffix.lower() in ('.jpg','.png','.webp')),None)
-        episodes.append({'id':p.name,'title':title,'number':p.name[:2],'cover':cover,'video':pick(('.mp4',)),'subtitles':pick(('.srt',)),'frames':next((rel(q,REPO) for q in files if q.name=='frames.jpg'),None),'text':md,'source':rel(p/'README.md',REPO),'status':'Мастер в каталоге' if pick(('.mp4',)) else 'Мастер не найден',**timeline.get(p.name[:2],{'publication':'Нет подтверждённого статуса','duration':None})})
+        episodes.append({'id':p.name,'title':title,'format':episode_format(p.name,canon),'number':p.name[:2],'cover':cover,'video':pick(('.mp4',)),'subtitles':pick(('.srt',)),'frames':next((rel(q,REPO) for q in files if q.name=='frames.jpg'),None),'text':md,'source':rel(p/'README.md',REPO),'status':'Мастер в каталоге' if pick(('.mp4',)) else 'Мастер не найден',**timeline.get(p.name[:2],{'publication':'Нет подтверждённого статуса','duration':None})})
     cast=jread(REPO/'cast/manifest.json',{}).get('characters',[])
-    cast=[{k:v for k,v in c.items() if k in ('id','name','role','group','status','summary','asset_state','page','portrait','voice')}|{'text':read(REPO/c['page']) if safe_file(REPO,c.get('page',''),REPO_ROOTS) else ''} for c in cast]
+    cast=[{k:v for k,v in c.items() if k in ('id','name','role','group','status','summary','asset_state','page','portrait','voice','participation')}|{'text':read(REPO/c['page']) if safe_file(REPO,c.get('page',''),REPO_ROOTS) else ''} for c in cast]
     artifacts=[]
     for cur in ('studio/projects','studio/out','studio/recipes'):
         for p in sorted((REPO/cur).glob('*')):
@@ -117,7 +124,9 @@ def records():
     revision='не определён'
     try:revision=subprocess.check_output(['git','-C',str(REPO),'rev-parse','--short','HEAD'],text=True,timeout=3,stderr=subprocess.DEVNULL).strip()
     except Exception:pass
-    return {'title':'Нейроофис Центр','source_revision':revision,'lottie_studio_port':STUDIO_PORT,'source':'Локальный checkout NeuroOffice · чтение','stories':stories,'research':research,'episodes':episodes,'cast':cast,'extensions':extensions,'artifacts':artifacts,'voices':voices,'audio':audio,'publication_log':cat,'bible':[{'title':title,'path':path,'text':read(REPO/path)} for title,path in [('Вселенная и канон','universe/README.md'),('Руководство каста','cast/README.md'),('Паспорт главных героев','studio/NEUROOFFICE.md')]],'branding':['branding/avatar.png','branding/banner.jpg','universe/office-cast.png']}
+    canon_md=safe_file(REPO,'universe/CANON.md',('universe/CANON.md',))
+    canon_bible=[{'title':'Канон вселенной и форматы','path':'universe/CANON.md','text':read(canon_md)}] if canon_md else []
+    return {'title':'Нейроофис Центр','source_revision':revision,'lottie_studio_port':STUDIO_PORT,'source':'Локальный checkout NeuroOffice · чтение','stories':stories,'research':research,'episodes':episodes,'cast':cast,'extensions':extensions,'artifacts':artifacts,'voices':voices,'audio':audio,'publication_log':cat,'canon':canon,'bible':canon_bible+[{'title':title,'path':path,'text':read(REPO/path)} for title,path in [('Вселенная и канон','universe/README.md'),('Руководство каста','cast/README.md'),('Паспорт главных героев','studio/NEUROOFFICE.md')]],'branding':['branding/avatar.png','branding/banner.jpg','universe/office-cast.png']}
 # HEAD/GET only. Local UI doesn't mutate repository.
 class Handler(BaseHTTPRequestHandler):
     def do_HEAD(self):self.serve(True)

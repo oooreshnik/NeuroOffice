@@ -8,7 +8,8 @@ PACK = "neurooffice.context-pack.v1"
 EPISODE_SCHEMA = "neurooffice.episode.v1"
 ENGINE = Path(__file__).resolve().parent
 DEFAULT_REPO = Path(os.environ.get("NEUROOFFICE_ROOT", str(ENGINE.parents[2])))
-BASELINE = ["AGENTS.md","memory/CURRENT.md","cast/README.md","cast/manifest.json"]
+CANON_REFS = ["universe/CANON.md", "universe/canon.json"]
+BASELINE = ["AGENTS.md","memory/CURRENT.md","cast/README.md","cast/manifest.json",*CANON_REFS]
 MODES = {
  "scripting": ("Сценарий","scripting.md",["tools/writers-room/README.md",".agents/skills/neurooffice-writers-room/SKILL.md"]),
  "scene": ("Постановка","scene.md",["studio/README.md","studio/NEUROOFFICE.md"]),
@@ -64,10 +65,36 @@ class Repo:
         dirty=get("status","--porcelain","--untracked-files=no")
         return {"commit":get("rev-parse","HEAD"),"branch":get("branch","--show-current"),"tracked_changes":None if dirty is None else bool(dirty),"worktree":"read-only snapshot of local checkout; not necessarily main"}
 
+def canon(repo):
+    """Current approved universe only; old checkouts may lack these files."""
+    if not repo.exists("universe/canon.json"):
+        return None
+    d=repo.data("universe/canon.json")
+    if d.get("status")!="approved_foundation":
+        return None
+    fields=("schema_version","decision_date","status","source","premise","permanent_cast_ids",
+            "reserved_guest_ids","guest_policy","formats","legacy_short_ids","development_draft","production_engine")
+    result={k:d[k] for k in fields if k in d}
+    result["references"]=[repo.ref(p) for p in CANON_REFS]
+    return result
+
+
+def story_format(i, rel):
+    """Do not classify old archives or finished footage by length alone."""
+    if rel.startswith("editorial/shorts-66/"):
+        return {"format":"short_sketch","format_source":"editorial/shorts-66/index.json",
+                "aspect_ratio":i.get("aspect_ratio")}
+    fmt=i.get("format")
+    return {"format":fmt if isinstance(fmt,str) else None,
+            "format_source":rel if isinstance(fmt,str) else None,
+            "aspect_ratio":i.get("aspect_ratio")}
+
+
 def links(text): return re.findall(r"\[([^\]]+)\]\(([^\s)]+)\)",text)
 def strip_anchor(path): return path.split("?",1)[0].split("#",1)[0]
 def episodes(repo):
     result=[]
+    legacy_shorts=set((canon(repo) or {}).get("legacy_short_ids",[]))
     journal=repo.text("editorial/REELS.md") if repo.exists("editorial/REELS.md") else ""
     for line in repo.text("episodes/README.md").splitlines():
         cells=[s.strip() for s in line.strip("|").split("|")]
@@ -94,7 +121,7 @@ def episodes(repo):
         notes=next((ln.strip("|").split("|")[-1].strip() for ln in journal.splitlines() if "(../"+prefix+"/)" in ln and len(ln.split("|"))==5),None)
         duration_search=re.search(r"(\d+)\s*с",cells[1])
         duration=int(duration_search.group(1)) if duration_search else None
-        row={"id":"episode:"+folder,"slug":folder,"title":label,"duration_seconds":duration,"publication_status":notes,"publication_source":"editorial/REELS.md" if notes else None,"source_directory":workdir,"project":project,"readme":repo.ref(prefix+"/README.md"),"materials":[repo.ref(x) for x in paths],"sources_state":"project" if project else ("directory" if workdir else "not transferred")}
+        row={"id":"episode:"+folder,"slug":folder,"title":label,"duration_seconds":duration,"format":"short_sketch" if folder in legacy_shorts else None,"format_source":"universe/canon.json" if folder in legacy_shorts else None,"publication_status":notes,"publication_source":"editorial/REELS.md" if notes else None,"source_directory":workdir,"project":project,"readme":repo.ref(prefix+"/README.md"),"materials":[repo.ref(x) for x in paths],"sources_state":"project" if project else ("directory" if workdir else "not transferred")}
         result.append(row)
     return result
 
@@ -124,13 +151,19 @@ def stories(repo):
         origin=d.get("origin",{}); ideas=d.get("ideas",[])
         if not origin.get("id") or not isinstance(origin.get("version"),int) or len(ideas)!=1:raise ValueError("Invalid story envelope: "+rel)
         i=ideas[0]; sid=origin["id"]; v=origin["version"]
-        out.append({"id":f"story:{sid}:v{v}","origin_id":sid,"version":v,"title":i.get("title"),"duration_seconds":i.get("duration"),"status":origin.get("status","unknown"),"characters":i.get("characters",[]),"source":rel,"markdown":repo.ref(markdown),"feedback_count":len(d.get("feedback",[])),"needs_completion":d.get("needs_completion",[])})
+        out.append({"id":f"story:{sid}:v{v}","origin_id":sid,"version":v,"title":i.get("title"),"duration_seconds":i.get("duration"),"status":origin.get("status","unknown"),"characters":i.get("characters",[]),"source":rel,"markdown":repo.ref(markdown),"feedback_count":len(d.get("feedback",[])),"needs_completion":d.get("needs_completion",[]),**story_format(i,rel)})
     return out
 
 def characters(repo):
     out=[]
+    approved=canon(repo) or {}
     for c in repo.data("cast/manifest.json")["characters"]:
-        out.append({"id":"character:"+c["id"],"character_id":c["id"],"name":c["name"],"role":c.get("role"),"group":c.get("group"),"status":c.get("status","unknown"),"asset_state":c.get("asset_state","unknown"),"summary":c.get("summary"),"passport":repo.ref(c["page"]),"portrait":repo.ref(c["portrait"]),"source_files":[repo.ref(s.split("#",1)[0]) for s in dict.fromkeys(c.get("source_files",[])) if not s.startswith("http")],"voice":c.get("voice")})
+        participation=c.get("participation")
+        if participation is None:
+            # Older manifest against the approved canon: these IDs are explicit, not guessed.
+            if c["id"] in approved.get("permanent_cast_ids",[]):participation="regular"
+            elif c["id"] in approved.get("reserved_guest_ids",[]):participation="guest"
+        out.append({"id":"character:"+c["id"],"character_id":c["id"],"name":c["name"],"role":c.get("role"),"group":c.get("group"),"participation":participation,"status":c.get("status","unknown"),"asset_state":c.get("asset_state","unknown"),"summary":c.get("summary"),"passport":repo.ref(c["page"]),"portrait":repo.ref(c["portrait"]),"source_files":[repo.ref(s.split("#",1)[0]) for s in dict.fromkeys(c.get("source_files",[])) if not s.startswith("http")],"voice":c.get("voice")})
     return out
 
 def read_motion(root:Path, character_id:str):
@@ -149,11 +182,12 @@ def read_motion(root:Path, character_id:str):
     return found
 
 def catalog(repo):
-    return {"schema":SCHEMA,"source_revision":repo.revision(),"source_root":".","episodes":episodes(repo),"stories":stories(repo),"characters":characters(repo),"stages":[{"id":"stage:"+k,"key":k,"label":v[0],"instructions":"instructions/"+v[1],"sources":[repo.ref(p) for p in v[2]]} for k,v in MODES.items()],"limitations":["Local checkout only; no publish/approval inference or provider calls.","Stories are proposed unless their source origin explicitly states otherwise.","Motion/voice readiness comes from cast manifest, not inferred from portraits.","02 has standalone source directory; 05 has no transferred editable sources.","Publication states are verbatim dated journal, not live platform checks."]}
+    return {"schema":SCHEMA,"source_revision":repo.revision(),"source_root":".","canon":canon(repo),"episodes":episodes(repo),"stories":stories(repo),"characters":characters(repo),"stages":[{"id":"stage:"+k,"key":k,"label":v[0],"instructions":"instructions/"+v[1],"sources":[repo.ref(p) for p in v[2]]} for k,v in MODES.items()],"limitations":["Local checkout only; no publish/approval inference or provider calls.","Stories are proposed unless their source origin explicitly states otherwise.","Motion/voice readiness comes from cast manifest, not inferred from portraits.","02 has standalone source directory; 05 has no transferred editable sources.","Publication states are verbatim dated journal, not live platform checks."]}
 
 def selected(repo, episode, story, stage, char_ids, shot):
     if not (episode or story or char_ids):raise ValueError("Choose --episode, --story, or --character")
     # A numeric scene code reads only the archive file or the matching thematic block.
+    current_canon=canon(repo)
     ep=next((e for e in episodes(repo) if episode in {e["slug"],e["id"]}),None) if episode else None
     if episode and not ep:raise ValueError("Unknown episode; use catalog")
     chars=characters(repo)
@@ -176,11 +210,13 @@ def selected(repo, episode, story, stage, char_ids, shot):
             else:
                 raise ValueError("Unknown story")
         o=d["origin"];i=d["ideas"][0]
-        story_row={"id":f"story:{o['id']}:v{o['version']}","status":o.get("status"),"source":rel,"title":i.get("title"),"duration":i.get("duration"),"hook":i.get("hook"),"beats":i.get("beats"),"punchline":i.get("punchline")}
+        story_row={"id":f"story:{o['id']}:v{o['version']}","status":o.get("status"),"source":rel,"title":i.get("title"),"duration":i.get("duration"),"hook":i.get("hook"),"beats":i.get("beats"),"punchline":i.get("punchline"),**story_format(i,rel)}
     project=None;cuts=[];clip_refs=[];refs=[]
     def ref(p):
         if p and p not in [r["path"] for r in refs]:refs.append(repo.ref(p))
     for p in ["AGENTS.md","memory/CURRENT.md","cast/manifest.json",*MODES[stage][2]]:ref(p)
+    for p in CANON_REFS:
+        if repo.exists(p):ref(p)
     if ep:
         ref(ep["readme"]["path"])
         for p in ep["materials"]:ref(p["path"])
@@ -202,7 +238,9 @@ def selected(repo, episode, story, stage, char_ids, shot):
     if shot:
         cuts=[c for c in cuts if c["id"]==shot]
         if not cuts:raise ValueError("Unknown shot or no editable project")
-    if story_row:ref(story_row["source"])
+    if story_row:
+        ref(story_row["source"])
+        if story_row["format_source"]:ref(story_row["format_source"])
     for c in wanted:
         ref(c["passport"]["path"]);ref(c["portrait"]["path"])
         for f in c["source_files"]:
@@ -221,18 +259,29 @@ def selected(repo, episode, story, stage, char_ids, shot):
         if not any(c["status"]=="ready" for c in clipset["clips"]):problems.append(clipset["character_id"]+": no ready draft motion clips; proposed ≠ ready.")
     # Versioned episode manifest: hashes only for source texts already read; raw media unchanged.
     revision=repo.revision()
-    manifest={"schema":EPISODE_SCHEMA,"episode_id":ep["id"] if ep else None,"version":"snapshot:"+revision["commit"][:12] if revision["commit"] else "unversioned","approved_story_id":story_row["id"] if story_row and story_row["status"]=="approved" else None,"story":story_row,"stage":stage,"cast_ids":[c["character_id"] for c in wanted],"duration_frames":project.get("sourceFrames") if project else None,"fps":project.get("fps") if project else None,"resolution":None,"project":project,"shots":cuts,"motion_registry":clip_refs,"sources":refs,"source_revision":revision,"limitations":["Cast selection is explicit, not full episode roster.","No guessed resolution or story approval.","Draft clips need integration/author QA."]}
+    manifest={"schema":EPISODE_SCHEMA,"episode_id":ep["id"] if ep else None,"version":"snapshot:"+revision["commit"][:12] if revision["commit"] else "unversioned","approved_story_id":story_row["id"] if story_row and story_row["status"]=="approved" else None,"canon":current_canon,"format":story_row["format"] if story_row else (ep["format"] if ep else None),"story":story_row,"stage":stage,"cast_ids":[c["character_id"] for c in wanted],"cast_participation":{c["character_id"]:c["participation"] for c in wanted},"duration_frames":project.get("sourceFrames") if project else None,"fps":project.get("fps") if project else None,"resolution":None,"project":project,"shots":cuts,"motion_registry":clip_refs,"sources":refs,"source_revision":revision,"limitations":["Cast selection is explicit, not full episode roster.","No guessed resolution or story approval.","Draft clips need integration/author QA.","Historical format only if explicitly classified by approved canon or source; no approval inference.","Guest selection is not author approval for a new production."]}
     return manifest,wanted,problems
 
 def render_context(manifest, chars, problems):
     stage=manifest["stage"]
     lines=["# NeuroOffice stage context v1",f"Этап: {MODE_NAMES[stage]}","Материалы: локальный снимок; сверить canonical AGENTS.md и свежую память перед правками. Не менять текущую ветку, мастера, канон, не публиковать, не вызывать платные сервисы.","", (ENGINE/"instructions"/MODES[stage][1]).read_text("utf-8").strip(),""]
+    current=manifest.get("canon")
+    if current:
+        lines.append("## Current approved universe (not story approval)")
+        lines.append("Canon: universe/CANON.md; machine-readable rules: universe/canon.json")
+        lines.append("Premise: "+str(current.get("premise","")))
+        lines.append("Formats: "+json.dumps(current.get("formats",{}),ensure_ascii=False,separators=(",",":")))
+        lines.append("Permanent cast IDs: "+", ".join(current.get("permanent_cast_ids",[])))
+        lines.append("Reserved guests, episodic only and requiring explicit approval: "+", ".join(current.get("reserved_guest_ids",[])))
+        lines.append("Guest policy: "+str(current.get("guest_policy",""))+". Selection is not approval; preserve archived story statuses.")
+        lines.append("Selected format: "+str(manifest.get("format") or "unknown / not recorded; do not infer"))
+        lines.append("")
     if manifest["episode_id"]:lines.append("Выпуск: "+manifest["episode_id"])
     if manifest["story"]:lines.append("Сценарий (исходный статус): "+json.dumps(manifest["story"],ensure_ascii=False,separators=(",",":")))
     if manifest["project"]:lines.append("Проект: "+json.dumps(manifest["project"],ensure_ascii=False,separators=(",",":")))
     if manifest["shots"]:lines.append("Выбранные планы: "+json.dumps(manifest["shots"],ensure_ascii=False,separators=(",",":")))
     for c in chars:
-        lines.append("Персонаж: "+json.dumps({k:c[k] for k in ["character_id","name","role","status","asset_state","summary","voice"] if k!="voice" or stage=="audio"},ensure_ascii=False,separators=(",",":")))
+        lines.append("Персонаж: "+json.dumps({k:c.get(k) for k in ["character_id","name","role","participation","status","asset_state","summary","voice"] if k!="voice" or stage=="audio"},ensure_ascii=False,separators=(",",":")))
     for clips in manifest["motion_registry"]:
         ready=[c["id"] for c in clips["clips"] if c["status"]=="ready"]
         lines.append(f"Библиотека {clips['character_id']} (черновой исходник {clips['source']}): ready: "+(", ".join(ready) or "нет; только proposed"))
@@ -246,7 +295,7 @@ def metrics(repo, context):
     available=[p for p in BASELINE if repo.exists(p)]
     baseline=b"\n".join(repo.bytes(p) for p in available)
     base=counts(baseline); out=counts(context.encode("utf-8"))
-    return {"baseline":base,"baseline_files":available,"emitted_context":out,"byte_reduction_percent":round((1-out["bytes"]/base["bytes"])*100,2) if base["bytes"] else None,"word_reduction_percent":round((1-out["words_whitespace"]/base["words_whitespace"])*100,2) if base["words_whitespace"] else None,"provider_tokens":None,"provider_savings":None,"note":"Comparison of exact text bytes and whitespace words only; baseline is four broad context files, not actual provider prompt, and referenced follow-up reads are excluded from emitted context."}
+    return {"baseline":base,"baseline_files":available,"emitted_context":out,"byte_reduction_percent":round((1-out["bytes"]/base["bytes"])*100,2) if base["bytes"] else None,"word_reduction_percent":round((1-out["words_whitespace"]/base["words_whitespace"])*100,2) if base["words_whitespace"] else None,"provider_tokens":None,"provider_savings":None,"note":"Comparison of exact text bytes and whitespace words only; baseline is broad context and available current canon files, not actual provider prompt, and referenced follow-up reads are excluded from emitted context."}
 
 def output_path(path):
     path=Path(path).resolve()
