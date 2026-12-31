@@ -24,6 +24,15 @@
 
 Актуальные подтверждённые статусы и прямые ссылки: [журнал выпусков](editorial/REELS.md).
 
+## Новые короткие выпуски · 07 и 08
+
+[Каталог самостоятельных зарисовок](shorts/README.md#зарисовки-07-и-08): оригинальные мастера, обложки, описания и проверяемые исходные ревизии. Эти номера не относятся к основному горизонтальному сериалу.
+
+| Выпуск | Обложка | Материалы |
+| --- | --- | --- |
+| [07 · А скидка за каждую кружку?](shorts/SH0007-coffee-discount/) | [<img src="shorts/SH0007-coffee-discount/cover.png" width="100" alt="Обложка выпуска 07">](shorts/SH0007-coffee-discount/) | [MP4 · 22 с](shorts/SH0007-coffee-discount/final.mp4?raw=true) · [Описание](shorts/SH0007-coffee-discount/YOUTUBE.md) |
+| [08 · Холодные звонки?](shorts/SH0008-cold-calls/) | [<img src="shorts/SH0008-cold-calls/cover.png" width="100" alt="Обложка выпуска 08">](shorts/SH0008-cold-calls/) | [MP4 · 24 с](shorts/SH0008-cold-calls/final.mp4?raw=true) · [Описание](shorts/SH0008-cold-calls/YOUTUBE.md) |
+
 ## Карта проекта
 
 | Раздел | Содержание |
