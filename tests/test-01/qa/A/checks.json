@@ -1,0 +1,126 @@
+{
+  "id": "A",
+  "file": "A-control/final.mp4",
+  "sha256": "28903f50b2acd98fce3b9db7795c20c4ad98c6a1aa899afdde3e2d94ba60218e",
+  "frames": 525,
+  "seconds": 17.5,
+  "image": "1080 × 1920 · H.264 · 30 fps",
+  "audio": "AAC · 44.1 kHz · stereo",
+  "lufs": -17.0,
+  "truePeak": -1.3,
+  "sourceCorrelation": 0.99915,
+  "editFrames": [
+    174,
+    274
+  ],
+  "seam": {
+    "rgbMAE": 5.442,
+    "lastSteps": [
+      6.674,
+      6.947,
+      5.912
+    ],
+    "firstSteps": [
+      5.284,
+      5.92,
+      6.805
+    ],
+    "audioStep": 0.00865103118121624,
+    "last50ms": -26.02,
+    "first50ms": -24.97
+  },
+  "lips": [
+    {
+      "role": "vera",
+      "line": 1,
+      "range": [
+        10,
+        102
+      ],
+      "active": [
+        10,
+        98
+      ],
+      "peak": 15
+    },
+    {
+      "role": "chatik",
+      "line": 2,
+      "range": [
+        114,
+        179
+      ],
+      "active": [
+        115,
+        175
+      ],
+      "peak": 118
+    },
+    {
+      "role": "vera",
+      "line": 3,
+      "range": [
+        201,
+        286
+      ],
+      "active": [
+        201,
+        282
+      ],
+      "peak": 208
+    },
+    {
+      "role": "chatik",
+      "line": 4,
+      "range": [
+        296,
+        313
+      ],
+      "active": [
+        296,
+        308
+      ],
+      "peak": 299
+    },
+    {
+      "role": "vera",
+      "line": 5,
+      "range": [
+        322,
+        367
+      ],
+      "active": [
+        323,
+        363
+      ],
+      "peak": 324
+    },
+    {
+      "role": "chatik",
+      "line": 6,
+      "range": [
+        377,
+        440
+      ],
+      "active": [
+        378,
+        436
+      ],
+      "peak": 379
+    },
+    {
+      "role": "vera",
+      "line": 7,
+      "range": [
+        456,
+        495
+      ],
+      "active": [
+        457,
+        491
+      ],
+      "peak": 459
+    }
+  ],
+  "mouthCurveVerified": true
+}

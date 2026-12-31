@@ -1,0 +1,162 @@
+{
+  "samples": [
+    {
+      "id": "office-vera",
+      "name": "Вера · Нейроофис",
+      "description": "Руководитель. Жест, кивок, удивление и речь из записи.",
+      "file": "/library/office-vera.json",
+      "preview": "/library/office-vera-preview.png"
+    },
+    {
+      "id": "office-chatik",
+      "name": "Чатик · Нейроофис",
+      "description": "Мятный ассистент. Взмах, кивок, удивление и речь из записи.",
+      "file": "/library/office-chatik.json",
+      "preview": "/library/office-chatik-preview.png"
+    },
+    {
+      "id": "thinking",
+      "name": "Чатик думает",
+      "description": "Наклон головы, взгляд вверх, рука у подбородка и живые точки мысли.",
+      "file": "/library/thinking.json",
+      "kind": "thinking",
+      "preview": "/library/thinking-preview.png"
+    },
+    {
+      "id": "ready",
+      "name": "Чатик готов",
+      "description": "Приветственный взмах, моргание и мягкое дыхание.",
+      "file": "/library/ready.json",
+      "kind": "ready",
+      "preview": "/library/ready-preview.png"
+    },
+    {
+      "id": "success",
+      "name": "Задача выполнена",
+      "description": "Подготовительный присед, радостный прыжок, знак готовности и конфетти.",
+      "file": "/library/success.json",
+      "kind": "success",
+      "preview": "/library/success-preview.png"
+    },
+    {
+      "id": "loading",
+      "name": "Чатик в работе",
+      "description": "Мягкая орбита со световыми точками, взгляд следует за движением.",
+      "file": "/library/loading.json",
+      "kind": "loading",
+      "preview": "/library/loading-preview.png"
+    },
+    {
+      "id": "superhero",
+      "name": "Чатик-супергерой",
+      "description": "Короткий полёт с красным плащом, акцентами скорости и звёздами.",
+      "file": "/library/superhero.json",
+      "kind": "superhero",
+      "preview": "/library/superhero-preview.png"
+    },
+    {
+      "id": "speaking",
+      "name": "Чатик говорит",
+      "description": "Ритмическая речь с артикуляцией, руками и векторной звуковой волной.",
+      "file": "/library/speaking.json",
+      "kind": "speaking",
+      "preview": "/library/speaking-preview.png"
+    },
+    {
+      "id": "vera-v1-gesture-nod",
+      "character": "vera",
+      "version": 1,
+      "kind": "gesture",
+      "action": "nod",
+      "name": "Вера · Кивок",
+      "description": "Два кивка с возвратом в исходную позу",
+      "points": [
+        [
+          0,
+          "Покой"
+        ],
+        [
+          46,
+          "Первый кивок"
+        ],
+        [
+          104,
+          "Второй кивок"
+        ],
+        [
+          179,
+          "Возврат"
+        ]
+      ],
+      "compatibility": "Vera v1, 724×724, SVG Lottie light, без звука, без TGS",
+      "file": "/library/vera-v1-gesture-nod.json",
+      "preview": "/library/vera-v1-gesture-nod-preview.png",
+      "fps": 60,
+      "frames": 180,
+      "duration": 3
+    },
+    {
+      "id": "office-pasha",
+      "name": "Паша · Нейроофис",
+      "description": "Курьер. Поднять пиццу, Деловой кивок, Удивление.",
+      "file": "/library/office-pasha.json",
+      "preview": "/library/office-pasha-preview.png"
+    },
+    {
+      "id": "office-liza",
+      "name": "Лиза · Нейроофис",
+      "description": "HR / культура команды. Воодушевить, Двойной кивок, Радостное удивление.",
+      "file": "/library/office-liza.json",
+      "preview": "/library/office-liza-preview.png"
+    },
+    {
+      "id": "office-grisha",
+      "name": "Гриша · Нейроофис",
+      "description": "Системный администратор. Показать кабель, Сдержанный кивок, Недоумение.",
+      "file": "/library/office-grisha.json",
+      "preview": "/library/office-grisha-preview.png"
+    },
+    {
+      "id": "office-misha",
+      "name": "Миша · Нейроофис",
+      "description": "Стажёр. Поднять стикеры, Торопливый кивок, Растерянность.",
+      "file": "/library/office-misha.json",
+      "preview": "/library/office-misha-preview.png"
+    },
+    {
+      "id": "office-albina",
+      "name": "Альбина · Нейроофис",
+      "description": "Бухгалтер. Предъявить чек, Точный кивок, Строгое удивление.",
+      "file": "/library/office-albina.json",
+      "preview": "/library/office-albina-preview.png"
+    },
+    {
+      "id": "office-artem",
+      "name": "Артём · Нейроофис",
+      "description": "Дизайнер. Жест стилусом, Задумчивый кивок, Приподнять бровь.",
+      "file": "/library/office-artem.json",
+      "preview": "/library/office-artem-preview.png"
+    },
+    {
+      "id": "office-kira",
+      "name": "Кира · Нейроофис",
+      "description": "Менеджер по продажам. Презентационный жест, Уверенный кивок, Внезапное удивление.",
+      "file": "/library/office-kira.json",
+      "preview": "/library/office-kira-preview.png"
+    },
+    {
+      "id": "office-semyon",
+      "name": "Семён · Нейроофис",
+      "description": "QA / тестировщик. Предъявить жука, Утвердительный кивок, Удивление находке.",
+      "file": "/library/office-semyon.json",
+      "preview": "/library/office-semyon-preview.png"
+    },
+    {
+      "id": "office-nina",
+      "name": "Нина · Нейроофис",
+      "description": "Офис-менеджер. Звякнуть ключами, Спокойный кивок, Сухое удивление.",
+      "file": "/library/office-nina.json",
+      "preview": "/library/office-nina-preview.png"
+    }
+  ]
+}

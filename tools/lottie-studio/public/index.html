@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Локальная мастерская Lottie-анимаций: сцена, слои, таймлайн, просмотр и экспорт.">
+  <title>Lottie Studio: мастерская анимаций</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/cinema.css">
+  <script defer src="/vendor/lottie_light.min.js"></script>
+  <script type="module" src="/app.mjs"></script>
+</head>
+<body>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-mark" viewBox="0 0 32 32"><path d="M7 6.5 16 2l9 4.5v9L16 20 7 15.5zM7 15.5v9l9 4.5 9-4.5v-9M16 20v9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="m12 11 4-2 4 2-4 2z" fill="currentColor"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4m-5 5 5-5 5 5M4 16v4h16v-4"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+    <symbol id="i-undo" viewBox="0 0 24 24"><path d="m9 6-5 5 5 5M4 11h10a5 5 0 0 1 5 5v2"/></symbol>
+    <symbol id="i-redo" viewBox="0 0 24 24"><path d="m15 6 5 5-5 5m5-5H10a5 5 0 0 0-5 5v2"/></symbol>
+    <symbol id="i-save" viewBox="0 0 24 24"><path d="M4 4h13l3 3v13H4zM8 4v7h8V4M8 20v-6h8v6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v12m-5-5 5 5 5-5M4 17v3h16v-3"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 24 24"><path d="M4 5h6l2 3h8v12H4z"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5zm-9 9 9 5 9-5M3 16l9 5 9-5"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><path d="M5 5v14M12 5v14M19 5v14M2 9h6m1 6h6m1-5h6"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 4l-4 16"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="1"/><path d="M12 4v16M4 12h16"/></symbol>
+    <symbol id="i-fit" viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4M9 9h6v6H9z"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m8 5 11 7-11 7z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-start" viewBox="0 0 24 24"><path d="M5 5v14m14-14-10 7 10 7z"/></symbol>
+    <symbol id="i-prev" viewBox="0 0 24 24"><path d="M5 6v12m13-12-9 6 9 6z"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="M19 6v12M6 6l9 6-9 6z"/></symbol>
+    <symbol id="i-end" viewBox="0 0 24 24"><path d="M19 5v14M5 5l10 7-10 7z"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 6h16M9 6V3h6v3m3 0-1 14H7L6 6m4 4v6m4-6v6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-film" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4m-4 6h4m10-6h4m-4 6h4"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  </svg>
+
+  <div class="studio-shell">
+    <header class="topbar">
+      <div class="brand" aria-label="Lottie Studio">
+        <span class="brand-mark"><svg><use href="#i-mark"/></svg></span>
+        <div class="brand-word"><strong>Lottie<span> Studio</span></strong><small>Мастерская анимаций</small></div>
+      </div>
+      <div class="project-name">
+        <label for="projectTitle">Текущий проект</label>
+        <input id="projectTitle" type="text" maxlength="120" value="Без названия" aria-label="Название проекта" autocomplete="off" disabled>
+      </div>
+      <div class="top-actions" role="toolbar" aria-label="Действия с проектом">
+        <button id="newProject" type="button" class="toolbar-btn" title="Создать проект" disabled><svg><use href="#i-plus"/></svg><span>Новый</span></button>
+        <button id="openProject" type="button" class="toolbar-btn" title="Импортировать анимацию" disabled><svg><use href="#i-upload"/></svg><span>Импорт</span></button>
+        <input id="fileInput" type="file" accept=".json,.tgs,.lottie,application/json,application/gzip,application/zip" hidden>
+        <button id="duplicateProject" type="button" class="icon-btn" title="Копировать текущий проект" aria-label="Копировать проект" disabled><svg><use href="#i-copy"/></svg></button>
+        <span class="toolbar-divider" aria-hidden="true"></span>
+        <button id="undo" type="button" class="icon-btn" title="Отменить последнее изменение" aria-label="Отменить" disabled><svg><use href="#i-undo"/></svg></button>
+        <button id="redo" type="button" class="icon-btn" title="Повторить изменение" aria-label="Повторить" disabled><svg><use href="#i-redo"/></svg></button>
+        <button id="saveProject" type="button" class="toolbar-btn" title="Сохранить проект" disabled><svg><use href="#i-save"/></svg><span>Сохранить</span></button>
+        <div class="export-split">
+          <label class="sr-only" for="exportFormat">Формат экспорта</label>
+          <select id="exportFormat" aria-label="Формат экспорта" disabled><option value="json">JSON</option><option value="tgs">TGS</option><option value="lottie">.lottie</option></select>
+          <button id="exportProject" type="button" class="primary-btn" disabled><svg><use href="#i-download"/></svg><span>Экспорт</span></button>
+        </div>
+      </div>
+    </header>
+
+    <main class="workbench" aria-label="Редактор Lottie">
+      <aside class="left-panel panel" aria-label="Проекты, библиотека и сцена">
+        <button id="composeOpen" class="compose-entry" type="button"><img src="/library/superhero-preview.png" alt=""><span>Собрать Чатика<small>7 сцен · конструктор</small></span><b>↗</b></button>
+        <section class="pane-section">
+          <div class="pane-heading"><svg><use href="#i-folder"/></svg><h2>Проекты</h2></div>
+          <div id="projectList" class="project-list scroll-list" aria-live="polite"><p class="empty-note">Загружаем проекты…</p></div>
+        </section>
+        <section class="pane-section reference-section">
+          <div class="pane-heading"><svg><use href="#i-mark"/></svg><h2>Оригиналы / ориентиры</h2></div>
+          <div id="referenceList" class="reference-list scroll-list"><p class="empty-note">Загружаем исходные анимации…</p></div>
+          <p class="pane-footnote">Копии для сравнения. Совместимость с TGS проверяется отдельно.</p>
+        </section>
+        <section class="pane-section library-section">
+          <div class="pane-heading"><svg><use href="#i-film"/></svg><h2>Библиотека</h2></div>
+          <div id="libraryList" class="library-list scroll-list"><p class="empty-note">Загружаем локальные анимации…</p></div>
+          <p class="pane-footnote">Локальные материалы, без внешнего CDN.</p>
+        </section>
+        <section class="pane-section scene-section">
+          <div class="pane-heading"><svg><use href="#i-grid"/></svg><h2>Сцена</h2></div>
+          <div class="scene-grid">
+            <label class="field"><span>Ширина, px</span><input id="sceneWidth" type="number" min="1" max="4096" step="1" inputmode="numeric" placeholder="…" disabled></label>
+            <label class="field"><span>Высота, px</span><input id="sceneHeight" type="number" min="1" max="4096" step="1" inputmode="numeric" placeholder="…" disabled></label>
+            <label class="field"><span>Кадров/с</span><input id="sceneFps" type="number" min="1" max="120" step="1" inputmode="numeric" placeholder="…" disabled></label>
+            <label class="field"><span>Длительность, с</span><input id="sceneDuration" type="number" min="0.1" max="300" step="0.1" inputmode="decimal" placeholder="…" disabled></label>
+          </div>
+          <details id="jsonPanel" class="source-panel">
+            <summary><svg><use href="#i-code"/></svg>Исходный JSON</summary>
+            <label class="sr-only" for="jsonEditor">Исходный JSON анимации</label>
+            <textarea id="jsonEditor" rows="9" spellcheck="false" disabled placeholder="Откройте анимацию для просмотра исходника"></textarea>
+            <button id="jsonApply" type="button" class="secondary-btn" disabled>Применить JSON</button>
+          </details>
+        </section>
+      </aside>
+
+      <section class="stage-panel panel" aria-label="Холст анимации">
+        <header class="stage-toolbar">
+          <div class="stage-label"><svg><use href="#i-grid"/></svg><h1>Холст</h1></div>
+          <div class="stage-tools">
+            <label class="compact-label" for="canvasBackground">Фон</label>
+            <select id="canvasBackground" aria-label="Фон холста" disabled><option value="checker">Прозрачность</option><option value="dark">Тёмный</option><option value="light">Светлый</option><option value="transparent">Без фона</option></select>
+            <span class="toolbar-divider" aria-hidden="true"></span>
+            <button id="fitCanvas" type="button" class="icon-btn" title="Вписать сцену" aria-label="Вписать сцену" disabled><svg><use href="#i-fit"/></svg></button>
+            <label class="sr-only" for="zoom">Масштаб</label>
+            <select id="zoom" aria-label="Масштаб холста" disabled><option value="fit">Вписать</option><option value="0.5">50%</option><option value="1">100%</option><option value="1.5">150%</option><option value="2">200%</option></select>
+          </div>
+        </header>
+        <div id="canvasViewport" class="canvas-viewport" data-background="checker">
+          <div class="canvas-origin" aria-hidden="true"><span>0</span><span>x</span><span>y</span></div>
+          <div id="canvasHost" class="canvas-host" aria-label="Предпросмотр Lottie"></div>
+          <div id="canvasEmpty" class="canvas-empty"><span class="empty-glyph"><svg><use href="#i-mark"/></svg></span><strong>Откройте анимацию</strong><p>Выберите готовую в библиотеке или импортируйте свой файл.</p></div>
+        </div>
+        <footer class="stage-footer">
+          <span class="stage-readout"><svg><use href="#i-film"/></svg><span>Кадр</span><output id="frameDisplay" aria-live="off">…</output></span>
+          <span class="stage-readout"><span>Длительность</span><output id="durationDisplay">…</output></span>
+          <span class="stage-readout"><output id="fpsDisplay">…</output></span>
+          <span id="qualityState" class="quality-state" role="status">Не проверено</span>
+        </footer>
+      </section>
+
+      <aside class="right-panel panel" aria-label="Слои и свойства">
+        <section class="pane-section layer-section">
+          <div class="pane-heading"><svg><use href="#i-layers"/></svg><h2>Слои</h2></div>
+          <div class="layer-actions" role="toolbar" aria-label="Управление слоями">
+            <label class="sr-only" for="addLayerType">Тип нового слоя</label><select id="addLayerType" aria-label="Тип нового слоя" disabled><option value="rectangle">Прямоугольник</option><option value="ellipse">Эллипс</option><option value="vera">Вера</option><option value="chatik">Чатик</option><option value="albina">Альбина</option><option value="artem">Артём</option><option value="grisha">Гриша</option><option value="kira">Кира</option><option value="liza">Лиза</option><option value="misha">Миша</option><option value="nina">Нина</option><option value="semyon">Семён</option><option value="pasha">Паша</option></select>
+            <button id="addLayer" class="icon-btn" type="button" aria-label="Добавить слой" title="Добавить слой" disabled><svg><use href="#i-plus"/></svg></button>
+            <button id="duplicateLayer" class="icon-btn" type="button" aria-label="Копировать слой" title="Копировать слой" disabled><svg><use href="#i-copy"/></svg></button>
+            <button id="layerUp" class="icon-btn" type="button" aria-label="Переместить слой вверх" title="Переместить слой вверх" disabled><svg><use href="#i-up"/></svg></button>
+            <button id="layerDown" class="icon-btn" type="button" aria-label="Переместить слой вниз" title="Переместить слой вниз" disabled><svg><use href="#i-down"/></svg></button>
+            <button id="deleteLayer" class="icon-btn danger" type="button" aria-label="Удалить слой" title="Удалить слой" disabled><svg><use href="#i-trash"/></svg></button>
+          </div>
+          <div id="layerList" class="layer-list scroll-list"><p class="empty-note">Нет выбранной анимации.</p></div>
+        </section>
+        <section class="pane-section inspector-section">
+          <div class="pane-heading"><svg><use href="#i-settings"/></svg><h2>Свойства</h2></div>
+          <div id="inspector" class="inspector scroll-list"><div class="inspector-empty"><svg><use href="#i-layers"/></svg><strong>Выберите слой</strong><p>Свойства выбранного элемента появятся здесь.</p></div></div>
+        </section>
+      </aside>
+
+      <section class="timeline-panel panel" aria-label="Таймлайн">
+        <header class="timeline-toolbar">
+          <div class="pane-heading"><svg><use href="#i-film"/></svg><h2>Таймлайн</h2><button id="openCinema" type="button" title="Lottie Engine · звук и видео">Кино</button></div>
+          <div class="transport" role="toolbar" aria-label="Воспроизведение">
+            <button id="goStart" type="button" class="icon-btn" title="В начало" aria-label="В начало" disabled><svg><use href="#i-start"/></svg></button>
+            <button id="previousFrame" type="button" class="icon-btn" title="Предыдущий кадр" aria-label="Предыдущий кадр" disabled><svg><use href="#i-prev"/></svg></button>
+            <button id="playPause" type="button" class="play-btn" title="Воспроизвести / приостановить" aria-label="Воспроизвести" disabled><svg><use href="#i-play"/></svg></button>
+            <button id="nextFrame" type="button" class="icon-btn" title="Следующий кадр" aria-label="Следующий кадр" disabled><svg><use href="#i-next"/></svg></button>
+            <button id="goEnd" type="button" class="icon-btn" title="В конец" aria-label="В конец" disabled><svg><use href="#i-end"/></svg></button>
+          </div>
+          <div class="play-options">
+            <label class="loop-control"><input id="loop" type="checkbox" checked disabled><span>Повтор</span></label>
+            <label class="sr-only" for="speed">Скорость</label><select id="speed" aria-label="Скорость воспроизведения" disabled><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select>
+          </div>
+        </header>
+        <div class="timeline-content">
+          <div class="scrub-row"><label for="frameScrubber" class="sr-only">Позиция кадра</label><input id="frameScrubber" type="range" min="0" max="1" step="1" value="0" aria-label="Позиция кадра" disabled><div id="timelineRuler" class="timeline-ruler" aria-label="Шкала кадров"></div></div>
+          <div id="timelineTracks" class="timeline-tracks"><p class="empty-note">Здесь появятся дорожки и ключевые кадры.</p></div>
+        </div>
+      </section>
+    </main>
+    <footer class="statusbar">
+      <div class="status-copy"><span class="status-label">Состояние</span><output id="statusMessage" role="status" aria-live="polite">Подключаем мастерскую…</output></div>
+      <div class="status-actions"><span class="local-label">Локальная мастерская</span><button id="apiInfo" type="button" class="api-btn" aria-label="Информация об API" disabled><svg><use href="#i-code"/></svg>API</button></div>
+    </footer>
+  </div>
+  <dialog id="apiDialog" class="studio-dialog" aria-label="Информация об API">
+    <div class="dialog-heading"><h2>API мастерской</h2><button id="apiClose" type="button" class="secondary-btn">Закрыть</button></div><div id="apiContent"><p>Данные об API пока не загружены.</p></div>
+  </dialog>
+  <dialog id="referenceDialog" class="studio-dialog reference-dialog" aria-label="Оригинальный визуальный ориентир">
+    <div class="dialog-heading"><h2 id="referenceTitle">Оригинал</h2><button id="referenceClose" type="button" class="secondary-btn">Закрыть</button></div>
+    <p id="referenceDescription"></p><img id="referenceImage" src="/references/chatik-design-reference.png" loading="lazy" alt="Исходный визуальный ориентир">
+  </dialog>
+  <noscript><div class="noscript-note">Для просмотра и редактирования Lottie необходимо включить JavaScript. Файлы не изменяются.</div></noscript>
+<dialog id="composer" aria-labelledby="composerName">
+ <header><div><small>LOTTIE STUDIO &nbsp; / &nbsp; ЧАТИК</small><h2 id="composerName">Конструктор движений</h2></div><button id="composeClose" aria-label="Закрыть">✕</button></header>
+ <div class="compose-grid">
+  <section class="motion-stage">
+   <div id="motionPlayer"></div>
+   <div class="motion-transport"><button id="motionPlay">Пауза</button><input id="motionFrame" type="range" min="0" aria-label="Кадр анимации"><output id="motionCount"></output></div>
+  </section>
+  <div class="motion-tools">
+   <strong>Сцена</strong><div id="motions"></div><p id="motionHint"></p>
+   <label>Длительность <output id="motionTime"></output><input type="range" id="motionSeconds" value="4" min="2" max="8" step=".5"></label>
+   <label>Выразительность <output id="motionForce"></output><input type="range" id="motionEnergy" value="100" min="25" max="130" step="5"></label>
+   <div id="motionQuality"></div>
+  </div>
+ </div>
+ <footer><span id="composeStatus" role="status">Оригинал останется без изменений</span><button id="composeCopy">Скопировать команду</button><button id="composeUse">В редактор →</button></footer>
+</dialog>
+  <dialog id="cinema" aria-label="Lottie Engine">
+    <header><div><small>LOTTIE STUDIO &nbsp; / &nbsp; КИНО</small><h2 id="filmName">Lottie Engine</h2></div><button id="closeFilm" aria-label="Закрыть">✕</button></header>
+    <div class="film-grid">
+      <div id="filmScreen"></div>
+      <aside>
+        <h3>Монтаж</h3>
+        <div class="film-pair"><label>С кадра<input type="number" id="filmIn" min="0"></label><label>По кадр<input type="number" id="filmOut" min="0"></label></div>
+        <label>События сцены<select id="filmMarks"></select></label>
+        <div class="film-pair"><label>Кадров/с<select id="filmRate"><option value="0">Исходные</option><option>30</option><option>60</option></select></label><label>Размер<select id="filmSize"><option value="1">100%</option><option value="0.5">50%</option><option value="0.25">25%</option></select></label></div>
+        <div class="film-pair"><label>Фон видео<input type="color" id="filmBg" value="#172033"></label><label>Сдвиг звука, с<input type="number" id="filmOffset" min="-60" max="60" step="0.01" value="0"></label></div>
+        <input hidden type="file" id="filmFile" accept="audio/*,.wav,.mp3,.m4a">
+        <div class="film-row"><button id="filmAttach">＋ Звук</button><button id="filmClear" aria-label="Отключить звук">✕</button></div>
+        <small id="filmAudio">Дорожка доступна только в этом окне</small>
+        <output id="filmSpec"></output>
+        <button id="filmExport">Экспорт MP4</button>
+      </aside>
+    </div>
+    <div class="film-controls">
+      <div class="film-row"><button id="filmPlay">▶ Старт</button><output id="filmTime"></output><button id="filmReset">Вся сцена</button></div>
+      <div class="film-track"><canvas width="1400" height="90" id="filmWave"></canvas><input id="filmScrub" aria-label="Кадр" type="range" min="0" step="1"></div>
+      <output id="filmStatus" role="status"></output>
+    </div>
+  </dialog>
+</body>
+</html>

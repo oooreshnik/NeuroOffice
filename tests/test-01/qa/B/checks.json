@@ -1,0 +1,129 @@
+{
+  "id": "B",
+  "file": "B-sitcom/final.mp4",
+  "sha256": "b4c4b6f8e2c3087306086f3c7f10897c5919dcc12ffa78cb7d1996573714ae76",
+  "frames": 627,
+  "seconds": 20.9,
+  "image": "1080 × 1920 · H.264 · 30 fps",
+  "audio": "AAC · 44.1 kHz · stereo",
+  "lufs": -17.0,
+  "truePeak": -1.1,
+  "sourceCorrelation": 0.99923,
+  "editFrames": [
+    118,
+    207,
+    313,
+    436,
+    534
+  ],
+  "seam": {
+    "rgbMAE": 5.467,
+    "lastSteps": [
+      6.557,
+      6.885,
+      5.948
+    ],
+    "firstSteps": [
+      5.248,
+      5.835,
+      6.411
+    ],
+    "audioStep": 0.008919503539800644,
+    "last50ms": -25.75,
+    "first50ms": -24.46
+  },
+  "lips": [
+    {
+      "role": "vera",
+      "line": 1,
+      "range": [
+        13,
+        110
+      ],
+      "active": [
+        13,
+        106
+      ],
+      "peak": 15
+    },
+    {
+      "role": "chatik",
+      "line": 2,
+      "range": [
+        129,
+        190
+      ],
+      "active": [
+        130,
+        186
+      ],
+      "peak": 133
+    },
+    {
+      "role": "vera",
+      "line": 3,
+      "range": [
+        215,
+        299
+      ],
+      "active": [
+        215,
+        295
+      ],
+      "peak": 219
+    },
+    {
+      "role": "chatik",
+      "line": 4,
+      "range": [
+        318,
+        335
+      ],
+      "active": [
+        319,
+        331
+      ],
+      "peak": 321
+    },
+    {
+      "role": "vera",
+      "line": 5,
+      "range": [
+        351,
+        411
+      ],
+      "active": [
+        351,
+        407
+      ],
+      "peak": 353
+    },
+    {
+      "role": "chatik",
+      "line": 6,
+      "range": [
+        428,
+        508
+      ],
+      "active": [
+        429,
+        504
+      ],
+      "peak": 465
+    },
+    {
+      "role": "vera",
+      "line": 7,
+      "range": [
+        539,
+        595
+      ],
+      "active": [
+        539,
+        591
+      ],
+      "peak": 560
+    }
+  ],
+  "mouthCurveVerified": true
+}

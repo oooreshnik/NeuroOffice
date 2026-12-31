@@ -1,0 +1,37 @@
+export default async function({js,shot,size,wait,delay,errors}){
+ const result={}
+ const check=(v,why)=>{if(!v)throw Error(why)}
+ await wait('document.querySelectorAll(".panel").length===3 && vs.every(v=>v.readyState>=2)')
+ await delay(350)
+ await shot('qa/desktop')
+ result.desktop=await js('[innerWidth,document.documentElement.scrollWidth,vs.length,pool.length]')
+ const step=async q=>{await js(q);await delay(400)}
+ await step('document.querySelector("[data-jump=\\"5\\"]").click()')
+ await wait('vs.every(v=>!v.seeking)')
+ result.atCause=await js('vs.map((v,i)=>[v.currentTime,local(chosen[i],5)])')
+ check(result.atCause.every(([x,y])=>Math.abs(x-y)<.08),'seek')
+ await step('document.querySelector("#play").click()')
+ await wait('vs.every(v=>!v.paused)')
+ await step('document.querySelectorAll(".panel button")[1].click()')
+ result.audio=await js('vs.map(v=>!v.muted)')
+ check(result.audio.join()==='false,true,false','audio')
+ await step('document.querySelector("#play").click();document.querySelector("[data-count=\\"2\\"]").click()')
+ await step('document.querySelector("[data-index=\\"3\\"][data-slot=\\"0\\"]").click()')
+ result.pair=await js('chosen.map(p=>p.id)')
+ check(result.pair.join()==='D,B','pair')
+ await step('document.querySelector("#blind").click()')
+ check(await js('document.querySelector("#notes").hidden && !document.querySelector("#players").textContent.includes("Ситкомный")'),'blind')
+ await step('document.querySelector("#blind").click();chosen=pool.slice(0,3);position=0;active=0;render()')
+ await size(390,844)
+ await step('scrollTo({top:0,behavior:"instant"})')
+ await wait('vs.every(v=>v.readyState>=2)')
+ await delay(300)
+ result.phone=await js('[innerWidth,document.documentElement.scrollWidth,vs.length]')
+ console.log(result.phone)
+ await shot('qa/mobile')
+ check(result.phone[0]>=result.phone[1],'overflow')
+ result.errors=errors
+ const fs=await import('node:fs')
+ fs.writeFileSync('qa/site.json',JSON.stringify(result,null,2))
+ console.log(result)
+}

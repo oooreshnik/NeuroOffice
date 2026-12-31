@@ -1,0 +1,135 @@
+{
+  "id": "C",
+  "file": "C-impulse/final.mp4",
+  "sha256": "5c36d1bad897f5115ae8cdaa57deac191a8e309c862cf822bcc426f65b2e019f",
+  "frames": 481,
+  "seconds": 16.0333,
+  "image": "1080 × 1920 · H.264 · 30 fps",
+  "audio": "AAC · 44.1 kHz · stereo",
+  "lufs": -16.4,
+  "truePeak": -1.3,
+  "sourceCorrelation": 0.99911,
+  "editFrames": [
+    29,
+    99,
+    158,
+    173,
+    248,
+    270,
+    290,
+    341,
+    417,
+    457,
+    470
+  ],
+  "seam": {
+    "rgbMAE": 5.596,
+    "lastSteps": [
+      6.909,
+      7.331,
+      6.435
+    ],
+    "firstSteps": [
+      5.398,
+      6.187,
+      6.98
+    ],
+    "audioStep": 0.014904464595019817,
+    "last50ms": -26.03,
+    "first50ms": -25.29
+  },
+  "lips": [
+    {
+      "role": "vera",
+      "line": 1,
+      "range": [
+        7,
+        100
+      ],
+      "active": [
+        7,
+        97
+      ],
+      "peak": 12
+    },
+    {
+      "role": "chatik",
+      "line": 2,
+      "range": [
+        104,
+        166
+      ],
+      "active": [
+        105,
+        162
+      ],
+      "peak": 108
+    },
+    {
+      "role": "vera",
+      "line": 3,
+      "range": [
+        180,
+        266
+      ],
+      "active": [
+        180,
+        263
+      ],
+      "peak": 185
+    },
+    {
+      "role": "chatik",
+      "line": 4,
+      "range": [
+        271,
+        289
+      ],
+      "active": [
+        272,
+        285
+      ],
+      "peak": 274
+    },
+    {
+      "role": "vera",
+      "line": 5,
+      "range": [
+        293,
+        339
+      ],
+      "active": [
+        294,
+        335
+      ],
+      "peak": 296
+    },
+    {
+      "role": "chatik",
+      "line": 6,
+      "range": [
+        345,
+        408
+      ],
+      "active": [
+        346,
+        404
+      ],
+      "peak": 347
+    },
+    {
+      "role": "vera",
+      "line": 7,
+      "range": [
+        417,
+        456
+      ],
+      "active": [
+        418,
+        452
+      ],
+      "peak": 420
+    }
+  ],
+  "mouthCurveVerified": true
+}

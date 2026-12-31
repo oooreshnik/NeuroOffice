@@ -1,5 +1,7 @@
 ![Нейроофис](branding/banner.jpg)
 
+**[Начать с AGENTS.md](AGENTS.md)** · [Чистый клон → Lottie Studio → новый клип → PR](tools/lottie-studio/docs/HANDOFF.md)
+
 # Нейроофис · Студия
 
 Русскоязычный мультсериал о людях и ИИ-агентах. Единая точка входа для двух авторов и их агентов.
@@ -7,6 +9,8 @@
 **[Все серии](episodes/README.md) · [Каст · 19 персонажей](cast/README.md) · [Инструменты](tools/README.md) · [Память проекта](memory/CURRENT.md) · [Правила агентов](AGENTS.md)**
 
 ## Выпуски
+
+В разработке · [66 сценариев, 12 для первой читки](editorial/shorts-66/README.md) · [Нейроофис Центр](tools/neurooffice-center/web/README.md)
 
 | Серия | Обложка | Материалы |
 | :--- | :---: | :--- |
@@ -25,7 +29,7 @@
 | [episodes/](episodes/README.md) | Готовые мастера, обложки, описания и материалы выпусков |
 | [cast/](cast/README.md) | Единый каст: 19 паспортов, портреты, исходники, голоса, JSON для агента |
 | [universe/](universe/README.md) | Оригиналы портретов и анимационные шаблоны; совместимость со студией |
-| [studio/](studio/README.md) | Motion Studio 1.0, сцены и редактируемые исходники |
+| [studio/](studio/README.md) | Постановка Lottie, звук, исходники и резервный Motion Studio |
 | [tools/](tools/README.md) | Writers Room 0.2.0, Тембр 0.1.2 |
 | [editorial/](editorial/README.md) | Журнал выпусков, сценарный процесс и публикации |
 | [ideas/](ideas/README.md) | Черновики, кандидаты персонажей, исследования |
@@ -37,7 +41,11 @@
 ## Начать работу
 
 1. Прочитай [Каст](cast/README.md), [AGENTS.md](AGENTS.md), [память](memory/CURRENT.md) и [журнал](editorial/REELS.md).
-2. Для сценария используй [Writers Room](tools/writers-room/README.md), для озвучки — [Тембр](tools/tembr/README.md), для постановки — [Motion Studio](studio/README.md).
-3. Создай отдельную ветку от свежего main; после проверки передай результат через PR. [Установка и команды](HANDOFF.md).
+2. Для сценария используй [Writers Room](tools/writers-room/README.md), для озвучки — [Тембр](tools/tembr/README.md), для постановки и анимации — [Lottie Studio / Lottie Engine](tools/lottie-studio/docs/HANDOFF.md).
+3. Создай отдельную ветку от свежего main; после проверки передай результат через PR. [Установка и команды](tools/lottie-studio/docs/HANDOFF.md).
 
 Не работай с чужой незавершённой веткой без согласования. Не добавляй ключи и локальные базы.
+
+[Эксперимент · Виброрежим](episodes/exp-vibro/) · [Тест Lottie](TEST-REPORT.md) · 10 с, 60 fps, вне нумерации.
+
+[**Lottie Engine**](tools/lottie-studio/docs/ENGINE.md) · [Запуск Центра и Studio](Start-Lottie.cmd) · [Эталоны героев](tools/lottie-studio/public/library/office-cast.json). Lottie — основной движок новых серий. Motion Studio сохраняется для истории и явного резерва.

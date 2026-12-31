@@ -1,0 +1,165 @@
+{
+  "kind": "owner_selected_visual_references",
+  "not_test_outputs": true,
+  "audio_included": false,
+  "items": [
+    {
+      "id": "C02",
+      "title": "Ёлка на удалёнке",
+      "purpose": "Выразительная пластика и живой визуальный гэг, читаемый без звука.",
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "duration_s": 18.0,
+      "files": [
+        {
+          "path": "c02/C02.json",
+          "bytes": 438289,
+          "sha256": "9576c600667b92dd3e9e61b5ecf1c3168336236564ae1c1e4469ba315543c539"
+        },
+        {
+          "path": "c02/C02.lottie",
+          "bytes": 42534,
+          "sha256": "6368a7442b0543680d89d48feea60d7bd420c158cdfe1961301efdcbdbff3cd8"
+        },
+        {
+          "path": "c02/scene.mjs",
+          "bytes": 12355,
+          "sha256": "95f9eda69fea0fd6e8aec172ca6450b39e3ae07da573c0891165b3648f0e9951",
+          "git_blob_sha256": "222487de85bc05e2c7e73e7d8e398e9a564056efb0055cbba228191ff567e270",
+          "git_blob_bytes": 12354,
+          "normalization": "Git normalized CRLF to LF; code unchanged"
+        },
+        {
+          "path": "c02/cover.png",
+          "bytes": 483296,
+          "sha256": "c36c2d9e0fc363aa5d71af6aaaaeffad1d1cc64adf8d518bb7b63b35ce03a537"
+        },
+        {
+          "path": "c02/brief.json",
+          "bytes": 786,
+          "sha256": "bfc2b0e4a80cf10e514763b6cddf09802ae5260f2726ea512007730cca8858ce"
+        },
+        {
+          "path": "c02/mouth.json",
+          "bytes": 8298,
+          "sha256": "f0c0cd7d1a7b2cf1945ed1565bc666011163013c9364870266a07159c46d5b3a"
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "title": "Можно голосом?",
+      "purpose": "Диалог, реакции, предметные акценты и визуальная иерархия; отдельный монтажный эксперимент использовал эту сцену.",
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "duration_s": 16.0,
+      "files": [
+        {
+          "path": "c13/C13.json",
+          "bytes": 374725,
+          "sha256": "0ba8e489ab830f3e4742fe043aaa5061d799cde43bd77f63487011b1a9275bce"
+        },
+        {
+          "path": "c13/C13.lottie",
+          "bytes": 34400,
+          "sha256": "ee53274c4be0cf0a17cd9c1e7be1de669e13960c078c53346428caf4a7acb088"
+        },
+        {
+          "path": "c13/scene.mjs",
+          "bytes": 8102,
+          "sha256": "139c24a700dd9360d0a2fe2401fe0f9d1a77e7a17e51b0fa01dc2f46fcd57c6b",
+          "git_blob_sha256": "d93493e3afd77a428c75635377ae45472e45ac3335c6db644d349636ef81a52b",
+          "git_blob_bytes": 8101,
+          "normalization": "Git normalized CRLF to LF; code unchanged"
+        },
+        {
+          "path": "c13/cover.png",
+          "bytes": 396220,
+          "sha256": "35d981193cdaf9d889c8fbaa49b22acb640c84d8290c2f90c29f90af50180c41"
+        },
+        {
+          "path": "c13/brief.json",
+          "bytes": 701,
+          "sha256": "72e1558576d94ae831b06a52185c315af23de8bff21d99818774474f4b332151"
+        },
+        {
+          "path": "c13/mouth.json",
+          "bytes": 7386,
+          "sha256": "daf77aecc2da0a9a9c644d7061dd80c749673202825e12acaaca11a17c589170"
+        }
+      ]
+    },
+    {
+      "id": "C66",
+      "title": "Можешь не отвечать",
+      "purpose": "Тихая актёрская игра, выразительный Чатик; Нина спит на его галстуке. Удержание позы и контраст движения.",
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "duration_s": 18.0,
+      "files": [
+        {
+          "path": "c66/C66.json",
+          "bytes": 251882,
+          "sha256": "7494040fee0ca634b560176023433fc1601af7ca5642e84da0aa45c555acdc77"
+        },
+        {
+          "path": "c66/C66.lottie",
+          "bytes": 22264,
+          "sha256": "48636298ffb98fc0e870f5b4c02e145bfbd61c3a86874d85fe1c99097d3230b7"
+        },
+        {
+          "path": "c66/scene.mjs",
+          "bytes": 10351,
+          "sha256": "dc502094f4431d4748184fb8696ae31d32e6bb04d1802a2e211012ddcd5d70c9",
+          "git_blob_sha256": "0f0cdee92eacc442fe37a633eb5e9c7f69463f45aaff12ddd90e5686a15da99c",
+          "git_blob_bytes": 10350,
+          "normalization": "Git normalized CRLF to LF; code unchanged"
+        },
+        {
+          "path": "c66/cover.png",
+          "bytes": 341142,
+          "sha256": "d20aa0276a75e150df3d84f49d3c7323654a061e863e25163917f96d37b42dcd"
+        },
+        {
+          "path": "c66/brief.json",
+          "bytes": 735,
+          "sha256": "b91e356bbec1d597be5d2f4da3ae79ba9c5a835d8b13a4591575ca8bf4d607d9"
+        },
+        {
+          "path": "c66/mouth.json",
+          "bytes": 5506,
+          "sha256": "4aa2208a45cd2eb18b4ddb2714d5d2f79c9f77c7c6727f7f11e4114ab39cdd0e"
+        }
+      ]
+    }
+  ],
+  "shared_source_helpers": [
+    {
+      "path": "stage.mjs",
+      "bytes": 6587,
+      "sha256": "a3b81bed53b8c977993c17e12078be261048dc480a546bfc3c9817e0451b1e00",
+      "git_blob_sha256": "bf0deac9a8eae5fcc555a486323332e8f7bbd8b14666d1bd508c1bb494aede34",
+      "git_blob_bytes": 6586,
+      "normalization": "Git normalized CRLF to LF; code unchanged"
+    },
+    {
+      "path": "lottie/vector.mjs",
+      "bytes": 3618,
+      "sha256": "3f66acf27d2a10e11ae9f8cbb7f63e1962285351906feabf6e4765bd093985db"
+    },
+    {
+      "path": "lottie/adapter.mjs",
+      "bytes": 6469,
+      "sha256": "b5a3b830eda5689585547969a9f96dc390d03525fb4d2e5a4c76675b0228ddfb"
+    },
+    {
+      "path": "lottie/office.mjs",
+      "bytes": 6129,
+      "sha256": "faf8974d89d16205e57a4577301ef66ad5473b43f2f70b3a35de88a833c61770"
+    }
+  ],
+  "hash_note": "sha256 is the exact original local file; git_blob_sha256, when present, records Git LF-normalized committed bytes."
+}

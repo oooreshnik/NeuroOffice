@@ -1,0 +1,132 @@
+{
+  "id": "F",
+  "file": "F-offscreen/final.mp4",
+  "sha256": "53d915db5d3ea2c173738de46c40baedfcc5164f362f9bd11fcab7d32f49d027",
+  "frames": 472,
+  "seconds": 15.7333,
+  "image": "1080 × 1920 · H.264 · 30 fps",
+  "audio": "AAC · 44.1 kHz · stereo",
+  "lufs": -16.3,
+  "truePeak": -1.4,
+  "sourceCorrelation": 0.99913,
+  "editFrames": [
+    36,
+    123,
+    164,
+    204,
+    268,
+    301,
+    360,
+    424
+  ],
+  "seam": {
+    "rgbMAE": 5.38,
+    "lastSteps": [
+      6.669,
+      6.908,
+      5.928
+    ],
+    "firstSteps": [
+      5.403,
+      6.22,
+      7.025
+    ],
+    "audioStep": 0.010329512879252434,
+    "last50ms": -26.08,
+    "first50ms": -25.32
+  },
+  "lips": [
+    {
+      "role": "vera",
+      "line": 1,
+      "range": [
+        6,
+        99
+      ],
+      "active": [
+        6,
+        95
+      ],
+      "peak": 10
+    },
+    {
+      "role": "chatik",
+      "line": 2,
+      "range": [
+        102,
+        164
+      ],
+      "active": [
+        103,
+        160
+      ],
+      "peak": 106
+    },
+    {
+      "role": "vera",
+      "line": 3,
+      "range": [
+        178,
+        255
+      ],
+      "active": [
+        178,
+        251
+      ],
+      "peak": 186
+    },
+    {
+      "role": "chatik",
+      "line": 4,
+      "range": [
+        260,
+        277
+      ],
+      "active": [
+        261,
+        272
+      ],
+      "peak": 263
+    },
+    {
+      "role": "vera",
+      "line": 5,
+      "range": [
+        282,
+        328
+      ],
+      "active": [
+        282,
+        324
+      ],
+      "peak": 284
+    },
+    {
+      "role": "chatik",
+      "line": 6,
+      "range": [
+        332,
+        396
+      ],
+      "active": [
+        333,
+        392
+      ],
+      "peak": 334
+    },
+    {
+      "role": "vera",
+      "line": 7,
+      "range": [
+        405,
+        447
+      ],
+      "active": [
+        407,
+        443
+      ],
+      "peak": 410
+    }
+  ],
+  "mouthCurveVerified": true
+}

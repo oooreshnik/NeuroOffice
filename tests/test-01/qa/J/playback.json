@@ -1,0 +1,16 @@
+[
+  {
+    "muted": false,
+    "ended": true,
+    "time": 17.933333,
+    "decoded": 534,
+    "dropped": 9
+  },
+  {
+    "muted": true,
+    "ended": true,
+    "time": 17.933333,
+    "decoded": 538,
+    "dropped": 0
+  }
+]

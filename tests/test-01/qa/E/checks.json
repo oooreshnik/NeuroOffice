@@ -1,0 +1,134 @@
+{
+  "id": "E",
+  "file": "E-exhibit/final.mp4",
+  "sha256": "e1d916f1c9eaefaa8a175748be21141bf54e8f8f2e0036bf3fabf2ddefba6767",
+  "frames": 615,
+  "seconds": 20.5,
+  "image": "1080 × 1920 · H.264 · 30 fps",
+  "audio": "AAC · 44.1 kHz · stereo",
+  "lufs": -16.9,
+  "truePeak": -1.2,
+  "sourceCorrelation": 0.99924,
+  "editFrames": [
+    49,
+    109,
+    174,
+    209,
+    239,
+    310,
+    367,
+    427,
+    529,
+    595
+  ],
+  "seam": {
+    "rgbMAE": 6.89,
+    "lastSteps": [
+      8.148,
+      8.627,
+      7.917
+    ],
+    "firstSteps": [
+      6.686,
+      7.312,
+      7.979
+    ],
+    "audioStep": 0.016324879601597786,
+    "last50ms": -25.05,
+    "first50ms": -23.64
+  },
+  "lips": [
+    {
+      "role": "vera",
+      "line": 1,
+      "range": [
+        14,
+        109
+      ],
+      "active": [
+        14,
+        106
+      ],
+      "peak": 18
+    },
+    {
+      "role": "chatik",
+      "line": 2,
+      "range": [
+        119,
+        186
+      ],
+      "active": [
+        120,
+        182
+      ],
+      "peak": 123
+    },
+    {
+      "role": "vera",
+      "line": 3,
+      "range": [
+        222,
+        328
+      ],
+      "active": [
+        222,
+        324
+      ],
+      "peak": 226
+    },
+    {
+      "role": "chatik",
+      "line": 4,
+      "range": [
+        342,
+        358
+      ],
+      "active": [
+        342,
+        354
+      ],
+      "peak": 344
+    },
+    {
+      "role": "vera",
+      "line": 5,
+      "range": [
+        367,
+        412
+      ],
+      "active": [
+        367,
+        408
+      ],
+      "peak": 369
+    },
+    {
+      "role": "chatik",
+      "line": 6,
+      "range": [
+        427,
+        520
+      ],
+      "active": [
+        428,
+        515
+      ],
+      "peak": 429
+    },
+    {
+      "role": "vera",
+      "line": 7,
+      "range": [
+        540,
+        578
+      ],
+      "active": [
+        541,
+        574
+      ],
+      "peak": 542
+    }
+  ],
+  "mouthCurveVerified": true
+}
