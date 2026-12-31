@@ -49,14 +49,27 @@ async function lottiePage(){
      add(bar,edit,save)
      add(detail,cap,el('p','',c.note),actions,bar)
      add(card,scene,detail);grid.append(card)
-     function show(action){
-       const doc=structuredClone(c.base)
-       perform(doc.layers[0],c.id,{fps:doc.fr,first:doc.ip,last:doc.op,action})
+     let showVersion=0
+     const nativeCache=new Map()
+     async function show(action){
+       const version=++showVersion
+       let doc
+       try{
+         if(c.native){
+           if(!nativeCache.has(action))nativeCache.set(action,await get('library/office-'+c.id+'-'+action+'.json'))
+           doc=structuredClone(nativeCache.get(action))
+         }else{
+           doc=structuredClone(c.base)
+           perform(doc.layers[0],c.id,{fps:doc.fr,first:doc.ip,last:doc.op,action})
+         }
+       }catch(e){if(version===showVersion&&!ctrl.signal.aborted)canvas.textContent=e.message;return}
+       if(version!==showVersion||ctrl.signal.aborted||!container.isConnected)return
+       canvas.replaceChildren()
        doc.nm=c.name+' · '+c.actions[action]
        players.get(c.id)?.destroy()
        const p=window.lottie.loadAnimation({container:canvas,renderer:'svg',animationData:structuredClone(doc),autoplay:playing,loop:true})
        players.set(c.id,p)
-       if(!playing)p.goToAndStop(Math.round(doc.op*.35),true)
+       if(!playing)p.addEventListener('DOMLoaded',()=>p.goToAndStop(Math.round((doc.op-doc.ip)*.35),true))
        edit.href='http://127.0.0.1:8809/#cast='+c.id+'.'+action
        save.onclick=()=>{
          const a=document.createElement('a')

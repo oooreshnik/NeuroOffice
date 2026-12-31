@@ -63,19 +63,41 @@ bind('saveProject','click',save);bind('exportProject','click',exportProject);
 bind('undo','click',()=>{if(history.length){future.push(snapshot());restore(history.pop());status('Изменение отменено.');}});
 bind('redo','click',()=>{if(future.length){history.push(snapshot());restore(future.pop());status('Изменение возвращено.');}});
 import {perform,volume} from './perform.mjs'
+const nativeCast=new Set(['albina', 'artem', 'grisha', 'kira', 'liza', 'misha', 'nina', 'semyon', 'pasha'])
+const castId=layer=>{const id=layer.mn?.replace(/^neurooffice\./,'');return id==='vera'||id==='chatik'||nativeCast.has(id)?id:null}
+async function nativeAction(id,action){
+ if(!nativeCast.has(id)||!['gesture','nod','surprise'].includes(action))throw Error('Unknown cast action')
+ return request('/library/office-'+id+'-'+action+'.json')
+}
+function nativeLayer(doc,first,last){
+ if(doc.layers.length!==1||doc.layers[0].ty!==4||doc.assets?.length)throw Error('This native scene requires opening the full clip')
+ const layer=structuredClone(doc.layers[0])
+ const ratio=(last-first)/(doc.op-doc.ip)
+ function retime(node){
+   if(Array.isArray(node)){for(const value of node)retime(value);return}
+   if(!node||typeof node!=='object')return
+   if(node.a===1&&Array.isArray(node.k))for(const k of node.k)if(k&&typeof k.t==='number')k.t=first+(k.t-doc.ip)*ratio
+   for(const value of Object.values(node))if(value&&typeof value==='object')retime(value)
+ }
+ retime(layer.shapes)
+ layer.ip=first;layer.op=last;layer.st=0
+ return layer
+}
+
 bind('addLayer','click',async()=>{
  const id=ui.addLayerType?.value
- if(!['vera','chatik'].includes(id))return change(()=>{animation.layers.unshift(shapeLayer(id));selected=0})
+ if(!['vera','chatik'].includes(id)&&!nativeCast.has(id))return change(()=>{animation.layers.unshift(shapeLayer(id));selected=0})
  const target=animation
  try{
-   const base=await request('/library/office-'+id+'.json')
+   const base=nativeCast.has(id)?await nativeAction(id,'gesture'):await request('/library/office-'+id+'.json')
    if(target!==animation||!target)return
    change(()=>{
-     const layer=structuredClone(base.layers[0])
+     const layer=nativeCast.has(id)?nativeLayer(base,animation.ip,animation.op):structuredClone(base.layers[0])
      layer.ind=1+Math.max(0,...animation.layers.map(l=>l.ind||0))
      layer.ip=animation.ip;layer.op=animation.op
      const size=Math.min(animation.w*.49,animation.h*.85)
-     layer.ks.s.k=[size*100/724,size*100/724]
+     const factor=size/Math.max(base.w,base.h)
+     layer.ks.s.k=layer.ks.s.k.map(v=>v*factor)
      layer.ks.p.k=[animation.w*(id==='vera'?.26:.74),animation.h/2]
      const previous=animation.layers[0]
      // Auto-layout only an untouched single-character portrait. Leave staged layers alone.
@@ -85,17 +107,33 @@ bind('addLayer','click',async()=>{
        previous.ks.p.k=[animation.w*(id==='vera'?.74:.26),animation.h/2]
        previous.ks.s.k=[size*100/724,size*100/724]
      }
-     perform(layer,id,{fps:animation.fr,first:layer.ip,last:layer.op})
+     if(!nativeCast.has(id))perform(layer,id,{fps:animation.fr,first:layer.ip,last:layer.op})
+     else {layer.mn='neurooffice.'+id;layer.studioAction='gesture'}
      animation.layers.unshift(layer);selected=0
    })
  }catch(e){status(e.message,true)}
 })
 function castControls(layer){
- const id=layer.mn==='neurooffice.vera'?'vera':layer.mn==='neurooffice.chatik'?'chatik':null
+ const id=castId(layer)
  if(!id)return
  const action=el('select');action.id='castAction'
- for(const [k,v] of [['gesture',id==='vera'?'Указать':'Взмах'],['nod','Кивок'],['surprise','Удивление']])action.add(new Option(v,k))
+ for(const [k,v] of [['gesture',nativeCast.has(id)?'Жест':id==='vera'?'Указать':'Взмах'],['nod','Кивок'],['surprise','Удивление']])action.add(new Option(v,k))
  action.value=layer.studioAction||'gesture'
+ if(nativeCast.has(id)){
+   inspectorRow('Игра',action)
+   const row=el('div','cast-actions')
+   row.append(btn('','Применить',async()=>{
+     const selectedAction=action.value,target=animation
+     try{
+       const doc=await nativeAction(id,selectedAction)
+       if(target!==animation||animation.layers[selected]!==layer)return
+       const replacement=nativeLayer(doc,layer.ip,layer.op)
+       change(()=>{layer.shapes=replacement.shapes;layer.studioAction=selectedAction})
+     }catch(e){status(e.message,true)}
+   }))
+   ui.inspector.append(row)
+   return
+ }
  const apply=voice=>change(()=>{
    layer.studioAction=action.value
    perform(layer,id,{first:layer.ip,last:layer.op,fps:animation.fr,action:action.value,voice})
@@ -249,12 +287,13 @@ if(clipLink)request('/library/index.json').then(async index=>{
  const clip=await request('/library/'+row.id+'.json')
  if(!animation&&!dirty)load(clip,row.name+' · копия')
 }).catch(e=>status(e.message,true))
-const fromCenter=/^#cast=(vera|chatik)\.(gesture|nod|surprise)$/.exec(location.hash)
-if(fromCenter){
- const [,id,action]=fromCenter
- request('/library/office-'+id+'.json').then(a=>{
+const fromCenter=/^#cast=([a-z]+)\.(gesture|nod|surprise)$/.exec(location.hash)
+if(fromCenter&&(['vera','chatik'].includes(fromCenter[1])||nativeCast.has(fromCenter[1]))){
+ const [,id,action]=fromCenter;
+ (nativeCast.has(id)?nativeAction(id,action):request('/library/office-'+id+'.json')).then(a=>{
    if(animation||dirty)return
-   perform(a.layers[0],id,{fps:a.fr,first:a.ip,last:a.op,action})
+   if(!nativeCast.has(id))perform(a.layers[0],id,{fps:a.fr,first:a.ip,last:a.op,action})
+   else if(a.layers.length===1)a.layers[0].mn='neurooffice.'+id
    a.layers[0].studioAction=action
    load(a,a.nm+' · копия')
  }).catch(e=>status(e.message,true))
