@@ -11,7 +11,7 @@
 <main class="wrap" id="screen">
 <section class="hero"><div><div class="eyebrow"><i></i> Режиссёрские профили &nbsp;/&nbsp; Тест 01</div><h1>А можно подробнее?</h1></div>
 <div class="opts"><button id="blind" aria-pressed="false">Скрыть названия</button>
-<div class="pair"><button data-count="2">Две</button><button data-count="3" class="on">Три</button></div></div></section>
+<div class="pair"><button data-count="2">2</button><button data-count="3" class="on">3</button><button data-count="4">4</button><button data-count="6">6</button></div></div></section>
 <div class="desk">
 <section class="players" id="players" aria-label="Сравниваемые версии"></section>
 <aside>
@@ -23,8 +23,20 @@
 <output id="notice" role="status"></output>
 </aside>
 </div>
+<section class="note shortlist">
+<div class="bar"><h3>♥ Избранное · <span id="total">0</span></h3>
+<button id="compare">Сравнить</button><button id="copy">Скопировать</button></div>
+<div id="picks" class="links"></div><output id="message" role="status"></output>
+<textarea id="manual" hidden readonly aria-label="Результат выбора"></textarea>
+</section>
+<dialog id="review"><form method="dialog">
+<div class="bar"><h3 id="reviewName"></h3><button>Готово</button></div>
+<div id="ratings"></div>
+<label>Комментарий<textarea id="comment" maxlength="350" rows="2"></textarea></label>
+<div id="memo"></div><div id="history"></div>
+</form></dialog>
 <section class="notes" id="notes"></section>
-<section class="section" id="catalog"><div class="eyebrow">01 / Режиссура</div><h2>Все постановки</h2><p>Выберите, в каком окне открыть версию. Если она уже на экране, окна поменяются местами.</p><div id="list"></div></section>
+<section class="section" id="catalog"><div class="eyebrow">01 / Режиссура</div><div class="bar"><h2>Все постановки</h2><button id="filter" aria-pressed="false">Только избранные</button></div><p>Выберите, в каком окне открыть версию. Если она уже на экране, окна поменяются местами.</p><div id="list"></div></section>
 <section class="section" id="clips"><div class="eyebrow">02 / Библиотека движений</div><h2>Шесть коротких эталонов</h2><p>Фрагменты постановок без звука. Каждый можно открыть отдельно в Lottie Studio.</p><div id="examples"></div></section>
 <section class="section" id="source"><div class="eyebrow">03 / Передача</div><h2>Исходники и проверка</h2><div class="links">
 <a href="source/script.md">Сценарий v2</a><a href="source/handoff.json">Writers Room</a><a href="RESEARCH.md">Исследование</a><a href="BRIEF.md">Бриф</a><a href="manifest.json">Манифест</a><a href="source/stage.mjs">Код сцены</a><a href="source/camera.mjs">Монтаж</a><a href="source/acting.mjs">Актёрская игра</a><a href="source/sound.py">Сведение</a><a href="references/visual-style/README.md">Образцы владельца</a><a href="qa/rough.jpg">Сравнение аниматиков</a><a href="qa/README.md">QA</a><a href="README.md">Сборка</a></div></section>
