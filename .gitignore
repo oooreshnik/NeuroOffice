@@ -22,3 +22,6 @@ studio/out/
 
 !/episodes/exp-vibro/Vibro.mp4
 !/episodes/exp-vibro/Vibro-preview.mp4
+
+# Local native scene render cache
+.scene-cache/
