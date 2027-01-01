@@ -1,0 +1,17 @@
+{
+  "sha256": "e6289d1571f13e5d702eeaaacd114b53db6a0577c03494673611a39f82025f46",
+  "aligned_cues": 10,
+  "matching_audio_edits": 5,
+  "jaw_keys_per_voice": 510,
+  "vera_pose_checks": 330,
+  "decoded_audio_offset_samples": {
+    "request": 0,
+    "reply": 0,
+    "snap": 0,
+    "reaction": 0
+  },
+  "before_reaction_ms": 585,
+  "after_reaction_ms": 525,
+  "rms_threshold": 0.014,
+  "rms_window_ms": 5
+}

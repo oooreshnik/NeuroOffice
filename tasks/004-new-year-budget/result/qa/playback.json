@@ -1,0 +1,106 @@
+[
+  {
+    "mute": true,
+    "start": 0,
+    "samples": 148,
+    "wraps": 1,
+    "error": 0,
+    "duration": 17,
+    "first": [
+      0.004089,
+      false,
+      true,
+      4,
+      7823,
+      4,
+      0
+    ],
+    "last": [
+      0.29915,
+      false,
+      true,
+      4,
+      565798,
+      1043,
+      6
+    ]
+  },
+  {
+    "mute": false,
+    "start": 0,
+    "samples": 140,
+    "wraps": 1,
+    "error": 0,
+    "duration": 17,
+    "first": [
+      0.021333,
+      false,
+      false,
+      4,
+      577546,
+      1059,
+      6
+    ],
+    "last": [
+      0.484199,
+      false,
+      false,
+      4,
+      1138838,
+      2101,
+      287
+    ]
+  },
+  {
+    "mute": false,
+    "start": 14.4,
+    "samples": 49,
+    "wraps": 1,
+    "error": 0,
+    "duration": 17,
+    "first": [
+      14.402894,
+      false,
+      false,
+      4,
+      1264272,
+      2324,
+      290
+    ],
+    "last": [
+      2.702362,
+      false,
+      false,
+      4,
+      1437315,
+      2621,
+      424
+    ]
+  },
+  {
+    "mute": false,
+    "start": 14.4,
+    "samples": 43,
+    "wraps": 1,
+    "error": 0,
+    "duration": 17,
+    "first": [
+      14.404691,
+      false,
+      false,
+      4,
+      1568547,
+      2852,
+      434
+    ],
+    "last": [
+      2.677916,
+      false,
+      false,
+      4,
+      1745581,
+      3171,
+      468
+    ]
+  }
+]
