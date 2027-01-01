@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru"><meta charset="utf-8"><title>Новогоднее сокращение · титры</title>
+<style>
+*{box-sizing:border-box}
+html,body{background:transparent!important;width:1080px;height:240px;padding:0;margin:0;overflow:hidden}
+main{width:1080px;height:240px;position:relative;background:transparent}
+aside{position:absolute;inset:0 60px 0 0;display:grid;place-items:center}
+span{display:inline-block;font:700 58px/1.2 "Segoe UI",sans-serif;white-space:nowrap;letter-spacing:-.7px;
+color:#fff7e2;background:rgba(34,21,48,.955);border-radius:29px;padding:12px 31px 18px 34px;
+box-shadow:0 7px 0 #120f28,0 11px 20px #1a0e2940}
+span:before{content:"";display:inline-block;vertical-align:-3px;height:43px;width:7px;margin-right:21px;border-radius:4px;background:#ffb257}
+.chatik span{color:#92ffee}.chatik span:before{background:#35e8ce}
+</style>
+<main data-composition-id="budget" data-width="1080" data-height="240" data-fps="60" data-duration="17">
+<!-- captions -->
+</main>
+<script>
+window.__timelines=window.__timelines||{}
+const timeline=gsap.timeline({paused:true})
+for(const el of document.querySelectorAll('aside')){
+ const start=+el.dataset.start
+ timeline.fromTo(el.firstChild,{y:10,scale:.97},{y:0,scale:1,duration:8/60,ease:'power3.out'},start)
+}
+timeline.to({t:0},{t:1,duration:17,ease:"none"},0)
+window.__timelines.budget=timeline
+</script></html>

@@ -1,0 +1,50 @@
+{
+  "format": "short_sketch",
+  "duration": 17,
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "profiles": [
+    "test01/C",
+    "test01/I"
+  ],
+  "range": "[in, out) at 60 fps",
+  "edit": [
+    {
+      "scene": "ny-ledger",
+      "in": 72,
+      "out": 144,
+      "start": 0,
+      "label": "Бухгалтерия"
+    },
+    {
+      "scene": "ny-budget",
+      "in": 0,
+      "out": 360,
+      "start": 72,
+      "label": "Жалоба, просьба и ответ"
+    },
+    {
+      "scene": "ny-team",
+      "in": 0,
+      "out": 216,
+      "start": 432,
+      "label": "Общий план. Один щелчок"
+    },
+    {
+      "scene": "ny-budget",
+      "in": 360,
+      "out": 660,
+      "start": 648,
+      "label": "Шок Веры"
+    },
+    {
+      "scene": "ny-ledger",
+      "in": 0,
+      "out": 72,
+      "start": 948,
+      "label": "Взгляд на монитор"
+    }
+  ],
+  "snapFrame": 546
+}

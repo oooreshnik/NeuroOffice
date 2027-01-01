@@ -1,0 +1,27 @@
+{
+  "id": "neuro-004-budget-ru-v1",
+  "provider": "starimg",
+  "model": "elevenlabs-tts-v4-turbo",
+  "characters": {
+    "Вера": {
+      "voice": "Sarah"
+    },
+    "Чатик": {
+      "voice": "Will"
+    }
+  },
+  "lines": [
+    {
+      "speaker": "Вера",
+      "text": "Блин, корпоратив дорогой. Чатик, давай сократим бюджет на корпоратив."
+    },
+    {
+      "speaker": "Чатик",
+      "text": "Да вообще без проблем."
+    },
+    {
+      "speaker": "Вера",
+      "text": "Ого… ничего себе сократили."
+    }
+  ]
+}

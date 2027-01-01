@@ -1,0 +1,37 @@
+{
+  "scenes": {
+    "ny-ledger": {
+      "studio_id": "project-b59021e8c82e",
+      "studio_version": 1,
+      "revision": "7f085df330614d27a0eada4db4ead4fe",
+      "sha256": "cc78aa4ceceae4baee4dd7e07e748f064d5a69df03926c6ed7be62970d184114",
+      "roundTrip": true,
+      "layers": 9,
+      "sourceFrames": 144
+    },
+    "ny-budget": {
+      "studio_id": "project-8fa5fc80b07b",
+      "studio_version": 1,
+      "revision": "dde632f766c54bd2a19a4c4b3a94c5ac",
+      "sha256": "554ff138256fdeaa13008b2af230f39036881cab893e59e28f98b902b33e6828",
+      "roundTrip": true,
+      "layers": 11,
+      "sourceFrames": 660
+    },
+    "ny-team": {
+      "studio_id": "project-dcfb962cbd51",
+      "studio_version": 1,
+      "revision": "ce58b95ae63c4f1e9453d74ae6e01227",
+      "sha256": "4271c665cd84f5b9cb64b9dcf64052e3f1e9f8422566e2f41b83c88e42a6653f",
+      "roundTrip": true,
+      "layers": 24,
+      "sourceFrames": 216
+    }
+  },
+  "output": "final.mp4",
+  "master": "e6289d1571f13e5d702eeaaacd114b53db6a0577c03494673611a39f82025f46",
+  "mix": "cdae4805be5b208c10dcb6eb47b9bc0456df132d3b5a2d38c40ab967bc5a270f",
+  "edit": "f9d15dac9f88230e250d3edd49e72c35c8309fef045e0cf8ad90849ab0fb58eb",
+  "captions": "d4a6da8d0a7fbd4b60217baef7882f0e0fdd40a2e9f52a5235773a18022e99bf",
+  "sharedArt": "9da102e2fe7a5886aad5d094cc03b3476c9f27f1fa34e2e3aa826e07548a17f1"
+}
