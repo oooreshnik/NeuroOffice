@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "source": "final.mp4",
+  "status": "review_required",
+  "limitations": [
+    "Human review of actual playback is mandatory; a contact sheet is not approval.",
+    "Black and near-static intervals are review candidates, including deliberate pauses, fades or dark scenes.",
+    "The tool does not evaluate anatomy, acting, lip-sync, composition, narrative, or visual continuity automatically.",
+    "Black and freeze estimates use a downsampled 96x96 raster; motion within small regions may be missed.",
+    "Audio sample peaks are not true peaks or proof of clipping, and do not assess dialogue/music balance.",
+    "Only the first decoded video and first audio stream are analyzed; other streams are not assessed."
+  ],
+  "errors": [],
+  "source_sha256": "7c29c0fcfb7c4b66e093c6dc02275966687836480896694bdd22dee5d10d5fcf",
+  "source_size_bytes": 18728647,
+  "video": {
+    "decoded_frames": 1104,
+    "decoded_duration_seconds": 18.4,
+    "decoded_average_fps": 60.000001,
+    "nominal_fps_from_header": 60.0,
+    "container_duration_seconds": 18.4,
+    "first_frame_pts_seconds": 0.0,
+    "last_frame_duration_seconds": 0.016667,
+    "last_frame_duration_basis": "showinfo",
+    "variable_or_irregular_frame_timing": false,
+    "coded_resolution": [
+      1080,
+      1920
+    ],
+    "decoded_resolution": [
+      1080,
+      1920
+    ],
+    "decoded_resolutions": [
+      [
+        1080,
+        1920
+      ]
+    ],
+    "black_frame_fraction": 0.0,
+    "near_static_transition_fraction": 0.057117
+  },
+  "plan": {
+    "provided": false,
+    "marks": 0,
+    "time_unit": "seconds"
+  },
+  "review_candidates": [],
+  "review_candidate_count": 0,
+  "thresholds": {
+    "black_luminance_below": 16,
+    "black_pixel_fraction": 0.98,
+    "black_min_seconds": 0.15,
+    "freeze_mean_difference_max": 0.4,
+    "freeze_p95_difference_max": 2.0,
+    "freeze_min_seconds": 0.8
+  },
+  "audio": {
+    "present": true,
+    "decoded_interleaved_samples": 1766400,
+    "peak_linear": 0.8449717,
+    "peak_dbfs": -1.463,
+    "rms_dbfs": -19.182,
+    "near_full_scale_samples": 0,
+    "over_full_scale_samples": 0,
+    "near_full_scale_fraction": 0.0,
+    "assessment": "no_near_full_scale_samples"
+  },
+  "samples": [
+    {
+      "frame": 0,
+      "time_seconds": 0.0,
+      "reasons": [
+        "first"
+      ]
+    },
+    {
+      "frame": 158,
+      "time_seconds": 2.633333,
+      "reasons": [
+        "coverage"
+      ]
+    },
+    {
+      "frame": 315,
+      "time_seconds": 5.25,
+      "reasons": [
+        "coverage"
+      ]
+    },
+    {
+      "frame": 473,
+      "time_seconds": 7.883333,
+      "reasons": [
+        "coverage"
+      ]
+    },
+    {
+      "frame": 631,
+      "time_seconds": 10.516667,
+      "reasons": [
+        "coverage"
+      ]
+    },
+    {
+      "frame": 789,
+      "time_seconds": 13.15,
+      "reasons": [
+        "coverage"
+      ]
+    },
+    {
+      "frame": 946,
+      "time_seconds": 15.766667,
+      "reasons": [
+        "coverage"
+      ]
+    },
+    {
+      "frame": 1103,
+      "time_seconds": 18.383333,
+      "reasons": [
+        "last"
+      ]
+    }
+  ],
+  "omitted_sample_candidates": 0,
+  "contact_sheet": {
+    "file": "contact-sheet.jpg",
+    "width": 760,
+    "height": 736,
+    "tiles": 8
+  }
+}

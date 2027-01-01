@@ -1,0 +1,10 @@
+{
+  "id": "neurooffice-new-year-promise-005-will-v1",
+  "provider": "starimg",
+  "model": "elevenlabs-tts-v4-turbo",
+  "characters": {"Чатик": {"voice": "Will"}},
+  "lines": [
+    {"speaker": "Чатик", "text": "Ну всё. В этом году точно!"},
+    {"speaker": "Чатик", "text": "Друг мой… Давай в этот раз не только цифру поменяем."}
+  ]
+}
