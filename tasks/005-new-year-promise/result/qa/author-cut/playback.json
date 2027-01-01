@@ -1,0 +1,38 @@
+[
+  {
+    "file": "film",
+    "ended": true,
+    "t": 18.4,
+    "wh": [
+      1080,
+      1920
+    ],
+    "muted": true,
+    "bytes": 422816,
+    "frames": 1104
+  },
+  {
+    "file": "film",
+    "ended": true,
+    "t": 18.4,
+    "wh": [
+      1080,
+      1920
+    ],
+    "muted": false,
+    "bytes": 422816,
+    "frames": 1104
+  },
+  {
+    "file": "join",
+    "ended": true,
+    "t": 10,
+    "wh": [
+      540,
+      960
+    ],
+    "muted": false,
+    "bytes": 247561,
+    "frames": 600
+  }
+]

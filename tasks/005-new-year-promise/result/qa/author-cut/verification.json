@@ -1,0 +1,134 @@
+{
+  "master": "final.mp4",
+  "sha256": "7c29c0fcfb7c4b66e093c6dc02275966687836480896694bdd22dee5d10d5fcf",
+  "video": {
+    "codec": "h264",
+    "source_size": [
+      1080,
+      1920
+    ],
+    "fps": 60.0,
+    "duration_s": 18.4,
+    "frames": 1104,
+    "blank_frames": [],
+    "min_spatial_std_rgb": 11.6449,
+    "boundary_frame_mae_0_to_255": {
+      "1103->0": 4.39538,
+      "0->1": 3.17337,
+      "1102->1103": 8.40629
+    },
+    "adjacent_mae_p95": 18.4833
+  },
+  "audio": {
+    "codec": "aac",
+    "sample_rate": 48000,
+    "channels": "stereo",
+    "samples_per_channel_before_trim": 883200,
+    "sample_peak_dbfs": -1.463,
+    "timing_vs_mix": {
+      "full": {
+        "delay_samples": 0,
+        "delay_ms": 0.0,
+        "normalized_correlation": 0.99932
+      },
+      "open": {
+        "delay_samples": 0,
+        "delay_ms": 0.0,
+        "normalized_correlation": 0.999419
+      },
+      "friend": {
+        "delay_samples": 0,
+        "delay_ms": 0.0,
+        "normalized_correlation": 0.999654
+      }
+    },
+    "boundary": {
+      "at_sample": 48000,
+      "jump": [
+        0.042558,
+        0.003343
+      ],
+      "jump_over_local_difference_rms": [
+        3.568,
+        0.279
+      ]
+    }
+  },
+  "contact_sheet_frames": [
+    0,
+    94,
+    184,
+    216,
+    248,
+    280,
+    312,
+    344,
+    376,
+    408,
+    440,
+    520,
+    605,
+    709,
+    868,
+    1103
+  ],
+  "loop_video": {
+    "codec": "h264",
+    "source_size": [
+      540,
+      960
+    ],
+    "fps": 60.0,
+    "duration_s": 10.0,
+    "frames": 600,
+    "blank_frames": [],
+    "min_spatial_std_rgb": 11.5856,
+    "boundary_frame_mae_0_to_255": {
+      "149->150": 4.29007,
+      "449->450": 4.28599
+    },
+    "adjacent_mae_p95": 20.6885
+  },
+  "loop_audio": {
+    "codec": "aac",
+    "sample_rate": 48000,
+    "channels": "stereo",
+    "samples_per_channel_before_trim": 480000,
+    "sample_peak_dbfs": -1.663,
+    "boundaries": [
+      {
+        "at_sample": 120000,
+        "jump": [
+          0.035405,
+          0.002176
+        ],
+        "jump_over_local_difference_rms": [
+          3.039,
+          0.184
+        ]
+      },
+      {
+        "at_sample": 360000,
+        "jump": [
+          0.035304,
+          0.002718
+        ],
+        "jump_over_local_difference_rms": [
+          3.021,
+          0.229
+        ]
+      }
+    ]
+  },
+  "checks": {
+    "video_contract": true,
+    "frames": true,
+    "audio_contract": true,
+    "voice_sync_vs_mix": true,
+    "decoded_sample_peak_below_0_dbfs": true,
+    "loop_decodes": true,
+    "no_boundary_outlier": true
+  },
+  "passed": true,
+  "scope": "Decoded stream checks only. Inspect frames.jpg and play loop.mp4 with and without sound. Frame MAE measures motion; it cannot judge expressive continuity."
+}

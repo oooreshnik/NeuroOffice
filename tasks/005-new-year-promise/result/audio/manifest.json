@@ -1,0 +1,37 @@
+{
+  "revision": 1,
+  "id": "neurooffice-new-year-promise-005-will-v1",
+  "fingerprint": "59fe9a44e6b552ca90b5c09ff740aefd6ce98816a91aa1c66b47097a367c9d15",
+  "provider": "starimg",
+  "model": "elevenlabs-tts-v4-turbo",
+  "lines": [
+    {
+      "index": 1,
+      "speaker": "Чатик",
+      "voice": "Will",
+      "chars": 26,
+      "status": "done",
+      "file": "001-stem.wav",
+      "source": "001.mp3",
+      "duration_sec": 2.64,
+      "start_sec": 0,
+      "end_sec": 2.64
+    },
+    {
+      "index": 2,
+      "speaker": "Чатик",
+      "voice": "Will",
+      "chars": 52,
+      "status": "done",
+      "file": "002-stem.wav",
+      "source": "002.mp3",
+      "duration_sec": 3.84,
+      "start_sec": 2.89,
+      "end_sec": 6.73
+    }
+  ],
+  "status": "done",
+  "wav": "dialogue.wav",
+  "mp3": "dialogue.mp3",
+  "duration_sec": 6.73
+}
