@@ -1,0 +1,6 @@
+source/** text eol=lf
+native/*.json text eol=lf
+*.srt text eol=crlf whitespace=cr-at-eol,-blank-at-eof
+*.mp4 binary
+*.wav binary
+*.jpg binary

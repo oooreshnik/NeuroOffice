@@ -1,0 +1,33 @@
+{
+  "frames": 720,
+  "fps": 30.0,
+  "edge_mae_before_at_after": [
+    1.2280000448226929,
+    0.6937000155448914,
+    2.536400079727173
+  ],
+  "mix_decoded_minus_target_samples": 0,
+  "mix_step_peak": 0.070264,
+  "mix_rms_db_50ms": [
+    -21.04,
+    -12.42
+  ],
+  "mix_rms_db_5ms": [
+    -17.11,
+    -18.62
+  ],
+  "bed_decoded_minus_target_samples": 0,
+  "bed_step_peak": 0.014282,
+  "bed_rms_db_50ms": [
+    -49.51,
+    -15.24
+  ],
+  "bed_rms_db_5ms": [
+    -45.52,
+    -34.61
+  ],
+  "review_seams_s": [
+    1.0,
+    25.0
+  ]
+}
