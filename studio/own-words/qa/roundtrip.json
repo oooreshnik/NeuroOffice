@@ -1,0 +1,152 @@
+{
+  "theatre": {
+    "compile": {
+      "id": "8cc320c18efa4a5eb44e65eb1b3e358c",
+      "kind": "compile",
+      "sha256": "1ac7ea9f378780bbe352c8ee715ae895de88f53e768483b6dd44eb82c314bb4a",
+      "inputs": {
+        "source/stage.mjs": "ecc879e7e6df6f8979f3b243e1248532800f01fadc13287f7d52f3fbbcdfd844",
+        "source/theatre.mjs": "d0ec324aabe45e22dc823170992225c0792242b8929009309e7d912410fa05df",
+        "source/plan.json": "a9cbb9c15d4d28c4a90301715aca6d024ca0010a57a7a1c9fb8ab99a66501bf5",
+        "source/cam.json": "5a3e96b769e92074764c4417d39086adf65db55d785ef4e0e68ef9493173a651",
+        "source/lip.json": "9af73b11ad33afbf0a57ec738b0264baa55fe33081af223c0011b3c501173d31",
+        "source/score.py": "79d48cc19e6527e28e8a543ec68fa8988ab0d69d03526d2e62e6ef4e6fec5c63",
+        "audio/mix.wav": "02daa5387281be543a2facc77c6b8a5d11a65e8e73bc8c3b3a1fa42df1191b5d",
+        "studio/lottie/adapter.mjs": "8c08604611b2b91a069f8246b9112e9ad4c78c9cb113f457270dbedb5f3aa636",
+        "studio/lottie/actor-rig.mjs": "3360c0735d673423c5a558e65a025c6a33d1566db9189cd9b0f3bf59859b9551",
+        "studio/lottie/vector.mjs": "2f1099adb0bf5a633e8352bc6f304662e100660223f54e380f9bbbfcde82865a",
+        "tools/lottie-studio/lib/exports.mjs": "a83b8257a052e0f089355da8e6a8c56ac64050b44db0db3d90ca8226951ef5f5",
+        "tools/lottie-studio/engine/player.mjs": "a060ab427cce1c81a56891ca546e4f1bb56bed9eb4fd559c6fc05d94ed2b8ec3",
+        "upstream/cinetic/skills/cinetic-studio/scripts/stage.py": "df794bb770312ffe41da750c2ffaa17d670ccb17af22482b5b8cc2caf1775bd5"
+      }
+    },
+    "studio": {
+      "id": "984ab9b34c284810a3f70b4399a2a0e9",
+      "kind": "studio",
+      "sha256": "1ac7ea9f378780bbe352c8ee715ae895de88f53e768483b6dd44eb82c314bb4a",
+      "inputs": {
+        "source/stage.mjs": "ecc879e7e6df6f8979f3b243e1248532800f01fadc13287f7d52f3fbbcdfd844",
+        "source/theatre.mjs": "d0ec324aabe45e22dc823170992225c0792242b8929009309e7d912410fa05df",
+        "source/plan.json": "a9cbb9c15d4d28c4a90301715aca6d024ca0010a57a7a1c9fb8ab99a66501bf5",
+        "source/cam.json": "5a3e96b769e92074764c4417d39086adf65db55d785ef4e0e68ef9493173a651",
+        "source/lip.json": "9af73b11ad33afbf0a57ec738b0264baa55fe33081af223c0011b3c501173d31",
+        "source/score.py": "79d48cc19e6527e28e8a543ec68fa8988ab0d69d03526d2e62e6ef4e6fec5c63",
+        "audio/mix.wav": "02daa5387281be543a2facc77c6b8a5d11a65e8e73bc8c3b3a1fa42df1191b5d",
+        "studio/lottie/adapter.mjs": "8c08604611b2b91a069f8246b9112e9ad4c78c9cb113f457270dbedb5f3aa636",
+        "studio/lottie/actor-rig.mjs": "3360c0735d673423c5a558e65a025c6a33d1566db9189cd9b0f3bf59859b9551",
+        "studio/lottie/vector.mjs": "2f1099adb0bf5a633e8352bc6f304662e100660223f54e380f9bbbfcde82865a",
+        "tools/lottie-studio/lib/exports.mjs": "a83b8257a052e0f089355da8e6a8c56ac64050b44db0db3d90ca8226951ef5f5",
+        "tools/lottie-studio/engine/player.mjs": "a060ab427cce1c81a56891ca546e4f1bb56bed9eb4fd559c6fc05d94ed2b8ec3",
+        "upstream/cinetic/skills/cinetic-studio/scripts/stage.py": "df794bb770312ffe41da750c2ffaa17d670ccb17af22482b5b8cc2caf1775bd5"
+      },
+      "compile_id": "8cc320c18efa4a5eb44e65eb1b3e358c"
+    },
+    "file": "native/theatre.json",
+    "equal": true,
+    "editorSmoke": false
+  },
+  "leads": {
+    "compile": {
+      "id": "5b2f1afb8c3e46fc86ee4bd3334791c9",
+      "kind": "compile",
+      "sha256": "464eabdf5d749413d3a50e66f485e6aaf4e12bbc2f857277fbe7626f7bb84159",
+      "inputs": {
+        "source/stage.mjs": "ecc879e7e6df6f8979f3b243e1248532800f01fadc13287f7d52f3fbbcdfd844",
+        "source/leads.mjs": "f0cf8722402f5b561be55fc9329d28e6af551d7e85d8624b6e599bad3bfa3654",
+        "source/plan.json": "a9cbb9c15d4d28c4a90301715aca6d024ca0010a57a7a1c9fb8ab99a66501bf5",
+        "source/cam.json": "5a3e96b769e92074764c4417d39086adf65db55d785ef4e0e68ef9493173a651",
+        "source/lip.json": "9af73b11ad33afbf0a57ec738b0264baa55fe33081af223c0011b3c501173d31",
+        "source/score.py": "79d48cc19e6527e28e8a543ec68fa8988ab0d69d03526d2e62e6ef4e6fec5c63",
+        "source/front.mjs": "fd75228e2efd453a0584793a624815d3b21fa99637935d195f95b72d160ab851",
+        "audio/mix.wav": "02daa5387281be543a2facc77c6b8a5d11a65e8e73bc8c3b3a1fa42df1191b5d",
+        "studio/lottie/adapter.mjs": "8c08604611b2b91a069f8246b9112e9ad4c78c9cb113f457270dbedb5f3aa636",
+        "studio/lottie/actor-rig.mjs": "3360c0735d673423c5a558e65a025c6a33d1566db9189cd9b0f3bf59859b9551",
+        "studio/lottie/vector.mjs": "2f1099adb0bf5a633e8352bc6f304662e100660223f54e380f9bbbfcde82865a",
+        "tools/lottie-studio/lib/exports.mjs": "a83b8257a052e0f089355da8e6a8c56ac64050b44db0db3d90ca8226951ef5f5",
+        "tools/lottie-studio/engine/player.mjs": "a060ab427cce1c81a56891ca546e4f1bb56bed9eb4fd559c6fc05d94ed2b8ec3",
+        "upstream/cinetic/skills/cinetic-studio/scripts/stage.py": "df794bb770312ffe41da750c2ffaa17d670ccb17af22482b5b8cc2caf1775bd5",
+        "studio/src/cast/trio/vera.cjs": "6e95389b95ecec9fb9376aad8f324fd50d55df2e9c0a5229f5c6450b049a75bc",
+        "studio/src/cast/trio/chatik.cjs": "cbc81b7185d9e0f978963e7630589f13f0b2b8ee34e21d3d807bcc9770a38ab1"
+      }
+    },
+    "studio": {
+      "id": "1cd620963c4346c88934a8a1ae89c963",
+      "kind": "studio",
+      "sha256": "464eabdf5d749413d3a50e66f485e6aaf4e12bbc2f857277fbe7626f7bb84159",
+      "inputs": {
+        "source/stage.mjs": "ecc879e7e6df6f8979f3b243e1248532800f01fadc13287f7d52f3fbbcdfd844",
+        "source/leads.mjs": "f0cf8722402f5b561be55fc9329d28e6af551d7e85d8624b6e599bad3bfa3654",
+        "source/plan.json": "a9cbb9c15d4d28c4a90301715aca6d024ca0010a57a7a1c9fb8ab99a66501bf5",
+        "source/cam.json": "5a3e96b769e92074764c4417d39086adf65db55d785ef4e0e68ef9493173a651",
+        "source/lip.json": "9af73b11ad33afbf0a57ec738b0264baa55fe33081af223c0011b3c501173d31",
+        "source/score.py": "79d48cc19e6527e28e8a543ec68fa8988ab0d69d03526d2e62e6ef4e6fec5c63",
+        "source/front.mjs": "fd75228e2efd453a0584793a624815d3b21fa99637935d195f95b72d160ab851",
+        "audio/mix.wav": "02daa5387281be543a2facc77c6b8a5d11a65e8e73bc8c3b3a1fa42df1191b5d",
+        "studio/lottie/adapter.mjs": "8c08604611b2b91a069f8246b9112e9ad4c78c9cb113f457270dbedb5f3aa636",
+        "studio/lottie/actor-rig.mjs": "3360c0735d673423c5a558e65a025c6a33d1566db9189cd9b0f3bf59859b9551",
+        "studio/lottie/vector.mjs": "2f1099adb0bf5a633e8352bc6f304662e100660223f54e380f9bbbfcde82865a",
+        "tools/lottie-studio/lib/exports.mjs": "a83b8257a052e0f089355da8e6a8c56ac64050b44db0db3d90ca8226951ef5f5",
+        "tools/lottie-studio/engine/player.mjs": "a060ab427cce1c81a56891ca546e4f1bb56bed9eb4fd559c6fc05d94ed2b8ec3",
+        "upstream/cinetic/skills/cinetic-studio/scripts/stage.py": "df794bb770312ffe41da750c2ffaa17d670ccb17af22482b5b8cc2caf1775bd5",
+        "studio/src/cast/trio/vera.cjs": "6e95389b95ecec9fb9376aad8f324fd50d55df2e9c0a5229f5c6450b049a75bc",
+        "studio/src/cast/trio/chatik.cjs": "cbc81b7185d9e0f978963e7630589f13f0b2b8ee34e21d3d807bcc9770a38ab1"
+      },
+      "compile_id": "5b2f1afb8c3e46fc86ee4bd3334791c9"
+    },
+    "file": "native/leads.json",
+    "equal": true,
+    "editorSmoke": false
+  },
+  "hall": {
+    "compile": {
+      "id": "325806f0d8e542ca8cffa8e84a417350",
+      "kind": "compile",
+      "sha256": "d1c2f2154402f6c157cfa3204a415122c8bc8d4be693f972c8cd4ee173bcc858",
+      "inputs": {
+        "source/stage.mjs": "ecc879e7e6df6f8979f3b243e1248532800f01fadc13287f7d52f3fbbcdfd844",
+        "source/hall.mjs": "518209a86405adfbb22e1ceaee0b23c56b0f1dbb134fc3b6ab7bd752156467a0",
+        "source/plan.json": "a9cbb9c15d4d28c4a90301715aca6d024ca0010a57a7a1c9fb8ab99a66501bf5",
+        "source/cam.json": "5a3e96b769e92074764c4417d39086adf65db55d785ef4e0e68ef9493173a651",
+        "source/lip.json": "9af73b11ad33afbf0a57ec738b0264baa55fe33081af223c0011b3c501173d31",
+        "source/score.py": "79d48cc19e6527e28e8a543ec68fa8988ab0d69d03526d2e62e6ef4e6fec5c63",
+        "audio/mix.wav": "02daa5387281be543a2facc77c6b8a5d11a65e8e73bc8c3b3a1fa42df1191b5d",
+        "studio/lottie/adapter.mjs": "8c08604611b2b91a069f8246b9112e9ad4c78c9cb113f457270dbedb5f3aa636",
+        "studio/lottie/actor-rig.mjs": "3360c0735d673423c5a558e65a025c6a33d1566db9189cd9b0f3bf59859b9551",
+        "studio/lottie/vector.mjs": "2f1099adb0bf5a633e8352bc6f304662e100660223f54e380f9bbbfcde82865a",
+        "tools/lottie-studio/lib/exports.mjs": "a83b8257a052e0f089355da8e6a8c56ac64050b44db0db3d90ca8226951ef5f5",
+        "tools/lottie-studio/engine/player.mjs": "a060ab427cce1c81a56891ca546e4f1bb56bed9eb4fd559c6fc05d94ed2b8ec3",
+        "upstream/cinetic/skills/cinetic-studio/scripts/stage.py": "df794bb770312ffe41da750c2ffaa17d670ccb17af22482b5b8cc2caf1775bd5",
+        "tools/lottie-studio/public/library/office-grisha.json": "8590773ad4292c0b3aff92de808ca9700a5ff151b09a9123a274440ce4d694b7",
+        "tools/lottie-studio/public/library/office-liza.json": "68cf11931a00797399a20b4f1810fcbfd5caf183d84a75f8d359960d210e0df6",
+        "tools/lottie-studio/public/library/office-misha.json": "5942524e358f3fde80067d0acf5b53bf29ca9510679851d9cdb5e7cdf4730d7a"
+      }
+    },
+    "studio": {
+      "id": "ae265febe8cc46a5ba38a60b97de7182",
+      "kind": "studio",
+      "sha256": "d1c2f2154402f6c157cfa3204a415122c8bc8d4be693f972c8cd4ee173bcc858",
+      "inputs": {
+        "source/stage.mjs": "ecc879e7e6df6f8979f3b243e1248532800f01fadc13287f7d52f3fbbcdfd844",
+        "source/hall.mjs": "518209a86405adfbb22e1ceaee0b23c56b0f1dbb134fc3b6ab7bd752156467a0",
+        "source/plan.json": "a9cbb9c15d4d28c4a90301715aca6d024ca0010a57a7a1c9fb8ab99a66501bf5",
+        "source/cam.json": "5a3e96b769e92074764c4417d39086adf65db55d785ef4e0e68ef9493173a651",
+        "source/lip.json": "9af73b11ad33afbf0a57ec738b0264baa55fe33081af223c0011b3c501173d31",
+        "source/score.py": "79d48cc19e6527e28e8a543ec68fa8988ab0d69d03526d2e62e6ef4e6fec5c63",
+        "audio/mix.wav": "02daa5387281be543a2facc77c6b8a5d11a65e8e73bc8c3b3a1fa42df1191b5d",
+        "studio/lottie/adapter.mjs": "8c08604611b2b91a069f8246b9112e9ad4c78c9cb113f457270dbedb5f3aa636",
+        "studio/lottie/actor-rig.mjs": "3360c0735d673423c5a558e65a025c6a33d1566db9189cd9b0f3bf59859b9551",
+        "studio/lottie/vector.mjs": "2f1099adb0bf5a633e8352bc6f304662e100660223f54e380f9bbbfcde82865a",
+        "tools/lottie-studio/lib/exports.mjs": "a83b8257a052e0f089355da8e6a8c56ac64050b44db0db3d90ca8226951ef5f5",
+        "tools/lottie-studio/engine/player.mjs": "a060ab427cce1c81a56891ca546e4f1bb56bed9eb4fd559c6fc05d94ed2b8ec3",
+        "upstream/cinetic/skills/cinetic-studio/scripts/stage.py": "df794bb770312ffe41da750c2ffaa17d670ccb17af22482b5b8cc2caf1775bd5",
+        "tools/lottie-studio/public/library/office-grisha.json": "8590773ad4292c0b3aff92de808ca9700a5ff151b09a9123a274440ce4d694b7",
+        "tools/lottie-studio/public/library/office-liza.json": "68cf11931a00797399a20b4f1810fcbfd5caf183d84a75f8d359960d210e0df6",
+        "tools/lottie-studio/public/library/office-misha.json": "5942524e358f3fde80067d0acf5b53bf29ca9510679851d9cdb5e7cdf4730d7a"
+      },
+      "compile_id": "325806f0d8e542ca8cffa8e84a417350"
+    },
+    "file": "native/hall.json",
+    "equal": true,
+    "editorSmoke": false
+  }
+}
