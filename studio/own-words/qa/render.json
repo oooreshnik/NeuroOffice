@@ -1,0 +1,43 @@
+{
+  "frames": 660,
+  "fps": 30,
+  "seconds": 22,
+  "runtime": "@hyperframes/core 0.10.84",
+  "studio_revisions": {
+    "theatre": "984ab9b34c284810a3f70b4399a2a0e9",
+    "leads": "1cd620963c4346c88934a8a1ae89c963",
+    "hall": "ae265febe8cc46a5ba38a60b97de7182"
+  },
+  "sha256": {
+    "final.mp4": "808943956a24e793e74e8fc466347189345d836682f7387547d9e6ca97aff311",
+    "native/theatre.json": "1ac7ea9f378780bbe352c8ee715ae895de88f53e768483b6dd44eb82c314bb4a",
+    "native/leads.json": "464eabdf5d749413d3a50e66f485e6aaf4e12bbc2f857277fbe7626f7bb84159",
+    "native/hall.json": "d1c2f2154402f6c157cfa3204a415122c8bc8d4be693f972c8cd4ee173bcc858",
+    "audio/answer.wav": "74d18d5bbf7095f94f731ccba76cf1058a6ea6a10ca21a2397ceb2174b969912",
+    "audio/bed.wav": "a2f21b2b1392126abdf6ede0d5b20a3856fecffd24120e1e10c36234f7e768bc",
+    "audio/dialogue.wav": "d176348fb8723fd78015b849cf004c45661e78909558d5622a52ef4c332b1ef5",
+    "audio/fx.wav": "0b5c0e903e6b40c7687adafe9bd3b162177424eb45eaaea5c535503917d8c662",
+    "audio/hall.wav": "6f9ee18b8e7f2af1cf115c50d73c8448969f3c398cb7b97fc0bb0d55480fa808",
+    "audio/mix.wav": "02daa5387281be543a2facc77c6b8a5d11a65e8e73bc8c3b3a1fa42df1191b5d",
+    "audio/music.wav": "72a6297c3b341aab4806326268ad1e3e98c08f9aec6dfcd8d666485d6d7ae3a4",
+    "audio/question.wav": "8b06a78d4a351f0c7ef2ed238c9efeb41d7a0931acb289317a36623271311fe0",
+    "audio/veraB.wav": "c5037aba1bcc484bbacbb088abdf5ff91a3f047e748aeb267f01f25a6af3f403",
+    "source/cam.json": "5a3e96b769e92074764c4417d39086adf65db55d785ef4e0e68ef9493173a651",
+    "source/composition.html": "e80797ed8969496cef7506c32d2d727433f9b67184a5efc588f7c29fd835ce6b",
+    "source/cues.json": "6d41b5de7b5850ff62fc528f1f5acb2909eb0267a8557c64ea4213f7269b4908",
+    "source/front.mjs": "fd75228e2efd453a0584793a624815d3b21fa99637935d195f95b72d160ab851",
+    "source/hall.mjs": "518209a86405adfbb22e1ceaee0b23c56b0f1dbb134fc3b6ab7bd752156467a0",
+    "source/leads.mjs": "f0cf8722402f5b561be55fc9329d28e6af551d7e85d8624b6e599bad3bfa3654",
+    "source/lip.json": "9af73b11ad33afbf0a57ec738b0264baa55fe33081af223c0011b3c501173d31",
+    "source/movie.py": "6a83bef1ff6f3f63286bc7606d236489c1bacc48b2d450b2f13cb2c4d998ed4c",
+    "source/offscreen.mjs": "8284b4d2ed1544226ed746c39f96c5fa6b12fe674d396555a555aa13472e72f2",
+    "source/plan.json": "a9cbb9c15d4d28c4a90301715aca6d024ca0010a57a7a1c9fb8ab99a66501bf5",
+    "source/proof.py": "ddcd5ffdea96071fa957aea890b2c6bd7cc21b5ff06e27e31b500cea7be98527",
+    "source/render.mjs": "e3e5fb5bed6568baef3c7ed1116f79ef3c1ba771403d28df8c334d0b34d6766f",
+    "source/revision.py": "42bfec7ce8cd3f8c8fba26918246c26cc4d0f24e0490684b903517af35001be7",
+    "source/score.py": "79d48cc19e6527e28e8a543ec68fa8988ab0d69d03526d2e62e6ef4e6fec5c63",
+    "source/stage.mjs": "ecc879e7e6df6f8979f3b243e1248532800f01fadc13287f7d52f3fbbcdfd844",
+    "source/theatre.mjs": "d0ec324aabe45e22dc823170992225c0792242b8929009309e7d912410fa05df",
+    "words.ru.srt": "27532db5247a38d40a6b66488edaa8d8fa302b560a8ec894f92d5df5356ce9a7"
+  }
+}

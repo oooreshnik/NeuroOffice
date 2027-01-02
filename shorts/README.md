@@ -16,3 +16,7 @@
 | [08 · Холодные звонки?](SH0008-cold-calls/) | [MP4 · 24 с](SH0008-cold-calls/final.mp4?raw=true) | [PNG](SH0008-cold-calls/cover.png) | [YOUTUBE.md](SH0008-cold-calls/YOUTUBE.md) | [Исходники · PR 33](https://github.com/oooreshnik/NeuroOffice/pull/33) |
 
 Материалы подготовлены для GitHub; статус внешних площадок этим обновлением не подтверждается.
+
+## Одобренный мастер без номера
+
+[Своими словами · v2](own-words/) · [MP4, 22 с](own-words/final.mp4?raw=true) · [Обложка](own-words/cover.jpg) · [Текст](own-words/publication.md) · [Исходники](../studio/own-words/).

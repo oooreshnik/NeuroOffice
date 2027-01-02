@@ -1,0 +1,4 @@
+words.ru.srt text eol=lf whitespace=-blank-at-eof
+index.html text eol=lf
+*.mp4 binary
+*.jpg binary

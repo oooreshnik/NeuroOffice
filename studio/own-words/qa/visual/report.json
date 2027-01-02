@@ -1,0 +1,335 @@
+{
+  "schema_version": 1,
+  "source": "final.mp4",
+  "status": "review_required",
+  "limitations": [
+    "Human review of actual playback is mandatory; a contact sheet is not approval.",
+    "Black and near-static intervals are review candidates, including deliberate pauses, fades or dark scenes.",
+    "The tool does not evaluate anatomy, acting, lip-sync, composition, narrative, or visual continuity automatically.",
+    "Black and freeze estimates use a downsampled 96x96 raster; motion within small regions may be missed.",
+    "Audio sample peaks are not true peaks or proof of clipping, and do not assess dialogue/music balance.",
+    "Only the first decoded video and first audio stream are analyzed; other streams are not assessed."
+  ],
+  "errors": [],
+  "source_sha256": "808943956a24e793e74e8fc466347189345d836682f7387547d9e6ca97aff311",
+  "source_size_bytes": 30290011,
+  "video": {
+    "decoded_frames": 660,
+    "decoded_duration_seconds": 22.0,
+    "decoded_average_fps": 30.0,
+    "nominal_fps_from_header": 30.0,
+    "container_duration_seconds": 22.0,
+    "first_frame_pts_seconds": 0.0,
+    "last_frame_duration_seconds": 0.033333,
+    "last_frame_duration_basis": "showinfo",
+    "variable_or_irregular_frame_timing": false,
+    "coded_resolution": [
+      1080,
+      1920
+    ],
+    "decoded_resolution": [
+      1080,
+      1920
+    ],
+    "decoded_resolutions": [
+      [
+        1080,
+        1920
+      ]
+    ],
+    "black_frame_fraction": 0.0,
+    "near_static_transition_fraction": 0.015175
+  },
+  "plan": {
+    "provided": true,
+    "marks": 60,
+    "time_unit": "seconds"
+  },
+  "review_candidates": [],
+  "review_candidate_count": 0,
+  "thresholds": {
+    "black_luminance_below": 16,
+    "black_pixel_fraction": 0.98,
+    "black_min_seconds": 0.15,
+    "freeze_mean_difference_max": 0.4,
+    "freeze_p95_difference_max": 2.0,
+    "freeze_min_seconds": 0.8
+  },
+  "audio": {
+    "present": true,
+    "decoded_interleaved_samples": 2112000,
+    "peak_linear": 0.8578994,
+    "peak_dbfs": -1.331,
+    "rms_dbfs": -19.039,
+    "near_full_scale_samples": 0,
+    "over_full_scale_samples": 0,
+    "near_full_scale_fraction": 0.0,
+    "assessment": "no_near_full_scale_samples"
+  },
+  "samples": [
+    {
+      "frame": 0,
+      "time_seconds": 0.0,
+      "reasons": [
+        "first",
+        "plan_key",
+        "scene_start:s0"
+      ]
+    },
+    {
+      "frame": 12,
+      "time_seconds": 0.4,
+      "reasons": [
+        "plan_key"
+      ]
+    },
+    {
+      "frame": 34,
+      "time_seconds": 1.133333,
+      "reasons": [
+        "plan_key"
+      ]
+    },
+    {
+      "frame": 41,
+      "time_seconds": 1.366667,
+      "reasons": [
+        "plan_key"
+      ]
+    },
+    {
+      "frame": 53,
+      "time_seconds": 1.766667,
+      "reasons": [
+        "plan_key"
+      ]
+    },
+    {
+      "frame": 64,
+      "time_seconds": 2.133333,
+      "reasons": [
+        "scene_end:s0"
+      ]
+    },
+    {
+      "frame": 79,
+      "time_seconds": 2.633333,
+      "reasons": [
+        "plan_key"
+      ]
+    },
+    {
+      "frame": 113,
+      "time_seconds": 3.766667,
+      "reasons": [
+        "plan_key"
+      ]
+    },
+    {
+      "frame": 154,
+      "time_seconds": 5.133333,
+      "reasons": [
+        "plan_key"
+      ]
+    },
+    {
+      "frame": 166,
+      "time_seconds": 5.533333,
+      "reasons": [
+        "plan_key"
+      ]
+    },
+    {
+      "frame": 183,
+      "time_seconds": 6.1,
+      "reasons": [
+        "plan_key"
+      ]
+    },
+    {
+      "frame": 204,
+      "time_seconds": 6.8,
+      "reasons": [
+        "plan_key"
+      ]
+    },
+    {
+      "frame": 217,
+      "time_seconds": 7.233333,
+      "reasons": [
+        "plan_key"
+      ]
+    },
+    {
+      "frame": 243,
+      "time_seconds": 8.1,
+      "reasons": [
+        "plan_key"
+      ]
+    },
+    {
+      "frame": 284,
+      "time_seconds": 9.466667,
+      "reasons": [
+        "plan_key"
+      ]
+    },
+    {
+      "frame": 300,
+      "time_seconds": 10.0,
+      "reasons": [
+        "scene_start:s4"
+      ]
+    },
+    {
+      "frame": 318,
+      "time_seconds": 10.6,
+      "reasons": [
+        "plan_key",
+        "scene_mid:s4"
+      ]
+    },
+    {
+      "frame": 335,
+      "time_seconds": 11.166667,
+      "reasons": [
+        "scene_end:s4"
+      ]
+    },
+    {
+      "frame": 347,
+      "time_seconds": 11.566667,
+      "reasons": [
+        "plan_key"
+      ]
+    },
+    {
+      "frame": 396,
+      "time_seconds": 13.2,
+      "reasons": [
+        "plan_key"
+      ]
+    },
+    {
+      "frame": 411,
+      "time_seconds": 13.7,
+      "reasons": [
+        "scene_start:s6"
+      ]
+    },
+    {
+      "frame": 425,
+      "time_seconds": 14.166667,
+      "reasons": [
+        "plan_key"
+      ]
+    },
+    {
+      "frame": 445,
+      "time_seconds": 14.833333,
+      "reasons": [
+        "scene_end:s6"
+      ]
+    },
+    {
+      "frame": 453,
+      "time_seconds": 15.1,
+      "reasons": [
+        "plan_key"
+      ]
+    },
+    {
+      "frame": 480,
+      "time_seconds": 16.0,
+      "reasons": [
+        "plan_key"
+      ]
+    },
+    {
+      "frame": 500,
+      "time_seconds": 16.666667,
+      "reasons": [
+        "plan_key"
+      ]
+    },
+    {
+      "frame": 531,
+      "time_seconds": 17.7,
+      "reasons": [
+        "plan_key"
+      ]
+    },
+    {
+      "frame": 538,
+      "time_seconds": 17.933333,
+      "reasons": [
+        "scene_end:s7"
+      ]
+    },
+    {
+      "frame": 549,
+      "time_seconds": 18.3,
+      "reasons": [
+        "plan_key"
+      ]
+    },
+    {
+      "frame": 564,
+      "time_seconds": 18.8,
+      "reasons": [
+        "plan_key"
+      ]
+    },
+    {
+      "frame": 577,
+      "time_seconds": 19.233333,
+      "reasons": [
+        "plan_key"
+      ]
+    },
+    {
+      "frame": 587,
+      "time_seconds": 19.566667,
+      "reasons": [
+        "plan_key"
+      ]
+    },
+    {
+      "frame": 601,
+      "time_seconds": 20.033333,
+      "reasons": [
+        "scene_end:s8"
+      ]
+    },
+    {
+      "frame": 623,
+      "time_seconds": 20.766667,
+      "reasons": [
+        "plan_key"
+      ]
+    },
+    {
+      "frame": 643,
+      "time_seconds": 21.433333,
+      "reasons": [
+        "plan_key"
+      ]
+    },
+    {
+      "frame": 659,
+      "time_seconds": 21.966667,
+      "reasons": [
+        "last",
+        "plan_key",
+        "scene_end:s9"
+      ]
+    }
+  ],
+  "omitted_sample_candidates": 27,
+  "contact_sheet": {
+    "file": "contact-sheet.jpg",
+    "width": 760,
+    "height": 3284,
+    "tiles": 36
+  }
+}
